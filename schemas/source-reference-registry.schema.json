@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://itsfaisha.local/schemas/source-reference-registry.schema.json",
+  "title": "ITS FAISHA Visual Source Registry",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "version",
+    "references"
+  ],
+  "properties": {
+    "references": {
+      "type": "array",
+      "minItems": 27,
+      "maxItems": 27
+    }
+  },
+  "additionalProperties": true
+}

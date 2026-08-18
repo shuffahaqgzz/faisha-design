@@ -1,0 +1,72 @@
+{
+  "registry_id": "FAISHA-GC-FRAME-REGISTRY-R1",
+  "version": "0.9.0",
+  "date": "2026-08-18",
+  "status": "CANONICAL_FILTERED_VIEW__NATIVE_CREATION_PENDING",
+  "decision_basis": "Requester selected scope option 2B.",
+  "scope": {
+    "included_scope_labels": [
+      "R1/P0",
+      "R1/P0-CONDITIONAL",
+      "R1/LITE"
+    ],
+    "excluded_scope_labels": [
+      "R1/P1",
+      "R1/P1-CONDITIONAL",
+      "R1/EXTENDED",
+      "FUTURE/REFERENCE"
+    ],
+    "expected_base_screen_count": 88,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "breakpoints": [
+      360,
+      768,
+      1024,
+      1440
+    ],
+    "expected_frame_count": 704,
+    "calculation": "88 base screens × 2 languages × 4 breakpoints"
+  },
+  "upstream_planning_registry": {
+    "filename": "FAISHA_Penpot_Frame_Inventory_v1.0.json",
+    "file_library_id": "file_000000008f0481fda7ca58d653a4305a",
+    "sha256": "b84f486d8a90fdec461770dccc63ff72a973617fc927a09786c599a247efc401",
+    "source_status": "APPROVED_PLANNING_INVENTORY",
+    "record_count": 103,
+    "planned_frame_count": 824,
+    "use": "Import exact custom Stable IDs and screen metadata; do not import previous native UUIDs."
+  },
+  "stable_id_contract": {
+    "screen": "FAI-SCR-{SEQ3}",
+    "frame": "FAI-FRM-{AREA}-{SCREEN}-{BREAKPOINT}-{LANG}-{SEQ3}",
+    "immutability": "Retain approved custom Stable IDs. Changes require formal Change Request and migration map."
+  },
+  "native_id_contract": {
+    "new_penpot_file_id": "PENDING_NATIVE_FILE_CREATION",
+    "new_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+    "native_frame_uuid": "PENDING_NATIVE_CREATION",
+    "previous_wave0_native_ids": "SUPERSEDED_REFERENCE_ONLY_AFTER_CR_APPROVAL",
+    "prohibition": "Never mint, guess or copy a native UUID before the corresponding object exists in the fresh Penpot production file."
+  },
+  "materialization": {
+    "mode": "DETERMINISTIC_FILTER_OF_HASHED_UPSTREAM_REGISTRY",
+    "tool": "tools/materialize_filtered_frame_registry.py",
+    "source_bytes_in_this_package": false,
+    "reason": "Source bytes were available as controlled File Library reference, not as local file bytes. No 704 IDs were reconstructed from assumptions.",
+    "expected_result": "88 base screen records and 704 frame records with native UUIDs cleared to PENDING_NATIVE_CREATION."
+  },
+  "readiness": {
+    "ready_for_component_planning": true,
+    "ready_for_native_design_build": false,
+    "ready_for_development": false,
+    "blockers": [
+      "BLOCK-GC-DES-001",
+      "BLOCK-GC-DES-002",
+      "BLOCK-GC-DES-003",
+      "BLOCK-GC-DES-004"
+    ]
+  }
+}

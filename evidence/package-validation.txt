@@ -1,0 +1,3 @@
+PASS_WITH_CONTROLLED_BLOCKERS
+Package files and 27 visual references are internally consistent.
+Native Penpot objects/UUIDs, 704 materialized records and approvals remain pending by design.

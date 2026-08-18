@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://itsfaisha.local/schemas/frame-registry.schema.json",
+  "title": "ITS FAISHA Frame Registry View",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "version",
+    "status",
+    "scope",
+    "stable_id_contract",
+    "native_id_contract",
+    "materialization"
+  ],
+  "properties": {
+    "registry_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "object"
+    },
+    "stable_id_contract": {
+      "type": "object"
+    },
+    "native_id_contract": {
+      "type": "object"
+    },
+    "materialization": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,220 @@
+{
+  "registry_id": "FAISHA-GC-PROTOTYPE-REGISTRY-R1",
+  "version": "0.9.0",
+  "date": "2026-08-18",
+  "status": "RUNNABLE_SPECIFICATION__NATIVE_INTERACTIONS_PENDING",
+  "prototype_platform": "Penpot candidate authoritative source after CR approval",
+  "native_file_id": "PENDING_NATIVE_FILE_CREATION",
+  "flows": [
+    {
+      "flow_id": "FAI-FLOW-R1-DISCOVER-ASSESS-001",
+      "name_id": "Discover ke Assessment dan Preview",
+      "name_en": "Discover to Assessment and Preview",
+      "scope": "R1/P0",
+      "start": "FAI-SCR-001",
+      "end": "FAI-SCR-055",
+      "steps": [
+        "FAI-SCR-001",
+        "FAI-SCR-044",
+        "FAI-SCR-045",
+        "FAI-SCR-047..FAI-SCR-054",
+        "processing_state",
+        "FAI-SCR-055"
+      ],
+      "branches": [
+        "resume session",
+        "expired session",
+        "validation error",
+        "network failure",
+        "reduced motion"
+      ],
+      "success": "Guest sees approved preview without forced registration."
+    },
+    {
+      "flow_id": "FAI-FLOW-R1-SAVE-RESULT-002",
+      "name_id": "Preview ke Register dan Core Result",
+      "name_en": "Preview to Registration and Core Result",
+      "scope": "R1/P0",
+      "start": "FAI-SCR-055",
+      "end": "FAI-SCR-063",
+      "steps": [
+        "FAI-SCR-055",
+        "register/login",
+        "email verification",
+        "duplicate-account handling",
+        "core result sections",
+        "why recommendation"
+      ],
+      "branches": [
+        "existing account",
+        "duplicate email",
+        "verification expired",
+        "registration error preserving result"
+      ],
+      "success": "Registered user receives saved core result; result is not lost on auth failure."
+    },
+    {
+      "flow_id": "FAI-FLOW-R1-RECOMMEND-CONFIG-003",
+      "name_id": "Core Result ke Product dan Crystal Configuration",
+      "name_en": "Core Result to Product and Crystal Configuration",
+      "scope": "R1/P0-CONDITIONAL",
+      "start": "FAI-SCR-062",
+      "end": "configuration_locked",
+      "steps": [
+        "product match",
+        "reason explanation",
+        "PDP recommended",
+        "base Crystal Trinity",
+        "optional one-crystal swap",
+        "configuration review",
+        "lock"
+      ],
+      "branches": [
+        "Product Master inactive",
+        "no active product",
+        "out-of-stock alternative",
+        "no approved Crystal alternative",
+        "second swap rejected"
+      ],
+      "success": "Exactly one approved configuration is locked and auditable; otherwise no-match/blocked state is shown."
+    },
+    {
+      "flow_id": "FAI-FLOW-R1-COMMERCE-004",
+      "name_id": "Product ke Checkout dan Purchase",
+      "name_en": "Product to Checkout and Purchase",
+      "scope": "R1/P0-CONDITIONAL",
+      "start": "FAI-SCR-028/029/030",
+      "end": "FAI-SCR-041",
+      "steps": [
+        "PDP",
+        "cart",
+        "contact/shipping",
+        "payment method",
+        "review",
+        "payment processing",
+        "thank-you"
+      ],
+      "branches": [
+        "product non-purchasable",
+        "variant invalid",
+        "shipping unavailable",
+        "payment pending",
+        "payment failure",
+        "duplicate submit safe"
+      ],
+      "success": "Purchase confirmation is shown only after validated order/payment state; cart/input survive recoverable failure."
+    },
+    {
+      "flow_id": "FAI-FLOW-R1-UNLOCK-RETURN-005",
+      "name_id": "Purchase ke Entitlement, Dashboard dan Ritual",
+      "name_en": "Purchase to Entitlement, Dashboard and Ritual",
+      "scope": "R1/P0",
+      "start": "FAI-SCR-041",
+      "end": "FAI-SCR-073",
+      "steps": [
+        "order confirmation",
+        "entitlement pending/success",
+        "Dashboard Lite",
+        "My Result",
+        "My Ritual",
+        "Orders"
+      ],
+      "branches": [
+        "unlock delayed",
+        "unlock failed",
+        "manual support path",
+        "refund/revoke",
+        "content unavailable"
+      ],
+      "success": "Correct user receives the correct access once; return journey exposes one clear next action."
+    },
+    {
+      "flow_id": "FAI-FLOW-R1-COMMUNITY-LITE-006",
+      "name_id": "Community Lite dan Self-Declaration",
+      "name_en": "Community Lite and Self-Declaration",
+      "scope": "R1/LITE",
+      "start": "FAI-SCR-011",
+      "end": "join_success_or_appeal",
+      "steps": [
+        "Community landing",
+        "eligibility explanation",
+        "self-declaration",
+        "guidelines/consent",
+        "join request",
+        "success/appeal"
+      ],
+      "branches": [
+        "not eligible",
+        "appeal",
+        "destination unavailable",
+        "terms unchecked"
+      ],
+      "success": "No KTP/biometric/AI gender inference; appeal is available."
+    },
+    {
+      "flow_id": "FAI-FLOW-R1-TRUST-RECOVERY-007",
+      "name_id": "Privacy, Consent dan Recovery",
+      "name_en": "Privacy, Consent and Recovery",
+      "scope": "R1/P0",
+      "start": "FAI-SCR-016",
+      "end": "recovered_or_support",
+      "steps": [
+        "privacy/consent",
+        "granular preferences",
+        "error/404/offline",
+        "retry or alternate path",
+        "support"
+      ],
+      "branches": [
+        "reject consent",
+        "withdraw consent",
+        "offline",
+        "expired link",
+        "unauthorized route"
+      ],
+      "success": "Reject is as easy as accept; no dead end; user state and valid input are preserved where safe."
+    },
+    {
+      "flow_id": "FAI-FLOW-R1-ADMIN-EXCEPTION-008",
+      "name_id": "Admin Assessment dan Commerce Exception",
+      "name_en": "Admin Assessment and Commerce Exception",
+      "scope": "R1/P0",
+      "start": "FAI-SCR-091",
+      "end": "exception_resolved_or_escalated",
+      "steps": [
+        "result list",
+        "result detail",
+        "order/unlock exception",
+        "reason/evidence",
+        "approve/escalate",
+        "audit history"
+      ],
+      "branches": [
+        "access denied",
+        "fallback used",
+        "complaint flag",
+        "manual override rejected"
+      ],
+      "success": "Least-privilege action includes actor, reason, timestamp, evidence and approval."
+    }
+  ],
+  "interaction_contract": {
+    "link_id": "FAI-INT-{FLOW_ID}-{SEQ3}",
+    "required_fields": [
+      "source_frame_stable_id",
+      "source_native_uuid",
+      "trigger",
+      "condition",
+      "destination_frame_stable_id",
+      "destination_native_uuid",
+      "transition",
+      "focus_destination",
+      "analytics_event"
+    ],
+    "conditions": "Explicit, deterministic and versioned; no business logic encoded only in prototype links.",
+    "keyboard": "Overlay closes with Escape; focus returns to trigger; destination focus is defined.",
+    "reduced_motion": "Every animated transition has instant/fade fallback."
+  },
+  "native_execution_readiness": false,
+  "reason": "No fresh Penpot production file or native frame UUIDs exist in this task environment."
+}

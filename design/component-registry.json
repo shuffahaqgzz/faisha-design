@@ -1,0 +1,594 @@
+{
+  "registry_id": "FAISHA-GC-COMPONENT-REGISTRY-R1",
+  "version": "0.9.0",
+  "date": "2026-08-18",
+  "status": "CANONICAL_IMPORT_CONTRACT__NATIVE_REBUILD_PENDING",
+  "upstream_planning_registry": {
+    "filename": "FAISHA_Penpot_Component_Inventory_v1.0.json",
+    "file_library_id": "file_00000000c41082118e14d73e915e0e3d",
+    "source_status": "COMPLETE_FOR_NATIVE_LIBRARY_PLANNING",
+    "component_count": 171,
+    "category_count": 10,
+    "category_counts": {
+      "01 Global Shell": 13,
+      "02 Actions & Navigation Controls": 8,
+      "03 Forms & Inputs": 16,
+      "04 Content & Media": 16,
+      "05 Commerce": 27,
+      "06 Assessment & Result": 20,
+      "07 Dashboard & Account": 21,
+      "08 Community, Journal & Academy": 19,
+      "09 Feedback & System States": 20,
+      "10 Admin & Data": 11
+    }
+  },
+  "rebuild_policy": {
+    "native_components": "CREATE_FROM_SCRATCH",
+    "native_variants": "CREATE_FROM_SCRATCH",
+    "previous_wave0_native_ids": "SUPERSEDED_REFERENCE_ONLY_AFTER_CR_APPROVAL",
+    "custom_stable_ids": "RETAIN_FROM_APPROVED_PLANNING_REGISTRY",
+    "initial_native_uuid": "PENDING_NATIVE_CREATION",
+    "detached_instances": "PROHIBITED_UNLESS_DOCUMENTED_EXCEPTION"
+  },
+  "required_metadata": [
+    "faisha.stableId",
+    "faisha.componentCategory",
+    "faisha.componentName",
+    "faisha.version",
+    "faisha.status",
+    "faisha.sourceReferences",
+    "faisha.variantAxes",
+    "faisha.requiredStates",
+    "faisha.usedByScreens",
+    "faisha.analyticsHook",
+    "faisha.accessibilityNotes",
+    "faisha.languageBehavior",
+    "faisha.responsiveBehavior",
+    "faisha.dependencies",
+    "faisha.fontStatus",
+    "faisha.readyForDevelopment"
+  ],
+  "global_component_rules": {
+    "language": "Shared component by default; ID/EN copy is placed at frame instance level unless anatomy changes.",
+    "accessibility": "Keyboard, focus, programmatic name/role/state, non-color-only status, 44px touch target, 200% text scaling.",
+    "states": [
+      "default",
+      "hover_or_pointer_equivalent",
+      "pressed",
+      "focus",
+      "disabled",
+      "loading",
+      "success",
+      "error"
+    ],
+    "responsive": "Document geometry/reflow at 360, 768, 1024 and 1440.",
+    "analytics": "No raw assessment answer or private journal content in event metadata."
+  },
+  "verified_component_examples": [
+    {
+      "stable_id": "FAI-CMP-NAV-HEADER-002",
+      "name": "Global Header Shell",
+      "states": [
+        "default",
+        "scrolled",
+        "guest",
+        "authenticated",
+        "focus"
+      ],
+      "variant_axes": [
+        "viewport",
+        "scroll-state",
+        "auth-state",
+        "theme"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-NAV-PRIMARY-003",
+      "name": "Primary Navigation",
+      "states": [
+        "default",
+        "hover",
+        "pressed",
+        "focus",
+        "active",
+        "disabled"
+      ],
+      "variant_axes": [
+        "auth-state",
+        "active-route",
+        "density"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-NAV-MEGAMENU-004",
+      "name": "Mega Menu",
+      "states": [
+        "closed",
+        "open",
+        "hover",
+        "focus",
+        "loading"
+      ],
+      "variant_axes": [
+        "menu-group",
+        "auth-state"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-NAV-MOBILEDRAWER-005",
+      "name": "Mobile Navigation Drawer",
+      "states": [
+        "closed",
+        "open",
+        "submenu-open",
+        "focus"
+      ],
+      "variant_axes": [
+        "auth-state",
+        "depth"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-NAV-FOOTER-013",
+      "name": "Footer & Ecosystem Navigation",
+      "states": [
+        "default",
+        "accordion-open",
+        "newsletter-success",
+        "newsletter-error"
+      ],
+      "variant_axes": [
+        "auth-state",
+        "column-mode"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-ACT-BUTTON-014",
+      "name": "Button",
+      "states": [
+        "default",
+        "hover",
+        "pressed",
+        "focus",
+        "disabled",
+        "loading",
+        "success"
+      ],
+      "variant_axes": [
+        "hierarchy",
+        "size",
+        "width",
+        "icon"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-ACT-ICONBUTTON-015",
+      "name": "Icon Button",
+      "states": [
+        "default",
+        "hover",
+        "pressed",
+        "focus",
+        "disabled",
+        "loading"
+      ],
+      "variant_axes": [
+        "size",
+        "tone",
+        "shape"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-FORM-EMAIL-024",
+      "name": "Email Input",
+      "states": [
+        "empty",
+        "filled",
+        "focus",
+        "invalid",
+        "valid",
+        "disabled"
+      ],
+      "variant_axes": [
+        "context",
+        "autocomplete"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-FORM-PASSWORD-025",
+      "name": "Password Input",
+      "states": [
+        "empty",
+        "filled",
+        "focus",
+        "invalid",
+        "valid",
+        "disabled"
+      ],
+      "variant_axes": [
+        "context",
+        "reveal",
+        "strength"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-FORM-CONSENT-033",
+      "name": "Consent Field Group",
+      "states": [
+        "default",
+        "partial",
+        "accepted",
+        "rejected",
+        "error",
+        "saving"
+      ],
+      "variant_axes": [
+        "purpose",
+        "channel",
+        "display"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-CONTENT-HERO-038",
+      "name": "Hero Section",
+      "states": [
+        "default",
+        "loading",
+        "media-error",
+        "reduced-motion"
+      ],
+      "variant_axes": [
+        "layout",
+        "media",
+        "alignment",
+        "theme"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-CONTENT-MEDIAPOSTER-040",
+      "name": "Media Poster / Video Shell",
+      "states": [
+        "poster",
+        "loading",
+        "playing",
+        "paused",
+        "error",
+        "reduced-motion"
+      ],
+      "variant_axes": [
+        "media-type",
+        "ratio",
+        "focal-point"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-CARD-PRODUCT-042",
+      "name": "Product Card",
+      "states": [
+        "default",
+        "hover",
+        "focus",
+        "recommended",
+        "in-stock",
+        "low-stock",
+        "out-of-stock",
+        "preorder",
+        "coming-soon",
+        "loading"
+      ],
+      "variant_axes": [
+        "layout",
+        "density",
+        "commerce-state",
+        "recommendation"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-COM-GALLERY-054",
+      "name": "Product Gallery",
+      "states": [
+        "loading",
+        "default",
+        "selected",
+        "error"
+      ],
+      "variant_axes": [
+        "layout",
+        "media-count"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-COM-TRACKING-079",
+      "name": "Tracking Card",
+      "states": [
+        "pending",
+        "in-transit",
+        "delivered",
+        "delayed",
+        "error"
+      ],
+      "variant_axes": [
+        "shipment-count"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-COM-CONFIRMATION-080",
+      "name": "Order Confirmation Summary",
+      "states": [
+        "confirmed",
+        "email-delayed",
+        "unlock-pending",
+        "unlock-success",
+        "error"
+      ],
+      "variant_axes": [
+        "payment-state",
+        "unlock-state"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-ASM-PROMISE-081",
+      "name": "Assessment Promise Block",
+      "states": [
+        "new",
+        "resume",
+        "loading",
+        "error"
+      ],
+      "variant_axes": [
+        "campaign-intro",
+        "resume-state"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-ASM-NAVFOOTER-087",
+      "name": "Assessment Navigation Footer",
+      "states": [
+        "unanswered",
+        "valid",
+        "loading",
+        "saved",
+        "error"
+      ],
+      "variant_axes": [
+        "step",
+        "validity"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-ASM-SAVENOTE-088",
+      "name": "Autosave & Privacy Note",
+      "states": [
+        "local-only",
+        "autosaving",
+        "saved",
+        "error",
+        "consent-required"
+      ],
+      "variant_axes": [
+        "auth/consent-state"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-ASM-PROCESSING-089",
+      "name": "Processing State",
+      "states": [
+        "processing",
+        "ready-early",
+        "timeout",
+        "error",
+        "reduced-motion"
+      ],
+      "variant_axes": [
+        "duration",
+        "motion"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-RES-SHORTCARD-090",
+      "name": "Short Result Card",
+      "states": [
+        "default",
+        "partial-data",
+        "fallback-copy",
+        "error"
+      ],
+      "variant_axes": [
+        "result-state",
+        "media"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-RES-SUMMARY-092",
+      "name": "Result Summary",
+      "states": [
+        "default",
+        "low-confidence",
+        "fallback",
+        "error"
+      ],
+      "variant_axes": [
+        "confidence",
+        "access-state"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-RES-ARCHETYPE-093",
+      "name": "Archetype Module",
+      "states": [
+        "default",
+        "fallback",
+        "media-error"
+      ],
+      "variant_axes": [
+        "archetype",
+        "detail"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-RES-SCENTPROFILE-094",
+      "name": "Scent Profile Module",
+      "states": [
+        "default",
+        "preference-edit",
+        "fallback",
+        "unavailable"
+      ],
+      "variant_axes": [
+        "profile",
+        "detail"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-RES-CRYSTAL-095",
+      "name": "Crystal Trinity Module",
+      "states": [
+        "default",
+        "meaning-open",
+        "fallback",
+        "unavailable"
+      ],
+      "variant_axes": [
+        "trinity",
+        "detail"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-ACC-DASHSHELL-101",
+      "name": "Dashboard Shell",
+      "states": [
+        "loading",
+        "default",
+        "empty",
+        "error"
+      ],
+      "variant_axes": [
+        "density",
+        "role"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-ACC-MOBILEDRAWER-103",
+      "name": "Mobile Account Drawer",
+      "states": [
+        "closed",
+        "open",
+        "focus",
+        "loading"
+      ],
+      "variant_axes": [
+        "role"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-ACC-WELCOME-104",
+      "name": "Dashboard Welcome Hero",
+      "states": [
+        "new-user",
+        "saved-result",
+        "customer",
+        "locked-module",
+        "loading",
+        "error"
+      ],
+      "variant_axes": [
+        "user-state",
+        "next-action"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-REL-OPTIN-140",
+      "name": "Newsletter / WhatsApp Opt-In",
+      "states": [
+        "default",
+        "submitting",
+        "success",
+        "error",
+        "already-subscribed"
+      ],
+      "variant_axes": [
+        "channel",
+        "context"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-SYS-ALERTBANNER-141",
+      "name": "Alert Banner",
+      "states": [
+        "info",
+        "warning",
+        "error",
+        "success",
+        "loading",
+        "dismissed"
+      ],
+      "variant_axes": [
+        "tone",
+        "persistence"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-SYS-INLINEALERT-142",
+      "name": "Inline Alert",
+      "states": [
+        "info",
+        "warning",
+        "error",
+        "success",
+        "loading"
+      ],
+      "variant_axes": [
+        "tone"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-SYS-TOAST-143",
+      "name": "Toast",
+      "states": [
+        "success",
+        "info",
+        "warning",
+        "error",
+        "loading"
+      ],
+      "variant_axes": [
+        "tone",
+        "duration"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-SYS-MODAL-144",
+      "name": "Modal Dialog",
+      "states": [
+        "closed",
+        "open",
+        "loading",
+        "error"
+      ],
+      "variant_axes": [
+        "size",
+        "purpose"
+      ]
+    },
+    {
+      "stable_id": "FAI-CMP-SYS-BOTTOMSHEET-147",
+      "name": "Bottom Sheet",
+      "states": [
+        "closed",
+        "open",
+        "loading",
+        "error"
+      ],
+      "variant_axes": [
+        "height",
+        "purpose"
+      ]
+    }
+  ],
+  "full_record_materialization": {
+    "status": "PENDING_CONTROLLED_SOURCE_IMPORT",
+    "reason": "The exact 171-record source registry is referenced by controlled file ID; records are not reconstructed from search snippets.",
+    "native_uuid_default": "PENDING_NATIVE_CREATION"
+  },
+  "ready_for_development": false
+}

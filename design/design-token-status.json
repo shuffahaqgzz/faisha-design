@@ -1,0 +1,188 @@
+{
+  "registry_id": "FAISHA-GC-TOKEN-STATUS-01",
+  "version": "0.9.0",
+  "date": "2026-08-18",
+  "status": "CANDIDATE_TEMP_FOUNDATIONS__PRODUCTION_LOCK_PENDING",
+  "breakpoints": [
+    {
+      "name": "bp-360",
+      "width": 360,
+      "status": "APPROVED_REQUIREMENT",
+      "columns": 4
+    },
+    {
+      "name": "bp-768",
+      "width": 768,
+      "status": "APPROVED_REQUIREMENT",
+      "columns": 8
+    },
+    {
+      "name": "bp-1024",
+      "width": 1024,
+      "status": "APPROVED_REQUIREMENT",
+      "columns": 12
+    },
+    {
+      "name": "bp-1440",
+      "width": 1440,
+      "status": "APPROVED_REQUIREMENT",
+      "columns": 12
+    }
+  ],
+  "layout_rules": [
+    {
+      "token": "layout.body.min-font-size",
+      "value": "16px",
+      "status": "DEVELOPMENT_BASELINE"
+    },
+    {
+      "token": "layout.tap-target.min",
+      "value": "44px",
+      "status": "DEVELOPMENT_BASELINE"
+    },
+    {
+      "token": "layout.content.max-width",
+      "value": "1200–1280px range",
+      "status": "CANDIDATE_RANGE"
+    },
+    {
+      "token": "layout.section-spacing.desktop",
+      "value": "80–120px range",
+      "status": "CANDIDATE_RANGE"
+    },
+    {
+      "token": "layout.section-spacing.mobile",
+      "value": "48–72px range",
+      "status": "CANDIDATE_RANGE"
+    },
+    {
+      "token": "a11y.target",
+      "value": "WCAG 2.2 AA",
+      "status": "DEVELOPMENT_BASELINE"
+    },
+    {
+      "token": "motion.reduced",
+      "value": "required",
+      "status": "DEVELOPMENT_BASELINE"
+    }
+  ],
+  "typography": [
+    {
+      "role": "display",
+      "family": null,
+      "status": "CONTROLLED_TBD",
+      "owner": "Davina/Faris/Gilang",
+      "license_required": true
+    },
+    {
+      "role": "body",
+      "family": null,
+      "status": "CONTROLLED_TBD",
+      "owner": "Davina/Faris/Gilang",
+      "license_required": true
+    },
+    {
+      "role": "accent",
+      "family": null,
+      "status": "CONTROLLED_TBD",
+      "owner": "Davina/Faris/Gilang",
+      "license_required": true
+    },
+    {
+      "role": "previous_placeholder_golos_text",
+      "family": "Golos Text",
+      "status": "SUPERSEDED_REFERENCE_ONLY",
+      "owner": "N/A",
+      "license_required": false
+    }
+  ],
+  "color_candidates": [
+    {
+      "token": "color.brand.plum.deep",
+      "value": "#5B4750",
+      "status": "VISUAL_REFERENCE_CANDIDATE",
+      "source": "R18"
+    },
+    {
+      "token": "color.brand.plum.mid",
+      "value": "#75525A",
+      "status": "VISUAL_REFERENCE_CANDIDATE",
+      "source": "R24"
+    },
+    {
+      "token": "color.surface.ivory",
+      "value": "#FAF3EE",
+      "status": "VISUAL_REFERENCE_CANDIDATE",
+      "source": "R01"
+    },
+    {
+      "token": "color.surface.cream",
+      "value": "#F7F1EE",
+      "status": "VISUAL_REFERENCE_CANDIDATE",
+      "source": "R13/R21"
+    },
+    {
+      "token": "color.surface.blush",
+      "value": "#F2E9E5",
+      "status": "VISUAL_REFERENCE_CANDIDATE",
+      "source": "R24"
+    },
+    {
+      "token": "color.text.warm-dark",
+      "value": "#47312E",
+      "status": "VISUAL_REFERENCE_CANDIDATE",
+      "source": "R02"
+    },
+    {
+      "token": "color.accent.taupe",
+      "value": "#BDA494",
+      "status": "VISUAL_REFERENCE_CANDIDATE",
+      "source": "R01"
+    }
+  ],
+  "semantic_colors": [
+    {
+      "role": "success",
+      "value": null,
+      "status": "CONTROLLED_TBD_AA_REVIEW"
+    },
+    {
+      "role": "warning",
+      "value": null,
+      "status": "CONTROLLED_TBD_AA_REVIEW"
+    },
+    {
+      "role": "error",
+      "value": null,
+      "status": "CONTROLLED_TBD_AA_REVIEW"
+    },
+    {
+      "role": "info",
+      "value": null,
+      "status": "CONTROLLED_TBD_AA_REVIEW"
+    }
+  ],
+  "other_foundations": [
+    {
+      "area": "icon_library",
+      "value": null,
+      "status": "CONTROLLED_TBD_LICENSE"
+    },
+    {
+      "area": "radius_scale",
+      "value": null,
+      "status": "CONTROLLED_TBD_AFTER_GOLDEN_PATH"
+    },
+    {
+      "area": "shadow_scale",
+      "value": null,
+      "status": "CONTROLLED_TBD_AFTER_GOLDEN_PATH"
+    },
+    {
+      "area": "logo_master_asset",
+      "value": null,
+      "status": "CONTROLLED_TBD_ASSET"
+    }
+  ],
+  "prohibition": "No token marked CANDIDATE or CONTROLLED_TBD may be claimed as production-approved."
+}

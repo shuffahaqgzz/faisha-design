@@ -1,0 +1,588 @@
+{
+  "registry_id": "FAISHA-GC-SOURCE-REF-01",
+  "version": "0.9.0",
+  "date": "2026-08-18",
+  "status": "VISUAL_REFERENCE_REGISTRY_COMPLETE",
+  "authoritative_visual_source_count": 27,
+  "production_interpretation": {
+    "scope_and_logic": "Latest approved written decisions override screenshots.",
+    "visual": "Original PNG controls visual direction at its source viewport.",
+    "responsive": "At 360/768/1024/1440 preserve hierarchy, atmosphere, module order and intent through documented reflow.",
+    "prohibited_inference": [
+      "price",
+      "SKU",
+      "stock",
+      "product notes",
+      "formula",
+      "claim",
+      "crystal identity",
+      "vendor behavior",
+      "entitlement",
+      "KPI"
+    ]
+  },
+  "references": [
+    {
+      "reference_id": "R01",
+      "title": "Ecosystem/Home",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_16 PM.png",
+      "packaged_filename": "reference/R01_ChatGPT Image Jul 23, 2026, 06_03_16 PM.png",
+      "width": 864,
+      "height": 1821,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "22d603b4bc4bc8d64097f9bdb71da9b18ffda709c6e7b31d8191175552d414b3",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-001",
+        "FAI-SCR-021"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Ikuti scope/logic approved terbaru; visual hanya menjadi pixel source.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R02",
+      "title": "Sleep Ritual Collection",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_19 PM.png",
+      "packaged_filename": "reference/R02_ChatGPT Image Jul 23, 2026, 06_03_19 PM.png",
+      "width": 810,
+      "height": 1940,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "1a29efcf2c33aa9e3404fc512f95cd1dec494378ecaf022eed7ada848ff64cf3",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-025",
+        "FAI-SCR-033"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Collection dirancang; ketersediaan produk dan commerce tetap conditional.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R03",
+      "title": "Home Ritual Collection",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_23 PM.png",
+      "packaged_filename": "reference/R03_ChatGPT Image Jul 23, 2026, 06_03_23 PM.png",
+      "width": 900,
+      "height": 1747,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "f4542f22946dc028124ebef1396249b2e3f8a6abb795f6dcace27f1e01a93b91",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-024",
+        "FAI-SCR-033"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Product availability dan Full Commercial Product Master tetap conditional.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R04",
+      "title": "Sweet Dream Candle PDP",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_26 PM.png",
+      "packaged_filename": "reference/R04_ChatGPT Image Jul 23, 2026, 06_03_26 PM.png",
+      "width": 864,
+      "height": 1821,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "e4e3916d1cad2dff61c8194c90a154226ba1393f304b9837596583633706d2be",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-010",
+        "FAI-SCR-018",
+        "FAI-SCR-028",
+        "FAI-SCR-029"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Harga, SKU, stok, klaim, delivery dan purchase activation tetap gated.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R05",
+      "title": "Assessment Landing",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_30 PM.png",
+      "packaged_filename": "reference/R05_ChatGPT Image Jul 23, 2026, 06_03_30 PM.png",
+      "width": 1024,
+      "height": 1536,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "43b90edd4902c9173a0f71cd87f042cc7f2745eb1568d667addf6592620a7999",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-044",
+        "FAI-SCR-045",
+        "FAI-SCR-046"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Hierarchy visual dipertahankan; logic mengikuti Gate B deterministic baseline.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R06",
+      "title": "Morning Ritual",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_34 PM.png",
+      "packaged_filename": "reference/R06_ChatGPT Image Jul 23, 2026, 06_03_34 PM.png",
+      "width": 863,
+      "height": 1823,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "0767dab7fe9fa595ed9034ce0ca305abb5b4cef2a9471de02c76ddf36ef6c8e8",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-022",
+        "FAI-SCR-033"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Visual reference; jangan mengarang product availability atau claim.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R07",
+      "title": "Focus Ritual",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_37 PM.png",
+      "packaged_filename": "reference/R07_ChatGPT Image Jul 23, 2026, 06_03_37 PM.png",
+      "width": 876,
+      "height": 1794,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "046b201e76875061974e5d7eb5ad259cb756e6843b32b73b0e34709a6ee36bf9",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-023",
+        "FAI-SCR-033"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Visual reference; focus wording tidak boleh menjadi klaim fungsi kognitif.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R08",
+      "title": "Soul Ritual",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_44 PM.png",
+      "packaged_filename": "reference/R08_ChatGPT Image Jul 23, 2026, 06_03_44 PM.png",
+      "width": 947,
+      "height": 1661,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "2fdde1fedb7e3b0b2c62092b393e84c109a69d8f0dfd86028ee74cddfdd61fab",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-026"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Visual reference; ritual opsional, singkat, non-treatment.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R09",
+      "title": "Crystal Trinity Signature",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_47 PM.png",
+      "packaged_filename": "reference/R09_ChatGPT Image Jul 23, 2026, 06_03_47 PM.png",
+      "width": 864,
+      "height": 1821,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "b292bc46289da546091fb5af77e1b3417828bdcc5f124231d71c6f6b9e5a7b46",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-027",
+        "FAI-SCR-029"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Crystal hanya simbol/reflection cue/ritual anchor; mapping dan availability gated.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R10",
+      "title": "Rest/Sleep Ritual",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_51 PM.png",
+      "packaged_filename": "reference/R10_ChatGPT Image Jul 23, 2026, 06_03_51 PM.png",
+      "width": 863,
+      "height": 1823,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "6f1fec28873fa88b2bf87e7f08578ea9d0073f75a664d474063e83ee934fd094",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-025"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Sleep language harus non-medical; product availability conditional.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R11",
+      "title": "Shop/Product Catalogue",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_54 PM.png",
+      "packaged_filename": "reference/R11_ChatGPT Image Jul 23, 2026, 06_03_54 PM.png",
+      "width": 862,
+      "height": 1824,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "ec8e1dac24f033c44213f84ea76001df542fcbc0c19b7934da7d4ad8b9fb4c74",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-019"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Visual reference; product data hanya dari Product Master.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R12",
+      "title": "Botanical Tea/Wellness",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_03_58 PM.png",
+      "packaged_filename": "reference/R12_ChatGPT Image Jul 23, 2026, 06_03_58 PM.png",
+      "width": 870,
+      "height": 1808,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "fafe7d7d566e85a51526ac6c96207688032c7ba4d5c84d4aac82bfc762a2907f",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-026"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Visual reference only; tidak mengaktifkan product scope yang belum approved.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R13",
+      "title": "Full Result / The Dreamer",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_01 PM.png",
+      "packaged_filename": "reference/R13_ChatGPT Image Jul 23, 2026, 06_04_01 PM.png",
+      "width": 911,
+      "height": 1726,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "88f029c976e1739221113e1d8f609aa56dd007769bf4a5d9071cf333de26f8aa",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-030",
+        "FAI-SCR-055",
+        "FAI-SCR-057",
+        "FAI-SCR-058",
+        "FAI-SCR-059",
+        "FAI-SCR-060",
+        "FAI-SCR-061",
+        "FAI-SCR-062",
+        "FAI-SCR-063",
+        "FAI-SCR-072"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Primary result visual; mappings/reason codes tidak boleh diinfer dari gambar.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R14",
+      "title": "Shop All",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_06 PM.png",
+      "packaged_filename": "reference/R14_ChatGPT Image Jul 23, 2026, 06_04_06 PM.png",
+      "width": 941,
+      "height": 1672,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "23a8708cc19da9134d734dc293fc6f97400dfa5cbdaa26c3ef7099a83e14b3d9",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-014",
+        "FAI-SCR-019",
+        "FAI-SCR-020"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Visual reference; filter/taxonomy berasal dari approved data contract.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R15",
+      "title": "Community Landing",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_10 PM.png",
+      "packaged_filename": "reference/R15_ChatGPT Image Jul 23, 2026, 06_04_10 PM.png",
+      "width": 793,
+      "height": 1983,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "53aae797b7513f91c64e5d034f963f92e5ec5dd12b0adef038cc664c6320aa08",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-011",
+        "FAI-SCR-084",
+        "FAI-SCR-085"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "R1 hanya Community Lite; internal feed/advanced moderation future.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R16",
+      "title": "Journal Landing",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_14 PM.png",
+      "packaged_filename": "reference/R16_ChatGPT Image Jul 23, 2026, 06_04_14 PM.png",
+      "width": 863,
+      "height": 1823,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "0edc871224b169d321c8b0fc06a887cad8b59c517b83d5354f3d74c8ce615fce",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-012",
+        "FAI-SCR-013"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Editorial journal visual; private journal/raw processing bukan R1.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R17",
+      "title": "The Journey A",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_17 PM.png",
+      "packaged_filename": "reference/R17_ChatGPT Image Jul 23, 2026, 06_04_17 PM.png",
+      "width": 864,
+      "height": 1821,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "ccd7acce03b949bbdf811570bc46dc1239cec836cec58abfa05d292a059d5fcf",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-003",
+        "FAI-SCR-004"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Secondary visual reference; R18/Visual B menjadi production direction.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R18",
+      "title": "The Journey B",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_20 PM.png",
+      "packaged_filename": "reference/R18_ChatGPT Image Jul 23, 2026, 06_04_20 PM.png",
+      "width": 862,
+      "height": 1824,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "5cb426cb5547706f41d89de107a3183cbf668356dcd0749aa4cf4733889dc9aa",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-003",
+        "FAI-SCR-004"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "MASTER VISUAL DIRECTION untuk The Journey; scope/claims tetap mengikuti source hierarchy.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R19",
+      "title": "Brand/About",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_24 PM.png",
+      "packaged_filename": "reference/R19_ChatGPT Image Jul 23, 2026, 06_04_24 PM.png",
+      "width": 864,
+      "height": 1821,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "0723e901b2ccbd2b94174062786a7b0c227b657f5d6dd351dd2d53864fa62226",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-005",
+        "FAI-SCR-006"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Visual reference; legal identity dan claims perlu evidence.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R20",
+      "title": "Contact/Support",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_28 PM.png",
+      "packaged_filename": "reference/R20_ChatGPT Image Jul 23, 2026, 06_04_28 PM.png",
+      "width": 1024,
+      "height": 1536,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "f3ebe6c7288abc530496287590186ce1641f4c8a164c2c1709023ca4c68f2d4a",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-007",
+        "FAI-SCR-008",
+        "FAI-SCR-010",
+        "FAI-SCR-018"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Visual reference; owner, channel dan response expectation harus approved.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R21",
+      "title": "Member Dashboard",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_32 PM.png",
+      "packaged_filename": "reference/R21_ChatGPT Image Jul 23, 2026, 06_04_32 PM.png",
+      "width": 1024,
+      "height": 1536,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "f50a5ee44d63430874921a56574ee5a59472775a8abec32fe1294acd037bdec0",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-002",
+        "FAI-SCR-065",
+        "FAI-SCR-071",
+        "FAI-SCR-072",
+        "FAI-SCR-073",
+        "FAI-SCR-074",
+        "FAI-SCR-076",
+        "FAI-SCR-078",
+        "FAI-SCR-079"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Reference memiliki future-density; R1 menggunakan Dashboard Lite.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R22",
+      "title": "Wide Home",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_35 PM.png",
+      "packaged_filename": "reference/R22_ChatGPT Image Jul 23, 2026, 06_04_35 PM.png",
+      "width": 1536,
+      "height": 1024,
+      "orientation": "landscape",
+      "image_mode": "RGB",
+      "sha256": "8aa797c69e8415541cbf8ad2c51ec17f1e132522b5bf1800a54f4a1d35543505",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-001",
+        "FAI-SCR-021"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Wide reference; pixel parity pada source viewport, responsive parity pada empat breakpoint.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R23",
+      "title": "Rewards Storyboard v1",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_39 PM.png",
+      "packaged_filename": "reference/R23_ChatGPT Image Jul 23, 2026, 06_04_39 PM.png",
+      "width": 1024,
+      "height": 1536,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "ac7e204d257eb4ad82614075d2a6ca3005a8630c78f48181a7e89a280e591fda",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-077"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "FUTURE/REFERENCE; jangan aktifkan redemption, public tier atau rupiah value pada R1.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R24",
+      "title": "Rewards Storyboard v2 / Soul Petals",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_45 PM.png",
+      "packaged_filename": "reference/R24_ChatGPT Image Jul 23, 2026, 06_04_45 PM.png",
+      "width": 1024,
+      "height": 1536,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "c96ec429bfcde0c8816a896b5067bb6948c92fed513e7c02dced4b2eb2185c34",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-076",
+        "FAI-SCR-077"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Gunakan Soul Petals nomenclature; R1 ledger-only sampai Finance approval.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R25",
+      "title": "Community/Member Dashboard",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_50 PM.png",
+      "packaged_filename": "reference/R25_ChatGPT Image Jul 23, 2026, 06_04_50 PM.png",
+      "width": 1024,
+      "height": 1536,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "3a3ab1440cfa69ae92ccb35a357f5ab764a0d47569bccd55483544521b447605",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-002",
+        "FAI-SCR-071",
+        "FAI-SCR-073",
+        "FAI-SCR-079",
+        "FAI-SCR-083",
+        "FAI-SCR-084"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "Hanya module Lite/member yang approved boleh masuk R1.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R26",
+      "title": "Academy Free Course",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_54 PM.png",
+      "packaged_filename": "reference/R26_ChatGPT Image Jul 23, 2026, 06_04_54 PM.png",
+      "width": 1024,
+      "height": 1536,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "8b79d66740f622ce5405f05eb559335babbb56836a959a670e84c4388426e12d",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-086",
+        "FAI-SCR-087"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "R1/P1 atau FUTURE; tidak termasuk R1 launch envelope 704 frames.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    },
+    {
+      "reference_id": "R27",
+      "title": "Private Journal Dashboard",
+      "original_filename": "ChatGPT Image Jul 23, 2026, 06_04_58 PM.png",
+      "packaged_filename": "reference/R27_ChatGPT Image Jul 23, 2026, 06_04_58 PM.png",
+      "width": 1024,
+      "height": 1536,
+      "orientation": "portrait",
+      "image_mode": "RGB",
+      "sha256": "294903373db9a6b88fa22899fb42c99efbf63f170ae0d62a116a660d7a154710",
+      "status": "VISUAL_REFERENCE",
+      "pixel_source": "ORIGINAL USER-PROVIDED PNG",
+      "used_by_base_screens": [
+        "FAI-SCR-088",
+        "FAI-SCR-089",
+        "FAI-SCR-090"
+      ],
+      "parity_mode": "PIXEL_PARITY_AT_SOURCE_VIEWPORT__RESPONSIVE_PARITY_ELSEWHERE",
+      "scope_adjustment": "R1/P1-CONDITIONAL/FUTURE; private-by-default; raw journal tidak masuk AI R1.",
+      "font_evidence_rule": "Raster typography is not sufficient to approve a production font family."
+    }
+  ]
+}
