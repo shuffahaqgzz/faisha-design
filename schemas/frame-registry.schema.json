@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://itsfaisha.local/schemas/frame-registry.schema.json",
+  "title": "ITS FAISHA R1 Frame Registry",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "version",
+    "status",
+    "source",
+    "scope",
+    "stable_id_contract",
+    "native_id_contract",
+    "counts",
+    "records"
+  ],
+  "properties": {
+    "registry_id": {
+      "const": "FAISHA-GC-FRAME-REGISTRY-R1"
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object"
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "base_screen_count",
+        "frame_count",
+        "languages",
+        "breakpoints"
+      ],
+      "properties": {
+        "base_screen_count": {
+          "const": 88
+        },
+        "frame_count": {
+          "const": 704
+        },
+        "languages": {
+          "const": [
+            "ID",
+            "EN"
+          ]
+        },
+        "breakpoints": {
+          "const": [
+            360,
+            768,
+            1024,
+            1440
+          ]
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "base_screens",
+        "frames",
+        "unique_frame_stable_ids"
+      ],
+      "properties": {
+        "base_screens": {
+          "const": 88
+        },
+        "frames": {
+          "const": 704
+        },
+        "unique_frame_stable_ids": {
+          "const": 704
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "minItems": 704,
+      "maxItems": 704,
+      "items": {
+        "type": "object",
+        "required": [
+          "stable_id",
+          "base_screen_id",
+          "language",
+          "breakpoint",
+          "scope",
+          "native_penpot_uuid",
+          "included_in_r1_build"
+        ],
+        "properties": {
+          "stable_id": {
+            "pattern": "^FAI-FRM-[A-Z0-9-]+-(360|768|1024|1440)-(ID|EN)-[0-9]{3}$"
+          },
+          "base_screen_id": {
+            "pattern": "^FAI-SCR-[0-9]{3}$"
+          },
+          "language": {
+            "enum": [
+              "ID",
+              "EN"
+            ]
+          },
+          "breakpoint": {
+            "enum": [
+              360,
+              768,
+              1024,
+              1440
+            ]
+          },
+          "included_in_r1_build": {
+            "const": true
+          },
+          "native_penpot_uuid": {
+            "const": "PENDING_NATIVE_CREATION"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,11 @@
+PASS_WITH_CONTROLLED_BLOCKERS
+Evidence: FAISHA-GC-REGISTER-VALIDATION-001
+Source workbook SHA256: 7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001
+Source: 103 base screens / 14 columns / no blank fields / unique IDs / Seq 1–103.
+Materialized: 824 unique planning frame IDs.
+R1 scope 2B: 88 base screens / 704 unique frame IDs.
+Excluded/reference: 15 base screens / 120 frames.
+Frontend Story coverage: 30 groups / all 88 included base screens.
+Traceability template: 88 rows / eight exact frame Stable IDs per row.
+Materializer output sequence matches packaged registries.
+Controlled blockers: native Penpot build, component source/materialization, DN-GC-001, DN-GC-002, final content/evidence/approval.

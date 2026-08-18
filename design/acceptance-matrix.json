@@ -1,0 +1,920 @@
+{
+  "registry_id": "FAISHA-GC-ACCEPTANCE-01",
+  "version": "0.9.1",
+  "date": "2026-08-18",
+  "status": "DRAFT_TRACEABILITY_INPUT__EXACT_88_SCREEN_COVERAGE",
+  "stories": [
+    {
+      "story_id": "FE-R1-001",
+      "title": "Global shell, navigation, locale dan brand umbrella",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-001",
+        "FAI-SCR-002",
+        "FAI-SCR-003",
+        "FAI-SCR-019"
+      ],
+      "source_references": [
+        "R01",
+        "R14",
+        "R17",
+        "R18",
+        "R22"
+      ],
+      "owner": "Gilang",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Canonical sitemap",
+        "logo master",
+        "locale routing"
+      ],
+      "acceptance_criteria": [
+        "Header/nav usable by keyboard",
+        "ID/EN route parity",
+        "ITS FAISHA™ used; no ®",
+        "Mobile drawer at 360/768",
+        "Active route and cart/account status exposed textually"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-002",
+      "title": "Beranda guest dan returning user",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-001",
+        "FAI-SCR-002"
+      ],
+      "source_references": [
+        "R01",
+        "R21",
+        "R22",
+        "R25"
+      ],
+      "owner": "Gilang",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Brand approval",
+        "consented personalization",
+        "Product Master placeholders"
+      ],
+      "acceptance_criteria": [
+        "Value proposition clear above fold",
+        "Guest CTA to assessment/shop",
+        "Returning CTA to Continue/My Journey",
+        "Hero has poster/reduced-motion fallback",
+        "No unapproved product claim or price"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-003",
+      "title": "The Journey of You dan Self-Alignment Pyramid",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-003",
+        "FAI-SCR-004"
+      ],
+      "source_references": [
+        "R17",
+        "R18"
+      ],
+      "owner": "Gilang",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Owner/IP copy",
+        "claim review"
+      ],
+      "acceptance_criteria": [
+        "R18/Visual B controls production direction",
+        "Pyramid becomes accessible vertical stepper on small screens",
+        "Expanded/collapsed/focus states exist",
+        "Non-clinical language",
+        "One primary CTA per section"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-004",
+      "title": "About, founder dan trust evidence",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-005",
+        "FAI-SCR-006"
+      ],
+      "source_references": [
+        "R19"
+      ],
+      "owner": "Gilang",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Legal identity",
+        "asset rights",
+        "claim evidence"
+      ],
+      "acceptance_criteria": [
+        "Founder/brand content has owner and evidence",
+        "No unsupported social proof",
+        "Images have rights and alt ownership",
+        "Returning CTA may vary without changing page purpose"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-005",
+      "title": "Contact, support, FAQ dan ticket confirmation",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-007",
+        "FAI-SCR-008",
+        "FAI-SCR-009",
+        "FAI-SCR-010"
+      ],
+      "source_references": [
+        "R20"
+      ],
+      "owner": "Gilang/Saidah",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Support taxonomy",
+        "SLA copy",
+        "ticket integration"
+      ],
+      "acceptance_criteria": [
+        "Contact type routes to named owner",
+        "Error preserves valid message",
+        "Success shows reference and next step",
+        "FAQ no-result has recovery",
+        "Order data requested only after verified context"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-006",
+      "title": "Search, discovery dan zero-result recovery",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-014",
+        "FAI-SCR-015",
+        "FAI-SCR-019",
+        "FAI-SCR-020"
+      ],
+      "source_references": [
+        "R11",
+        "R14"
+      ],
+      "owner": "Gilang",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Search index",
+        "taxonomy",
+        "Product Master"
+      ],
+      "acceptance_criteria": [
+        "Filter chips removable",
+        "Mobile filter as accessible bottom sheet",
+        "Result count/Apply visible",
+        "Zero result gives typo/category recovery",
+        "Recommendation does not silently reorder identity result"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-007",
+      "title": "Privacy, terms, consent dan preference baseline",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-016",
+        "FAI-SCR-017",
+        "FAI-SCR-080",
+        "FAI-SCR-081"
+      ],
+      "source_references": [],
+      "owner": "Gilang/Julian",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Gate E legal/privacy approval"
+      ],
+      "acceptance_criteria": [
+        "Reject as easy as accept",
+        "No prechecked marketing",
+        "Purpose/version/effective date visible",
+        "Export/delete uses verification",
+        "Email and WhatsApp consent independent"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-008",
+      "title": "Community Lite dan join eligibility",
+      "scope": "R1/LITE",
+      "screens": [
+        "FAI-SCR-011",
+        "FAI-SCR-085"
+      ],
+      "source_references": [
+        "R15",
+        "R25"
+      ],
+      "owner": "Gilang/Saidah",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Community guidelines",
+        "self-declaration and appeal flow",
+        "moderation readiness",
+        "active community destination"
+      ],
+      "acceptance_criteria": [
+        "Community landing explains R1 Lite scope",
+        "Community join uses self-declaration only",
+        "No KTP, biometric or AI gender inference",
+        "Appeal path is visible",
+        "Join terms and guidelines are explicitly accepted",
+        "R1/P1 Event/Deep Talk detail FAI-SCR-084 is not treated as current build commitment"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-009",
+      "title": "Shop All dan ritual discovery",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-019",
+        "FAI-SCR-021",
+        "FAI-SCR-022",
+        "FAI-SCR-023",
+        "FAI-SCR-027"
+      ],
+      "source_references": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12"
+      ],
+      "owner": "Gilang",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Product Master",
+        "ritual taxonomy",
+        "public claims approval"
+      ],
+      "acceptance_criteria": [
+        "Shop, ritual overview, Morning Ritual, conditional Focus Ritual and Davina Signature collection are represented",
+        "Home, Sleep and Soul Ritual screens remain R1/EXTENDED and are not current build commitments",
+        "Unavailable and coming-soon states are explicit",
+        "Product cards use controlled placeholders when Product Master is gated",
+        "Ritual copy remains optional and non-treatment",
+        "No product CTA is enabled without approved product data"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-010",
+      "title": "PDP simple, variant, recommended, preorder dan out-of-stock",
+      "scope": "R1/P0-CONDITIONAL",
+      "screens": [
+        "FAI-SCR-028",
+        "FAI-SCR-029",
+        "FAI-SCR-030",
+        "FAI-SCR-031",
+        "FAI-SCR-032"
+      ],
+      "source_references": [
+        "R04",
+        "R09",
+        "R13"
+      ],
+      "owner": "Gilang/Faris",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Full Product Master",
+        "stock master",
+        "mapping",
+        "claims"
+      ],
+      "acceptance_criteria": [
+        "Add-to-cart disabled until options valid",
+        "Generic PDP complete without personalization",
+        "Recommendation reason explainable",
+        "Preorder timeline acknowledged",
+        "Out-of-stock alternative follows approved order only"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-011",
+      "title": "Cart, empty cart dan price/state integrity",
+      "scope": "R1/P0-CONDITIONAL",
+      "screens": [
+        "FAI-SCR-034",
+        "FAI-SCR-035"
+      ],
+      "source_references": [],
+      "owner": "Gilang/Faris",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Medusa cart contract",
+        "Product Master",
+        "Finance"
+      ],
+      "acceptance_criteria": [
+        "Price/quantity/stock consistent",
+        "Empty cart has recovery",
+        "Unavailable item cannot proceed",
+        "No Soul Petals cash value or redemption CTA",
+        "Cart preserved across recoverable failure"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-012",
+      "title": "Checkout contact, shipping, payment dan review",
+      "scope": "R1/P0-CONDITIONAL",
+      "screens": [
+        "FAI-SCR-036",
+        "FAI-SCR-037",
+        "FAI-SCR-038"
+      ],
+      "source_references": [],
+      "owner": "Gilang/Faris",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Payment/shipping vendor approval",
+        "privacy",
+        "Finance"
+      ],
+      "acceptance_criteria": [
+        "Single-column mobile checkout",
+        "No hidden fees",
+        "Marketing consent separate",
+        "Total reconciles with cart",
+        "Provider status not color-only",
+        "Valid input preserved on error"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-013",
+      "title": "Payment processing, failure dan idempotent recovery",
+      "scope": "R1/P0-CONDITIONAL",
+      "screens": [
+        "FAI-SCR-039",
+        "FAI-SCR-040"
+      ],
+      "source_references": [],
+      "owner": "Gilang/Faris",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Gateway callback contract",
+        "retry/idempotency"
+      ],
+      "acceptance_criteria": [
+        "Duplicate submission prevented",
+        "Pending state does not fake success",
+        "Failure offers retry/alternate/support",
+        "No double purchase event",
+        "Cart/order state preserved"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-014",
+      "title": "Thank-you, tracking dan post-purchase ritual",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-041",
+        "FAI-SCR-042",
+        "FAI-SCR-043"
+      ],
+      "source_references": [],
+      "owner": "Gilang/Faris/Saidah",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Order/tracking/entitlement contracts"
+      ],
+      "acceptance_criteria": [
+        "Reference selectable and readable",
+        "Unlock pending/success distinguished",
+        "Tracking exception has support path",
+        "Next ritual shown only when mapped content exists",
+        "Refund/revoke state represented"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-015",
+      "title": "Assessment landing, how-it-works, privacy dan resume",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-044",
+        "FAI-SCR-045",
+        "FAI-SCR-046"
+      ],
+      "source_references": [
+        "R05"
+      ],
+      "owner": "Gilang",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Gate B copy",
+        "Gate E privacy",
+        "session contract"
+      ],
+      "acceptance_criteria": [
+        "No account required to start",
+        "18+ confirmation before stored answers",
+        "Purpose/non-diagnostic/training boundary visible",
+        "Resume/expired/conflict/no-session states",
+        "No heavy hero video on mobile"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-016",
+      "title": "12-question structured assessment",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-047",
+        "FAI-SCR-048",
+        "FAI-SCR-049",
+        "FAI-SCR-050",
+        "FAI-SCR-051",
+        "FAI-SCR-052",
+        "FAI-SCR-053"
+      ],
+      "source_references": [],
+      "owner": "Gilang/Faris",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Approved 12-question bank",
+        "answer-option matrix",
+        "question-to-layer template mapping decision",
+        "assessment versioning"
+      ],
+      "acceptance_criteria": [
+        "Approved product requirement remains exactly 12 structured-choice questions with no free text",
+        "Current inventory rows FAI-SCR-047 through FAI-SCR-053 are treated only as seven layer/question templates until Decision Needed DN-GC-001 is closed",
+        "One question is presented per runtime viewport",
+        "Progress text and bar reflect the approved 12-question runtime sequence",
+        "Back navigation does not lose a valid answer",
+        "Continue activates only after a valid answer",
+        "Autosave status is announced accessibly",
+        "No additional base-screen Stable IDs are invented before an approved inventory revision or template-mapping decision"
+      ],
+      "ready_for_development": false,
+      "controlled_conflict": {
+        "decision_id": "DN-GC-001",
+        "approved_requirement": "12 structured-choice questions across seven layers",
+        "inventory_evidence": "Seven question-layer rows FAI-SCR-047 through FAI-SCR-053",
+        "status": "DECISION_NEEDED"
+      }
+    },
+    {
+      "story_id": "FE-R1-017",
+      "title": "Deterministic processing dan guest preview",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-054",
+        "FAI-SCR-055"
+      ],
+      "source_references": [
+        "R13"
+      ],
+      "owner": "Gilang/Faris",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Result schema",
+        "phrase blocks",
+        "fallback"
+      ],
+      "acceptance_criteria": [
+        "No fake typing or intentional delay",
+        "Result shown immediately when ready",
+        "Timeout/error uses deterministic fallback",
+        "No random match percentage",
+        "Preview shown before registration"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-018",
+      "title": "Registration, login, verification dan account merge",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-065",
+        "FAI-SCR-066",
+        "FAI-SCR-067",
+        "FAI-SCR-068",
+        "FAI-SCR-069",
+        "FAI-SCR-070"
+      ],
+      "source_references": [],
+      "owner": "Gilang",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Identity/auth contract",
+        "email delivery",
+        "merge SOP"
+      ],
+      "acceptance_criteria": [
+        "Result token preserved",
+        "Duplicate account never silently merged",
+        "Ownership verified",
+        "Errors do not disclose account existence",
+        "Recovery/support available"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-019",
+      "title": "Registered core result dan confidence language",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-056",
+        "FAI-SCR-057",
+        "FAI-SCR-058",
+        "FAI-SCR-059",
+        "FAI-SCR-060",
+        "FAI-SCR-061",
+        "FAI-SCR-063"
+      ],
+      "source_references": [
+        "R13"
+      ],
+      "owner": "Gilang/Faris/Revyna",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "12 archetype handbook",
+        "phrase approval",
+        "reason codes"
+      ],
+      "acceptance_criteria": [
+        "Seven core result sections in approved order",
+        "Low confidence uses exploratory language",
+        "No permanent identity/diagnosis claim",
+        "Reason explanation excludes raw private answers",
+        "Historical/version status visible where relevant"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-020",
+      "title": "Product recommendation, no-match dan alternatives",
+      "scope": "R1/P0-CONDITIONAL",
+      "screens": [
+        "FAI-SCR-062"
+      ],
+      "source_references": [
+        "R13"
+      ],
+      "owner": "Gilang/Faris",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Product Master",
+        "mapping",
+        "stock state"
+      ],
+      "acceptance_criteria": [
+        "One primary and max two alternatives",
+        "Explicit safe preference overrides inference",
+        "Stock never changes archetype",
+        "No active product returns controlled no-match and internal alert",
+        "DRAFT_NON_PURCHASABLE state supported"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-021",
+      "title": "Crystal Trinity base, one-swap dan locked configuration",
+      "scope": "R1/P0-CONDITIONAL",
+      "screens": [
+        "FAI-SCR-060",
+        "FAI-SCR-028",
+        "FAI-SCR-029"
+      ],
+      "source_references": [
+        "R09",
+        "R13"
+      ],
+      "owner": "Gilang/Faris/Ais",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Approved Crystal matrix",
+        "R&D/QC evidence",
+        "Crystal inventory",
+        "Crystal configuration screen-model decision"
+      ],
+      "acceptance_criteria": [
+        "Crystal Trinity is shown only from the approved matrix",
+        "Crystal wording remains symbolic and non-medical",
+        "Exactly one approved swap can be accepted",
+        "A second swap is rejected",
+        "No silent substitution occurs",
+        "Final configuration is locked and auditable",
+        "Current inventory contains no dedicated Crystal Configuration base page; implementation remains component/state-level unless DN-GC-002 approves an inventory addition"
+      ],
+      "ready_for_development": false,
+      "controlled_conflict": {
+        "decision_id": "DN-GC-002",
+        "inventory_evidence": "No dedicated Crystal Configuration base-screen row",
+        "temporary_traceability": [
+          "FAI-SCR-060",
+          "FAI-SCR-028",
+          "FAI-SCR-029"
+        ],
+        "status": "DECISION_NEEDED"
+      }
+    },
+    {
+      "story_id": "FE-R1-022",
+      "title": "Dashboard Lite dan next best action",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-071"
+      ],
+      "source_references": [
+        "R21",
+        "R25"
+      ],
+      "owner": "Gilang",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Result/order/entitlement contracts"
+      ],
+      "acceptance_criteria": [
+        "Density=Lite",
+        "One high-value next action above fold",
+        "New/saved/customer/locked/loading states",
+        "No private data in public cache",
+        "Locked state explains requirement without shaming"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-023",
+      "title": "My Result dan retake history",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-072"
+      ],
+      "source_references": [
+        "R13",
+        "R21"
+      ],
+      "owner": "Gilang/Faris",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Saved-result access control",
+        "retake policy"
+      ],
+      "acceptance_criteria": [
+        "Available/locked/expired/retake-eligible states",
+        "Retake only after 7×24h",
+        "New result does not overwrite history",
+        "Old order/configuration unchanged",
+        "No public cache"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-024",
+      "title": "My Ritual",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-073"
+      ],
+      "source_references": [
+        "R21",
+        "R25"
+      ],
+      "owner": "Gilang/Revyna",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Ritual mapping/content"
+      ],
+      "acceptance_criteria": [
+        "Ritual optional and ≤ about 5 minutes",
+        "Today/saved/completed/unavailable states",
+        "Completion can be undone where applicable",
+        "No guilt/dependency language",
+        "Product safety respected"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-025",
+      "title": "Orders list dan order detail",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-074",
+        "FAI-SCR-075"
+      ],
+      "source_references": [
+        "R21"
+      ],
+      "owner": "Gilang/Faris/Saidah",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Order/payment/shipping/entitlement API"
+      ],
+      "acceptance_criteria": [
+        "Loading/empty/active/completed/failed/refunded states",
+        "Private order data protected",
+        "Status and support actions explicit",
+        "Entitlement impact shown where relevant"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-026",
+      "title": "Profile, notifications, privacy dan security",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-079",
+        "FAI-SCR-080",
+        "FAI-SCR-081",
+        "FAI-SCR-082"
+      ],
+      "source_references": [
+        "R21",
+        "R25"
+      ],
+      "owner": "Gilang/Julian",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Identity/profile",
+        "consent",
+        "session/device security"
+      ],
+      "acceptance_criteria": [
+        "Email primary ID; phone separate",
+        "Preferences persist",
+        "Export/delete confirmation and re-auth",
+        "Session revoke support",
+        "MFA may be future for customer but admin MFA remains controlled elsewhere"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-027",
+      "title": "Admin result, order dan unlock exception",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-091",
+        "FAI-SCR-092",
+        "FAI-SCR-093",
+        "FAI-SCR-094"
+      ],
+      "source_references": [],
+      "owner": "Gilang/Faris/Julian",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "RBAC",
+        "audit",
+        "support/incident SOP"
+      ],
+      "acceptance_criteria": [
+        "Least privilege",
+        "No unnecessary raw answers in list",
+        "Override includes reason/evidence/approver",
+        "No bypass of product/Crystal evidence",
+        "Access-denied and complaint states"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-028",
+      "title": "Shared loading, empty, error, success, locked, consent dan offline libraries",
+      "scope": "R1/P0",
+      "screens": [
+        "FAI-SCR-095",
+        "FAI-SCR-096",
+        "FAI-SCR-097",
+        "FAI-SCR-098",
+        "FAI-SCR-099",
+        "FAI-SCR-100",
+        "FAI-SCR-101",
+        "FAI-SCR-102",
+        "FAI-SCR-103"
+      ],
+      "source_references": [],
+      "owner": "Gilang/Faris",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Component library",
+        "approved microcopy",
+        "PWA/offline strategy"
+      ],
+      "acceptance_criteria": [
+        "Every state has explanation and recovery",
+        "Loading minimizes CLS and supports reduced motion",
+        "Critical errors are not toast-only",
+        "404/offline have no dead end",
+        "Locked state not manipulative",
+        "Consent no dark pattern"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-029",
+      "title": "Beautiful Soul Journal Lite — landing dan article",
+      "scope": "R1/LITE",
+      "screens": [
+        "FAI-SCR-012",
+        "FAI-SCR-013"
+      ],
+      "source_references": [
+        "VOL2-B35"
+      ],
+      "owner": "Gilang/Revyna",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Content model",
+        "approved article copy",
+        "asset rights",
+        "SEO metadata"
+      ],
+      "acceptance_criteria": [
+        "Public editorial Journal is clearly separated from private My Journal",
+        "R1 contains landing and article only; no private journal editor or raw-journal AI processing",
+        "Article hierarchy remains accessible and readable at 360/768/1024/1440",
+        "Related ritual or product content is shown only when approved",
+        "Empty, loading, error and unavailable-content recovery states are covered"
+      ],
+      "ready_for_development": false
+    },
+    {
+      "story_id": "FE-R1-030",
+      "title": "Shipping, returns dan refund policy",
+      "scope": "R1/P0-CONDITIONAL",
+      "screens": [
+        "FAI-SCR-018"
+      ],
+      "source_references": [
+        "VOL2-B27",
+        "GATE-E"
+      ],
+      "owner": "Julian/Faris/Revyna",
+      "ticket_id": "PENDING_GITHUB",
+      "test_id": "PENDING_QA",
+      "dependencies": [
+        "Approved shipping provider",
+        "returns/refund policy",
+        "legal/privacy review"
+      ],
+      "acceptance_criteria": [
+        "Policy copy reflects approved operations and legal decisions only",
+        "Delivery estimates and exclusions are not invented",
+        "Return, refund and cancellation paths link to support",
+        "ID and EN versions have semantic parity",
+        "Page remains blocked from final approval until Gate E and provider dependencies close"
+      ],
+      "ready_for_development": false
+    }
+  ],
+  "coverage": {
+    "included_base_screens": 88,
+    "base_screens_with_exact_story_reference": 88,
+    "missing_included_base_screens": [],
+    "out_of_scope_screen_references": [],
+    "story_groups": 30,
+    "controlled_decisions_needed": [
+      "DN-GC-001",
+      "DN-GC-002"
+    ]
+  }
+}

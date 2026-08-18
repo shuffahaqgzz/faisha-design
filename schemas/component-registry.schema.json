@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://itsfaisha.local/schemas/component-registry.schema.json",
+  "title": "ITS FAISHA Component Registry Contract",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "version",
+    "status",
+    "upstream_planning_registry",
+    "rebuild_policy",
+    "required_metadata"
+  ],
+  "properties": {
+    "registry_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,49 @@
+{
+  "evidence_id": "FAISHA-GC-REGISTER-VALIDATION-001",
+  "version": "0.9.1",
+  "date": "2026-08-18",
+  "status": "PASS_WITH_CONTROLLED_BLOCKERS",
+  "source_workbook": {
+    "path": "source/Complete Frame Inventory v1.0.xlsx",
+    "sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+    "sheet": "Sheet1",
+    "range": "A1:N104"
+  },
+  "checks": {
+    "source_records": 103,
+    "source_columns": 14,
+    "blank_source_fields": 0,
+    "duplicate_base_ids": 0,
+    "continuous_seq_1_103": true,
+    "base_id_matches_seq": true,
+    "scope_counts": {
+      "FUTURE/REFERENCE": 4,
+      "R1/EXTENDED": 6,
+      "R1/LITE": 4,
+      "R1/P0": 69,
+      "R1/P0-CONDITIONAL": 15,
+      "R1/P1": 3,
+      "R1/P1-CONDITIONAL": 2
+    },
+    "planned_frame_records": 824,
+    "unique_planned_frame_ids": 824,
+    "r1_base_screens": 88,
+    "r1_frame_records": 704,
+    "unique_r1_frame_ids": 704,
+    "excluded_reference_base_screens": 15,
+    "excluded_reference_frames": 120,
+    "frontend_story_groups": 30,
+    "frontend_story_screen_coverage": 88,
+    "traceability_rows": 88,
+    "prototype_flows": 8,
+    "visual_reference_files": 27,
+    "materializer_sequence_matches_registry": true
+  },
+  "controlled_blockers": [
+    "Native Penpot file, pages, frames, components and UUIDs pending",
+    "Exact 171-component source records pending",
+    "DN-GC-001 assessment question-frame model open",
+    "DN-GC-002 Crystal configuration screen model open",
+    "Final foundations, content, Product/Crystal/provider evidence and approvals pending"
+  ]
+}

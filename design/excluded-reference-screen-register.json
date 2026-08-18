@@ -1,0 +1,5057 @@
+{
+  "registry_id": "FAISHA-GC-EXCLUDED-REFERENCE-SCREEN-REGISTER",
+  "version": "0.9.1",
+  "date": "2026-08-18",
+  "status": "CONTROLLED_EXCLUSION_AND_REFERENCE_REGISTER",
+  "source": {
+    "filename": "Complete Frame Inventory v1.0.xlsx",
+    "sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+    "sheet": "Sheet1",
+    "range": "A1:N104",
+    "header_row": 1,
+    "data_rows": 103
+  },
+  "counts": {
+    "base_screens": 15,
+    "frames": 120,
+    "scope_counts": {
+      "FUTURE/REFERENCE": 4,
+      "R1/EXTENDED": 6,
+      "R1/P1": 3,
+      "R1/P1-CONDITIONAL": 2
+    }
+  },
+  "base_screens": [
+    {
+      "seq": 24,
+      "base_id": "FAI-SCR-024",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "HOME",
+      "title_id": "Home Ritual",
+      "title_en": "Home Ritual",
+      "route": "/rituals/home",
+      "scope": "R1/EXTENDED",
+      "gate": "Product availability + safety copy",
+      "source": "R03,VOL2-B21/B23",
+      "states": "default, room-selected, safety-open",
+      "flow": "COMMERCE",
+      "notes": "Candle/diffuser/textile safety required.",
+      "source_row": 25,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-RITUAL-HOME-360-ID-024",
+        "FAI-FRM-RITUAL-HOME-768-ID-024",
+        "FAI-FRM-RITUAL-HOME-1024-ID-024",
+        "FAI-FRM-RITUAL-HOME-1440-ID-024",
+        "FAI-FRM-RITUAL-HOME-360-EN-024",
+        "FAI-FRM-RITUAL-HOME-768-EN-024",
+        "FAI-FRM-RITUAL-HOME-1024-EN-024",
+        "FAI-FRM-RITUAL-HOME-1440-EN-024"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 25,
+      "base_id": "FAI-SCR-025",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SLEEP",
+      "title_id": "Sleep Ritual",
+      "title_en": "Sleep Ritual",
+      "route": "/rituals/sleep",
+      "scope": "R1/EXTENDED",
+      "gate": "Product availability + safety/claims approval",
+      "source": "R02,R10,VOL2-B21/B23",
+      "states": "default, sleep-variant, safety-open",
+      "flow": "COMMERCE",
+      "notes": "Non-medical sleep language only.",
+      "source_row": 26,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-RITUAL-SLEEP-360-ID-025",
+        "FAI-FRM-RITUAL-SLEEP-768-ID-025",
+        "FAI-FRM-RITUAL-SLEEP-1024-ID-025",
+        "FAI-FRM-RITUAL-SLEEP-1440-ID-025",
+        "FAI-FRM-RITUAL-SLEEP-360-EN-025",
+        "FAI-FRM-RITUAL-SLEEP-768-EN-025",
+        "FAI-FRM-RITUAL-SLEEP-1024-EN-025",
+        "FAI-FRM-RITUAL-SLEEP-1440-EN-025"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 26,
+      "base_id": "FAI-SCR-026",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SOUL",
+      "title_id": "Soul Ritual",
+      "title_en": "Soul Ritual",
+      "route": "/rituals/soul",
+      "scope": "R1/EXTENDED",
+      "gate": "Ingredient/content approval",
+      "source": "R08,R12,VOL2-B21/B24",
+      "states": "default, moment-selected, prompt-save",
+      "flow": "COMMERCE,RELATIONSHIP",
+      "notes": "Content remains valuable without purchase.",
+      "source_row": 27,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-RITUAL-SOUL-360-ID-026",
+        "FAI-FRM-RITUAL-SOUL-768-ID-026",
+        "FAI-FRM-RITUAL-SOUL-1024-ID-026",
+        "FAI-FRM-RITUAL-SOUL-1440-ID-026",
+        "FAI-FRM-RITUAL-SOUL-360-EN-026",
+        "FAI-FRM-RITUAL-SOUL-768-EN-026",
+        "FAI-FRM-RITUAL-SOUL-1024-EN-026",
+        "FAI-FRM-RITUAL-SOUL-1440-EN-026"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 33,
+      "base_id": "FAI-SCR-033",
+      "group": "B — Commerce & Rituals",
+      "area": "BUNDLE",
+      "screen": "COMPOSER",
+      "title_id": "Penyusun Ritual Set",
+      "title_en": "Ritual Set Composer",
+      "route": "/bundle/[slug]",
+      "scope": "R1/EXTENDED",
+      "gate": "Bundle product rules + finance approval",
+      "source": "R02,R03,R06,R07,VOL2-B26",
+      "states": "default, selection-incomplete, summary, invalid-combination",
+      "flow": "COMMERCE",
+      "notes": "Summary, stock and price update after every change.",
+      "source_row": 34,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-BUNDLE-COMPOSER-360-ID-033",
+        "FAI-FRM-BUNDLE-COMPOSER-768-ID-033",
+        "FAI-FRM-BUNDLE-COMPOSER-1024-ID-033",
+        "FAI-FRM-BUNDLE-COMPOSER-1440-ID-033",
+        "FAI-FRM-BUNDLE-COMPOSER-360-EN-033",
+        "FAI-FRM-BUNDLE-COMPOSER-768-EN-033",
+        "FAI-FRM-BUNDLE-COMPOSER-1024-EN-033",
+        "FAI-FRM-BUNDLE-COMPOSER-1440-EN-033"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 64,
+      "base_id": "FAI-SCR-064",
+      "group": "C — Assessment & Personalized Result",
+      "area": "RESULT",
+      "screen": "SHARE",
+      "title_id": "Pratinjau Bagikan Hasil",
+      "title_en": "Share Result Preview",
+      "route": "/my-result/[id]/share",
+      "scope": "R1/EXTENDED",
+      "gate": "Privacy/share policy + renderer",
+      "source": "VOL2-B32",
+      "states": "default-safe, fields-selected, link-created, revoked",
+      "flow": "ASSESSMENT,REFERRAL",
+      "notes": "Default includes only archetype + approved descriptors.",
+      "source_row": 65,
+      "page_key": "06_R1_ASSESSMENT_RESULT",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-RESULT-SHARE-360-ID-064",
+        "FAI-FRM-RESULT-SHARE-768-ID-064",
+        "FAI-FRM-RESULT-SHARE-1024-ID-064",
+        "FAI-FRM-RESULT-SHARE-1440-ID-064",
+        "FAI-FRM-RESULT-SHARE-360-EN-064",
+        "FAI-FRM-RESULT-SHARE-768-EN-064",
+        "FAI-FRM-RESULT-SHARE-1024-EN-064",
+        "FAI-FRM-RESULT-SHARE-1440-EN-064"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 76,
+      "base_id": "FAI-SCR-076",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "LEDGER",
+      "title_id": "Ledger Soul Petals",
+      "title_en": "Soul Petals Ledger",
+      "route": "/account/rewards",
+      "scope": "R1/EXTENDED",
+      "gate": "Finance final + auditable ledger",
+      "source": "R21,R24,VOL2-B37/B40",
+      "states": "disabled, ledger-only, empty, earned, reversed",
+      "flow": "RETURNING",
+      "notes": "R1 ledger-only; no redemption/value/tier public until approval.",
+      "source_row": 77,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-REWARDS-LEDGER-360-ID-076",
+        "FAI-FRM-REWARDS-LEDGER-768-ID-076",
+        "FAI-FRM-REWARDS-LEDGER-1024-ID-076",
+        "FAI-FRM-REWARDS-LEDGER-1440-ID-076",
+        "FAI-FRM-REWARDS-LEDGER-360-EN-076",
+        "FAI-FRM-REWARDS-LEDGER-768-EN-076",
+        "FAI-FRM-REWARDS-LEDGER-1024-EN-076",
+        "FAI-FRM-REWARDS-LEDGER-1440-EN-076"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 77,
+      "base_id": "FAI-SCR-077",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "STORY",
+      "title_id": "Beautiful Soul Rewards Overview",
+      "title_en": "Beautiful Soul Rewards Overview",
+      "route": "/rewards",
+      "scope": "FUTURE/REFERENCE",
+      "gate": "Finance + reward policy + change request",
+      "source": "R23,R24,VOL2-B37",
+      "states": "reference, future-tier, disabled-cta",
+      "flow": "REFERENCE",
+      "notes": "Design now; not Ready for Development. Soul Petals nomenclature only.",
+      "source_row": 78,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "REFERENCE_ONLY",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-REWARDS-STORY-360-ID-077",
+        "FAI-FRM-REWARDS-STORY-768-ID-077",
+        "FAI-FRM-REWARDS-STORY-1024-ID-077",
+        "FAI-FRM-REWARDS-STORY-1440-ID-077",
+        "FAI-FRM-REWARDS-STORY-360-EN-077",
+        "FAI-FRM-REWARDS-STORY-768-EN-077",
+        "FAI-FRM-REWARDS-STORY-1024-EN-077",
+        "FAI-FRM-REWARDS-STORY-1440-EN-077"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 78,
+      "base_id": "FAI-SCR-078",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACCOUNT",
+      "screen": "WISHLIST",
+      "title_id": "Wishlist",
+      "title_en": "Wishlist",
+      "route": "/account/wishlist",
+      "scope": "R1/P1",
+      "gate": "Stock/price opt-in behavior",
+      "source": "R21,VOL2-B40",
+      "states": "empty, items, out-of-stock, changed-price",
+      "flow": "RETURNING",
+      "notes": "Notifications only with opt-in.",
+      "source_row": 79,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-ACCOUNT-WISHLIST-360-ID-078",
+        "FAI-FRM-ACCOUNT-WISHLIST-768-ID-078",
+        "FAI-FRM-ACCOUNT-WISHLIST-1024-ID-078",
+        "FAI-FRM-ACCOUNT-WISHLIST-1440-ID-078",
+        "FAI-FRM-ACCOUNT-WISHLIST-360-EN-078",
+        "FAI-FRM-ACCOUNT-WISHLIST-768-EN-078",
+        "FAI-FRM-ACCOUNT-WISHLIST-1024-EN-078",
+        "FAI-FRM-ACCOUNT-WISHLIST-1440-EN-078"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 83,
+      "base_id": "FAI-SCR-083",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "MEMBERHOME",
+      "title_id": "Beranda Member Community",
+      "title_en": "Community Member Home",
+      "route": "/community/home",
+      "scope": "FUTURE/REFERENCE",
+      "gate": "Moderation, privacy and operations readiness",
+      "source": "R25,VOL2-B33/B34",
+      "states": "feed, empty, muted, report-menu",
+      "flow": "RELATIONSHIP,REFERENCE",
+      "notes": "Full feed deferred; design retained as future reference.",
+      "source_row": 84,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "REFERENCE_ONLY",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-COMMUNITY-MEMBERHOME-360-ID-083",
+        "FAI-FRM-COMMUNITY-MEMBERHOME-768-ID-083",
+        "FAI-FRM-COMMUNITY-MEMBERHOME-1024-ID-083",
+        "FAI-FRM-COMMUNITY-MEMBERHOME-1440-ID-083",
+        "FAI-FRM-COMMUNITY-MEMBERHOME-360-EN-083",
+        "FAI-FRM-COMMUNITY-MEMBERHOME-768-EN-083",
+        "FAI-FRM-COMMUNITY-MEMBERHOME-1024-EN-083",
+        "FAI-FRM-COMMUNITY-MEMBERHOME-1440-EN-083"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 84,
+      "base_id": "FAI-SCR-084",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "EVENT",
+      "title_id": "Detail Event / Deep Talk",
+      "title_en": "Event / Deep Talk Detail",
+      "route": "/community/events/[slug]",
+      "scope": "R1/P1",
+      "gate": "Host, recording, moderation, platform rules",
+      "source": "R15,R25,VOL2-B34",
+      "states": "upcoming, registered, live, replay, cancelled",
+      "flow": "RELATIONSHIP",
+      "notes": "Recording consent/timezone/platform clear.",
+      "source_row": 85,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-COMMUNITY-EVENT-360-ID-084",
+        "FAI-FRM-COMMUNITY-EVENT-768-ID-084",
+        "FAI-FRM-COMMUNITY-EVENT-1024-ID-084",
+        "FAI-FRM-COMMUNITY-EVENT-1440-ID-084",
+        "FAI-FRM-COMMUNITY-EVENT-360-EN-084",
+        "FAI-FRM-COMMUNITY-EVENT-768-EN-084",
+        "FAI-FRM-COMMUNITY-EVENT-1024-EN-084",
+        "FAI-FRM-COMMUNITY-EVENT-1440-EN-084"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 86,
+      "base_id": "FAI-SCR-086",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "LANDING",
+      "title_id": "Kursus Gratis Beautiful Soul",
+      "title_en": "Beautiful Soul Free Course",
+      "route": "/academy/free-course",
+      "scope": "R1/P1",
+      "gate": "Course content + enrollment integration",
+      "source": "R26,VOL2-B36",
+      "states": "visitor, enrolled, capacity-full",
+      "flow": "RELATIONSHIP",
+      "notes": "Capacity permitting; not a P0 launch blocker.",
+      "source_row": 87,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-ACADEMY-LANDING-360-ID-086",
+        "FAI-FRM-ACADEMY-LANDING-768-ID-086",
+        "FAI-FRM-ACADEMY-LANDING-1024-ID-086",
+        "FAI-FRM-ACADEMY-LANDING-1440-ID-086",
+        "FAI-FRM-ACADEMY-LANDING-360-EN-086",
+        "FAI-FRM-ACADEMY-LANDING-768-EN-086",
+        "FAI-FRM-ACADEMY-LANDING-1024-EN-086",
+        "FAI-FRM-ACADEMY-LANDING-1440-EN-086"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 87,
+      "base_id": "FAI-SCR-087",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "MODULE",
+      "title_id": "Detail Modul Kursus",
+      "title_en": "Course Module Detail",
+      "route": "/academy/course/[slug]/lesson/[id]",
+      "scope": "FUTURE/REFERENCE",
+      "gate": "LMS/progress/accessibility readiness",
+      "source": "R26,VOL2-B36",
+      "states": "locked, available, in-progress, complete",
+      "flow": "REFERENCE",
+      "notes": "Future learning dashboard behavior.",
+      "source_row": 88,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "REFERENCE_ONLY",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-ACADEMY-MODULE-360-ID-087",
+        "FAI-FRM-ACADEMY-MODULE-768-ID-087",
+        "FAI-FRM-ACADEMY-MODULE-1024-ID-087",
+        "FAI-FRM-ACADEMY-MODULE-1440-ID-087",
+        "FAI-FRM-ACADEMY-MODULE-360-EN-087",
+        "FAI-FRM-ACADEMY-MODULE-768-EN-087",
+        "FAI-FRM-ACADEMY-MODULE-1024-EN-087",
+        "FAI-FRM-ACADEMY-MODULE-1440-EN-087"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 88,
+      "base_id": "FAI-SCR-088",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "PRIVATEHOME",
+      "title_id": "My Journal — Beranda",
+      "title_en": "My Journal — Home",
+      "route": "/my-journal",
+      "scope": "R1/P1-CONDITIONAL",
+      "gate": "Privacy/access/autosave + no AI raw-journal processing",
+      "source": "R27,VOL2-B35/B39",
+      "states": "empty, today, streak, saved-draft, loading",
+      "flow": "RELATIONSHIP",
+      "notes": "Private by default; raw journal not sent to AI in R1.",
+      "source_row": 89,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-JOURNAL-PRIVATEHOME-360-ID-088",
+        "FAI-FRM-JOURNAL-PRIVATEHOME-768-ID-088",
+        "FAI-FRM-JOURNAL-PRIVATEHOME-1024-ID-088",
+        "FAI-FRM-JOURNAL-PRIVATEHOME-1440-ID-088",
+        "FAI-FRM-JOURNAL-PRIVATEHOME-360-EN-088",
+        "FAI-FRM-JOURNAL-PRIVATEHOME-768-EN-088",
+        "FAI-FRM-JOURNAL-PRIVATEHOME-1024-EN-088",
+        "FAI-FRM-JOURNAL-PRIVATEHOME-1440-EN-088"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 89,
+      "base_id": "FAI-SCR-089",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "EDITOR",
+      "title_id": "Tulis Refleksi",
+      "title_en": "Write Reflection",
+      "route": "/my-journal/new",
+      "scope": "R1/P1-CONDITIONAL",
+      "gate": "Private storage/autosave/delete rules",
+      "source": "R27,VOL2-B35",
+      "states": "draft, autosaving, saved, error-recovered",
+      "flow": "RELATIONSHIP",
+      "notes": "No public publish by default.",
+      "source_row": 90,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-JOURNAL-EDITOR-360-ID-089",
+        "FAI-FRM-JOURNAL-EDITOR-768-ID-089",
+        "FAI-FRM-JOURNAL-EDITOR-1024-ID-089",
+        "FAI-FRM-JOURNAL-EDITOR-1440-ID-089",
+        "FAI-FRM-JOURNAL-EDITOR-360-EN-089",
+        "FAI-FRM-JOURNAL-EDITOR-768-EN-089",
+        "FAI-FRM-JOURNAL-EDITOR-1024-EN-089",
+        "FAI-FRM-JOURNAL-EDITOR-1440-EN-089"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "seq": 90,
+      "base_id": "FAI-SCR-090",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "HISTORY",
+      "title_id": "Riwayat & Insight Journal",
+      "title_en": "Journal History & Insights",
+      "route": "/my-journal/history",
+      "scope": "FUTURE/REFERENCE",
+      "gate": "Privacy + analytics ethics + product decision",
+      "source": "R27,VOL2-B39",
+      "states": "empty, history, weekly, monthly",
+      "flow": "REFERENCE",
+      "notes": "No inference/AI processing from raw journal in R1.",
+      "source_row": 91,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "included_in_r1_build": false,
+      "build_commitment": "REFERENCE_ONLY",
+      "planned_frame_count": 8,
+      "r1_frame_count": 0,
+      "frame_stable_ids_all": [
+        "FAI-FRM-JOURNAL-HISTORY-360-ID-090",
+        "FAI-FRM-JOURNAL-HISTORY-768-ID-090",
+        "FAI-FRM-JOURNAL-HISTORY-1024-ID-090",
+        "FAI-FRM-JOURNAL-HISTORY-1440-ID-090",
+        "FAI-FRM-JOURNAL-HISTORY-360-EN-090",
+        "FAI-FRM-JOURNAL-HISTORY-768-EN-090",
+        "FAI-FRM-JOURNAL-HISTORY-1024-EN-090",
+        "FAI-FRM-JOURNAL-HISTORY-1440-EN-090"
+      ],
+      "frame_stable_ids_r1": [],
+      "native_penpot_page_uuid": "PENDING_NATIVE_PAGE_CREATION",
+      "ready_for_development": false
+    }
+  ],
+  "frames": [
+    {
+      "stable_id": "FAI-FRM-RITUAL-HOME-360-ID-024",
+      "base_screen_id": "FAI-SCR-024",
+      "seq": 24,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "HOME",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-024 · Home Ritual · ID · 360",
+      "title": "Home Ritual",
+      "route": "/rituals/home",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety copy",
+      "source_references": [
+        "R03",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "room-selected",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Candle/diffuser/textile safety required.",
+      "source_inventory_row": 25,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-HOME-768-ID-024",
+      "base_screen_id": "FAI-SCR-024",
+      "seq": 24,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "HOME",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-024 · Home Ritual · ID · 768",
+      "title": "Home Ritual",
+      "route": "/rituals/home",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety copy",
+      "source_references": [
+        "R03",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "room-selected",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Candle/diffuser/textile safety required.",
+      "source_inventory_row": 25,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-HOME-1024-ID-024",
+      "base_screen_id": "FAI-SCR-024",
+      "seq": 24,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "HOME",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-024 · Home Ritual · ID · 1024",
+      "title": "Home Ritual",
+      "route": "/rituals/home",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety copy",
+      "source_references": [
+        "R03",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "room-selected",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Candle/diffuser/textile safety required.",
+      "source_inventory_row": 25,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-HOME-1440-ID-024",
+      "base_screen_id": "FAI-SCR-024",
+      "seq": 24,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "HOME",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-024 · Home Ritual · ID · 1440",
+      "title": "Home Ritual",
+      "route": "/rituals/home",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety copy",
+      "source_references": [
+        "R03",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "room-selected",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Candle/diffuser/textile safety required.",
+      "source_inventory_row": 25,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-HOME-360-EN-024",
+      "base_screen_id": "FAI-SCR-024",
+      "seq": 24,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "HOME",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-024 · Home Ritual · EN · 360",
+      "title": "Home Ritual",
+      "route": "/rituals/home",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety copy",
+      "source_references": [
+        "R03",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "room-selected",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Candle/diffuser/textile safety required.",
+      "source_inventory_row": 25,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-HOME-768-EN-024",
+      "base_screen_id": "FAI-SCR-024",
+      "seq": 24,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "HOME",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-024 · Home Ritual · EN · 768",
+      "title": "Home Ritual",
+      "route": "/rituals/home",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety copy",
+      "source_references": [
+        "R03",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "room-selected",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Candle/diffuser/textile safety required.",
+      "source_inventory_row": 25,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-HOME-1024-EN-024",
+      "base_screen_id": "FAI-SCR-024",
+      "seq": 24,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "HOME",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-024 · Home Ritual · EN · 1024",
+      "title": "Home Ritual",
+      "route": "/rituals/home",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety copy",
+      "source_references": [
+        "R03",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "room-selected",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Candle/diffuser/textile safety required.",
+      "source_inventory_row": 25,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-HOME-1440-EN-024",
+      "base_screen_id": "FAI-SCR-024",
+      "seq": 24,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "HOME",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-024 · Home Ritual · EN · 1440",
+      "title": "Home Ritual",
+      "route": "/rituals/home",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety copy",
+      "source_references": [
+        "R03",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "room-selected",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Candle/diffuser/textile safety required.",
+      "source_inventory_row": 25,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SLEEP-360-ID-025",
+      "base_screen_id": "FAI-SCR-025",
+      "seq": 25,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SLEEP",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-025 · Sleep Ritual · ID · 360",
+      "title": "Sleep Ritual",
+      "route": "/rituals/sleep",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety/claims approval",
+      "source_references": [
+        "R02",
+        "R10",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "sleep-variant",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Non-medical sleep language only.",
+      "source_inventory_row": 26,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SLEEP-768-ID-025",
+      "base_screen_id": "FAI-SCR-025",
+      "seq": 25,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SLEEP",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-025 · Sleep Ritual · ID · 768",
+      "title": "Sleep Ritual",
+      "route": "/rituals/sleep",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety/claims approval",
+      "source_references": [
+        "R02",
+        "R10",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "sleep-variant",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Non-medical sleep language only.",
+      "source_inventory_row": 26,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SLEEP-1024-ID-025",
+      "base_screen_id": "FAI-SCR-025",
+      "seq": 25,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SLEEP",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-025 · Sleep Ritual · ID · 1024",
+      "title": "Sleep Ritual",
+      "route": "/rituals/sleep",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety/claims approval",
+      "source_references": [
+        "R02",
+        "R10",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "sleep-variant",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Non-medical sleep language only.",
+      "source_inventory_row": 26,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SLEEP-1440-ID-025",
+      "base_screen_id": "FAI-SCR-025",
+      "seq": 25,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SLEEP",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-025 · Sleep Ritual · ID · 1440",
+      "title": "Sleep Ritual",
+      "route": "/rituals/sleep",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety/claims approval",
+      "source_references": [
+        "R02",
+        "R10",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "sleep-variant",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Non-medical sleep language only.",
+      "source_inventory_row": 26,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SLEEP-360-EN-025",
+      "base_screen_id": "FAI-SCR-025",
+      "seq": 25,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SLEEP",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-025 · Sleep Ritual · EN · 360",
+      "title": "Sleep Ritual",
+      "route": "/rituals/sleep",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety/claims approval",
+      "source_references": [
+        "R02",
+        "R10",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "sleep-variant",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Non-medical sleep language only.",
+      "source_inventory_row": 26,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SLEEP-768-EN-025",
+      "base_screen_id": "FAI-SCR-025",
+      "seq": 25,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SLEEP",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-025 · Sleep Ritual · EN · 768",
+      "title": "Sleep Ritual",
+      "route": "/rituals/sleep",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety/claims approval",
+      "source_references": [
+        "R02",
+        "R10",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "sleep-variant",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Non-medical sleep language only.",
+      "source_inventory_row": 26,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SLEEP-1024-EN-025",
+      "base_screen_id": "FAI-SCR-025",
+      "seq": 25,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SLEEP",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-025 · Sleep Ritual · EN · 1024",
+      "title": "Sleep Ritual",
+      "route": "/rituals/sleep",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety/claims approval",
+      "source_references": [
+        "R02",
+        "R10",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "sleep-variant",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Non-medical sleep language only.",
+      "source_inventory_row": 26,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SLEEP-1440-EN-025",
+      "base_screen_id": "FAI-SCR-025",
+      "seq": 25,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SLEEP",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-025 · Sleep Ritual · EN · 1440",
+      "title": "Sleep Ritual",
+      "route": "/rituals/sleep",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Product availability + safety/claims approval",
+      "source_references": [
+        "R02",
+        "R10",
+        "VOL2-B21/B23"
+      ],
+      "states": [
+        "default",
+        "sleep-variant",
+        "safety-open"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Non-medical sleep language only.",
+      "source_inventory_row": 26,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SOUL-360-ID-026",
+      "base_screen_id": "FAI-SCR-026",
+      "seq": 26,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SOUL",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-026 · Soul Ritual · ID · 360",
+      "title": "Soul Ritual",
+      "route": "/rituals/soul",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Ingredient/content approval",
+      "source_references": [
+        "R08",
+        "R12",
+        "VOL2-B21/B24"
+      ],
+      "states": [
+        "default",
+        "moment-selected",
+        "prompt-save"
+      ],
+      "flows": [
+        "COMMERCE",
+        "RELATIONSHIP"
+      ],
+      "notes": "Content remains valuable without purchase.",
+      "source_inventory_row": 27,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SOUL-768-ID-026",
+      "base_screen_id": "FAI-SCR-026",
+      "seq": 26,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SOUL",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-026 · Soul Ritual · ID · 768",
+      "title": "Soul Ritual",
+      "route": "/rituals/soul",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Ingredient/content approval",
+      "source_references": [
+        "R08",
+        "R12",
+        "VOL2-B21/B24"
+      ],
+      "states": [
+        "default",
+        "moment-selected",
+        "prompt-save"
+      ],
+      "flows": [
+        "COMMERCE",
+        "RELATIONSHIP"
+      ],
+      "notes": "Content remains valuable without purchase.",
+      "source_inventory_row": 27,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SOUL-1024-ID-026",
+      "base_screen_id": "FAI-SCR-026",
+      "seq": 26,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SOUL",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-026 · Soul Ritual · ID · 1024",
+      "title": "Soul Ritual",
+      "route": "/rituals/soul",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Ingredient/content approval",
+      "source_references": [
+        "R08",
+        "R12",
+        "VOL2-B21/B24"
+      ],
+      "states": [
+        "default",
+        "moment-selected",
+        "prompt-save"
+      ],
+      "flows": [
+        "COMMERCE",
+        "RELATIONSHIP"
+      ],
+      "notes": "Content remains valuable without purchase.",
+      "source_inventory_row": 27,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SOUL-1440-ID-026",
+      "base_screen_id": "FAI-SCR-026",
+      "seq": 26,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SOUL",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-026 · Soul Ritual · ID · 1440",
+      "title": "Soul Ritual",
+      "route": "/rituals/soul",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Ingredient/content approval",
+      "source_references": [
+        "R08",
+        "R12",
+        "VOL2-B21/B24"
+      ],
+      "states": [
+        "default",
+        "moment-selected",
+        "prompt-save"
+      ],
+      "flows": [
+        "COMMERCE",
+        "RELATIONSHIP"
+      ],
+      "notes": "Content remains valuable without purchase.",
+      "source_inventory_row": 27,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SOUL-360-EN-026",
+      "base_screen_id": "FAI-SCR-026",
+      "seq": 26,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SOUL",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-026 · Soul Ritual · EN · 360",
+      "title": "Soul Ritual",
+      "route": "/rituals/soul",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Ingredient/content approval",
+      "source_references": [
+        "R08",
+        "R12",
+        "VOL2-B21/B24"
+      ],
+      "states": [
+        "default",
+        "moment-selected",
+        "prompt-save"
+      ],
+      "flows": [
+        "COMMERCE",
+        "RELATIONSHIP"
+      ],
+      "notes": "Content remains valuable without purchase.",
+      "source_inventory_row": 27,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SOUL-768-EN-026",
+      "base_screen_id": "FAI-SCR-026",
+      "seq": 26,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SOUL",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-026 · Soul Ritual · EN · 768",
+      "title": "Soul Ritual",
+      "route": "/rituals/soul",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Ingredient/content approval",
+      "source_references": [
+        "R08",
+        "R12",
+        "VOL2-B21/B24"
+      ],
+      "states": [
+        "default",
+        "moment-selected",
+        "prompt-save"
+      ],
+      "flows": [
+        "COMMERCE",
+        "RELATIONSHIP"
+      ],
+      "notes": "Content remains valuable without purchase.",
+      "source_inventory_row": 27,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SOUL-1024-EN-026",
+      "base_screen_id": "FAI-SCR-026",
+      "seq": 26,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SOUL",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-026 · Soul Ritual · EN · 1024",
+      "title": "Soul Ritual",
+      "route": "/rituals/soul",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Ingredient/content approval",
+      "source_references": [
+        "R08",
+        "R12",
+        "VOL2-B21/B24"
+      ],
+      "states": [
+        "default",
+        "moment-selected",
+        "prompt-save"
+      ],
+      "flows": [
+        "COMMERCE",
+        "RELATIONSHIP"
+      ],
+      "notes": "Content remains valuable without purchase.",
+      "source_inventory_row": 27,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RITUAL-SOUL-1440-EN-026",
+      "base_screen_id": "FAI-SCR-026",
+      "seq": 26,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "RITUAL",
+      "screen": "SOUL",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-026 · Soul Ritual · EN · 1440",
+      "title": "Soul Ritual",
+      "route": "/rituals/soul",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Ingredient/content approval",
+      "source_references": [
+        "R08",
+        "R12",
+        "VOL2-B21/B24"
+      ],
+      "states": [
+        "default",
+        "moment-selected",
+        "prompt-save"
+      ],
+      "flows": [
+        "COMMERCE",
+        "RELATIONSHIP"
+      ],
+      "notes": "Content remains valuable without purchase.",
+      "source_inventory_row": 27,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-BUNDLE-COMPOSER-360-ID-033",
+      "base_screen_id": "FAI-SCR-033",
+      "seq": 33,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "BUNDLE",
+      "screen": "COMPOSER",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-033 · Penyusun Ritual Set · ID · 360",
+      "title": "Penyusun Ritual Set",
+      "route": "/bundle/[slug]",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Bundle product rules + finance approval",
+      "source_references": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "VOL2-B26"
+      ],
+      "states": [
+        "default",
+        "selection-incomplete",
+        "summary",
+        "invalid-combination"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Summary, stock and price update after every change.",
+      "source_inventory_row": 34,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-BUNDLE-COMPOSER-768-ID-033",
+      "base_screen_id": "FAI-SCR-033",
+      "seq": 33,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "BUNDLE",
+      "screen": "COMPOSER",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-033 · Penyusun Ritual Set · ID · 768",
+      "title": "Penyusun Ritual Set",
+      "route": "/bundle/[slug]",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Bundle product rules + finance approval",
+      "source_references": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "VOL2-B26"
+      ],
+      "states": [
+        "default",
+        "selection-incomplete",
+        "summary",
+        "invalid-combination"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Summary, stock and price update after every change.",
+      "source_inventory_row": 34,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-BUNDLE-COMPOSER-1024-ID-033",
+      "base_screen_id": "FAI-SCR-033",
+      "seq": 33,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "BUNDLE",
+      "screen": "COMPOSER",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-033 · Penyusun Ritual Set · ID · 1024",
+      "title": "Penyusun Ritual Set",
+      "route": "/bundle/[slug]",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Bundle product rules + finance approval",
+      "source_references": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "VOL2-B26"
+      ],
+      "states": [
+        "default",
+        "selection-incomplete",
+        "summary",
+        "invalid-combination"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Summary, stock and price update after every change.",
+      "source_inventory_row": 34,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-BUNDLE-COMPOSER-1440-ID-033",
+      "base_screen_id": "FAI-SCR-033",
+      "seq": 33,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "BUNDLE",
+      "screen": "COMPOSER",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-033 · Penyusun Ritual Set · ID · 1440",
+      "title": "Penyusun Ritual Set",
+      "route": "/bundle/[slug]",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Bundle product rules + finance approval",
+      "source_references": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "VOL2-B26"
+      ],
+      "states": [
+        "default",
+        "selection-incomplete",
+        "summary",
+        "invalid-combination"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Summary, stock and price update after every change.",
+      "source_inventory_row": 34,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-BUNDLE-COMPOSER-360-EN-033",
+      "base_screen_id": "FAI-SCR-033",
+      "seq": 33,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "BUNDLE",
+      "screen": "COMPOSER",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-033 · Ritual Set Composer · EN · 360",
+      "title": "Ritual Set Composer",
+      "route": "/bundle/[slug]",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Bundle product rules + finance approval",
+      "source_references": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "VOL2-B26"
+      ],
+      "states": [
+        "default",
+        "selection-incomplete",
+        "summary",
+        "invalid-combination"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Summary, stock and price update after every change.",
+      "source_inventory_row": 34,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-BUNDLE-COMPOSER-768-EN-033",
+      "base_screen_id": "FAI-SCR-033",
+      "seq": 33,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "BUNDLE",
+      "screen": "COMPOSER",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-033 · Ritual Set Composer · EN · 768",
+      "title": "Ritual Set Composer",
+      "route": "/bundle/[slug]",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Bundle product rules + finance approval",
+      "source_references": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "VOL2-B26"
+      ],
+      "states": [
+        "default",
+        "selection-incomplete",
+        "summary",
+        "invalid-combination"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Summary, stock and price update after every change.",
+      "source_inventory_row": 34,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-BUNDLE-COMPOSER-1024-EN-033",
+      "base_screen_id": "FAI-SCR-033",
+      "seq": 33,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "BUNDLE",
+      "screen": "COMPOSER",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-033 · Ritual Set Composer · EN · 1024",
+      "title": "Ritual Set Composer",
+      "route": "/bundle/[slug]",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Bundle product rules + finance approval",
+      "source_references": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "VOL2-B26"
+      ],
+      "states": [
+        "default",
+        "selection-incomplete",
+        "summary",
+        "invalid-combination"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Summary, stock and price update after every change.",
+      "source_inventory_row": 34,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-BUNDLE-COMPOSER-1440-EN-033",
+      "base_screen_id": "FAI-SCR-033",
+      "seq": 33,
+      "page_key": "05_R1_COMMERCE_RITUAL",
+      "group": "B — Commerce & Rituals",
+      "area": "BUNDLE",
+      "screen": "COMPOSER",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-033 · Ritual Set Composer · EN · 1440",
+      "title": "Ritual Set Composer",
+      "route": "/bundle/[slug]",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Bundle product rules + finance approval",
+      "source_references": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "VOL2-B26"
+      ],
+      "states": [
+        "default",
+        "selection-incomplete",
+        "summary",
+        "invalid-combination"
+      ],
+      "flows": [
+        "COMMERCE"
+      ],
+      "notes": "Summary, stock and price update after every change.",
+      "source_inventory_row": 34,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RESULT-SHARE-360-ID-064",
+      "base_screen_id": "FAI-SCR-064",
+      "seq": 64,
+      "page_key": "06_R1_ASSESSMENT_RESULT",
+      "group": "C — Assessment & Personalized Result",
+      "area": "RESULT",
+      "screen": "SHARE",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-064 · Pratinjau Bagikan Hasil · ID · 360",
+      "title": "Pratinjau Bagikan Hasil",
+      "route": "/my-result/[id]/share",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Privacy/share policy + renderer",
+      "source_references": [
+        "VOL2-B32"
+      ],
+      "states": [
+        "default-safe",
+        "fields-selected",
+        "link-created",
+        "revoked"
+      ],
+      "flows": [
+        "ASSESSMENT",
+        "REFERRAL"
+      ],
+      "notes": "Default includes only archetype + approved descriptors.",
+      "source_inventory_row": 65,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RESULT-SHARE-768-ID-064",
+      "base_screen_id": "FAI-SCR-064",
+      "seq": 64,
+      "page_key": "06_R1_ASSESSMENT_RESULT",
+      "group": "C — Assessment & Personalized Result",
+      "area": "RESULT",
+      "screen": "SHARE",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-064 · Pratinjau Bagikan Hasil · ID · 768",
+      "title": "Pratinjau Bagikan Hasil",
+      "route": "/my-result/[id]/share",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Privacy/share policy + renderer",
+      "source_references": [
+        "VOL2-B32"
+      ],
+      "states": [
+        "default-safe",
+        "fields-selected",
+        "link-created",
+        "revoked"
+      ],
+      "flows": [
+        "ASSESSMENT",
+        "REFERRAL"
+      ],
+      "notes": "Default includes only archetype + approved descriptors.",
+      "source_inventory_row": 65,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RESULT-SHARE-1024-ID-064",
+      "base_screen_id": "FAI-SCR-064",
+      "seq": 64,
+      "page_key": "06_R1_ASSESSMENT_RESULT",
+      "group": "C — Assessment & Personalized Result",
+      "area": "RESULT",
+      "screen": "SHARE",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-064 · Pratinjau Bagikan Hasil · ID · 1024",
+      "title": "Pratinjau Bagikan Hasil",
+      "route": "/my-result/[id]/share",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Privacy/share policy + renderer",
+      "source_references": [
+        "VOL2-B32"
+      ],
+      "states": [
+        "default-safe",
+        "fields-selected",
+        "link-created",
+        "revoked"
+      ],
+      "flows": [
+        "ASSESSMENT",
+        "REFERRAL"
+      ],
+      "notes": "Default includes only archetype + approved descriptors.",
+      "source_inventory_row": 65,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RESULT-SHARE-1440-ID-064",
+      "base_screen_id": "FAI-SCR-064",
+      "seq": 64,
+      "page_key": "06_R1_ASSESSMENT_RESULT",
+      "group": "C — Assessment & Personalized Result",
+      "area": "RESULT",
+      "screen": "SHARE",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-064 · Pratinjau Bagikan Hasil · ID · 1440",
+      "title": "Pratinjau Bagikan Hasil",
+      "route": "/my-result/[id]/share",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Privacy/share policy + renderer",
+      "source_references": [
+        "VOL2-B32"
+      ],
+      "states": [
+        "default-safe",
+        "fields-selected",
+        "link-created",
+        "revoked"
+      ],
+      "flows": [
+        "ASSESSMENT",
+        "REFERRAL"
+      ],
+      "notes": "Default includes only archetype + approved descriptors.",
+      "source_inventory_row": 65,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RESULT-SHARE-360-EN-064",
+      "base_screen_id": "FAI-SCR-064",
+      "seq": 64,
+      "page_key": "06_R1_ASSESSMENT_RESULT",
+      "group": "C — Assessment & Personalized Result",
+      "area": "RESULT",
+      "screen": "SHARE",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-064 · Share Result Preview · EN · 360",
+      "title": "Share Result Preview",
+      "route": "/my-result/[id]/share",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Privacy/share policy + renderer",
+      "source_references": [
+        "VOL2-B32"
+      ],
+      "states": [
+        "default-safe",
+        "fields-selected",
+        "link-created",
+        "revoked"
+      ],
+      "flows": [
+        "ASSESSMENT",
+        "REFERRAL"
+      ],
+      "notes": "Default includes only archetype + approved descriptors.",
+      "source_inventory_row": 65,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RESULT-SHARE-768-EN-064",
+      "base_screen_id": "FAI-SCR-064",
+      "seq": 64,
+      "page_key": "06_R1_ASSESSMENT_RESULT",
+      "group": "C — Assessment & Personalized Result",
+      "area": "RESULT",
+      "screen": "SHARE",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-064 · Share Result Preview · EN · 768",
+      "title": "Share Result Preview",
+      "route": "/my-result/[id]/share",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Privacy/share policy + renderer",
+      "source_references": [
+        "VOL2-B32"
+      ],
+      "states": [
+        "default-safe",
+        "fields-selected",
+        "link-created",
+        "revoked"
+      ],
+      "flows": [
+        "ASSESSMENT",
+        "REFERRAL"
+      ],
+      "notes": "Default includes only archetype + approved descriptors.",
+      "source_inventory_row": 65,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RESULT-SHARE-1024-EN-064",
+      "base_screen_id": "FAI-SCR-064",
+      "seq": 64,
+      "page_key": "06_R1_ASSESSMENT_RESULT",
+      "group": "C — Assessment & Personalized Result",
+      "area": "RESULT",
+      "screen": "SHARE",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-064 · Share Result Preview · EN · 1024",
+      "title": "Share Result Preview",
+      "route": "/my-result/[id]/share",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Privacy/share policy + renderer",
+      "source_references": [
+        "VOL2-B32"
+      ],
+      "states": [
+        "default-safe",
+        "fields-selected",
+        "link-created",
+        "revoked"
+      ],
+      "flows": [
+        "ASSESSMENT",
+        "REFERRAL"
+      ],
+      "notes": "Default includes only archetype + approved descriptors.",
+      "source_inventory_row": 65,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-RESULT-SHARE-1440-EN-064",
+      "base_screen_id": "FAI-SCR-064",
+      "seq": 64,
+      "page_key": "06_R1_ASSESSMENT_RESULT",
+      "group": "C — Assessment & Personalized Result",
+      "area": "RESULT",
+      "screen": "SHARE",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-064 · Share Result Preview · EN · 1440",
+      "title": "Share Result Preview",
+      "route": "/my-result/[id]/share",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Privacy/share policy + renderer",
+      "source_references": [
+        "VOL2-B32"
+      ],
+      "states": [
+        "default-safe",
+        "fields-selected",
+        "link-created",
+        "revoked"
+      ],
+      "flows": [
+        "ASSESSMENT",
+        "REFERRAL"
+      ],
+      "notes": "Default includes only archetype + approved descriptors.",
+      "source_inventory_row": 65,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-LEDGER-360-ID-076",
+      "base_screen_id": "FAI-SCR-076",
+      "seq": 76,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "LEDGER",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-076 · Ledger Soul Petals · ID · 360",
+      "title": "Ledger Soul Petals",
+      "route": "/account/rewards",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Finance final + auditable ledger",
+      "source_references": [
+        "R21",
+        "R24",
+        "VOL2-B37/B40"
+      ],
+      "states": [
+        "disabled",
+        "ledger-only",
+        "empty",
+        "earned",
+        "reversed"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "R1 ledger-only; no redemption/value/tier public until approval.",
+      "source_inventory_row": 77,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-LEDGER-768-ID-076",
+      "base_screen_id": "FAI-SCR-076",
+      "seq": 76,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "LEDGER",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-076 · Ledger Soul Petals · ID · 768",
+      "title": "Ledger Soul Petals",
+      "route": "/account/rewards",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Finance final + auditable ledger",
+      "source_references": [
+        "R21",
+        "R24",
+        "VOL2-B37/B40"
+      ],
+      "states": [
+        "disabled",
+        "ledger-only",
+        "empty",
+        "earned",
+        "reversed"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "R1 ledger-only; no redemption/value/tier public until approval.",
+      "source_inventory_row": 77,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-LEDGER-1024-ID-076",
+      "base_screen_id": "FAI-SCR-076",
+      "seq": 76,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "LEDGER",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-076 · Ledger Soul Petals · ID · 1024",
+      "title": "Ledger Soul Petals",
+      "route": "/account/rewards",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Finance final + auditable ledger",
+      "source_references": [
+        "R21",
+        "R24",
+        "VOL2-B37/B40"
+      ],
+      "states": [
+        "disabled",
+        "ledger-only",
+        "empty",
+        "earned",
+        "reversed"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "R1 ledger-only; no redemption/value/tier public until approval.",
+      "source_inventory_row": 77,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-LEDGER-1440-ID-076",
+      "base_screen_id": "FAI-SCR-076",
+      "seq": 76,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "LEDGER",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-076 · Ledger Soul Petals · ID · 1440",
+      "title": "Ledger Soul Petals",
+      "route": "/account/rewards",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Finance final + auditable ledger",
+      "source_references": [
+        "R21",
+        "R24",
+        "VOL2-B37/B40"
+      ],
+      "states": [
+        "disabled",
+        "ledger-only",
+        "empty",
+        "earned",
+        "reversed"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "R1 ledger-only; no redemption/value/tier public until approval.",
+      "source_inventory_row": 77,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-LEDGER-360-EN-076",
+      "base_screen_id": "FAI-SCR-076",
+      "seq": 76,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "LEDGER",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-076 · Soul Petals Ledger · EN · 360",
+      "title": "Soul Petals Ledger",
+      "route": "/account/rewards",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Finance final + auditable ledger",
+      "source_references": [
+        "R21",
+        "R24",
+        "VOL2-B37/B40"
+      ],
+      "states": [
+        "disabled",
+        "ledger-only",
+        "empty",
+        "earned",
+        "reversed"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "R1 ledger-only; no redemption/value/tier public until approval.",
+      "source_inventory_row": 77,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-LEDGER-768-EN-076",
+      "base_screen_id": "FAI-SCR-076",
+      "seq": 76,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "LEDGER",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-076 · Soul Petals Ledger · EN · 768",
+      "title": "Soul Petals Ledger",
+      "route": "/account/rewards",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Finance final + auditable ledger",
+      "source_references": [
+        "R21",
+        "R24",
+        "VOL2-B37/B40"
+      ],
+      "states": [
+        "disabled",
+        "ledger-only",
+        "empty",
+        "earned",
+        "reversed"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "R1 ledger-only; no redemption/value/tier public until approval.",
+      "source_inventory_row": 77,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-LEDGER-1024-EN-076",
+      "base_screen_id": "FAI-SCR-076",
+      "seq": 76,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "LEDGER",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-076 · Soul Petals Ledger · EN · 1024",
+      "title": "Soul Petals Ledger",
+      "route": "/account/rewards",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Finance final + auditable ledger",
+      "source_references": [
+        "R21",
+        "R24",
+        "VOL2-B37/B40"
+      ],
+      "states": [
+        "disabled",
+        "ledger-only",
+        "empty",
+        "earned",
+        "reversed"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "R1 ledger-only; no redemption/value/tier public until approval.",
+      "source_inventory_row": 77,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-LEDGER-1440-EN-076",
+      "base_screen_id": "FAI-SCR-076",
+      "seq": 76,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "LEDGER",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-076 · Soul Petals Ledger · EN · 1440",
+      "title": "Soul Petals Ledger",
+      "route": "/account/rewards",
+      "scope": "R1/EXTENDED",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_EXTENDED",
+      "included_in_r1_build": false,
+      "gate": "Finance final + auditable ledger",
+      "source_references": [
+        "R21",
+        "R24",
+        "VOL2-B37/B40"
+      ],
+      "states": [
+        "disabled",
+        "ledger-only",
+        "empty",
+        "earned",
+        "reversed"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "R1 ledger-only; no redemption/value/tier public until approval.",
+      "source_inventory_row": 77,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-STORY-360-ID-077",
+      "base_screen_id": "FAI-SCR-077",
+      "seq": 77,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "STORY",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-077 · Beautiful Soul Rewards Overview · ID · 360",
+      "title": "Beautiful Soul Rewards Overview",
+      "route": "/rewards",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Finance + reward policy + change request",
+      "source_references": [
+        "R23",
+        "R24",
+        "VOL2-B37"
+      ],
+      "states": [
+        "reference",
+        "future-tier",
+        "disabled-cta"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Design now; not Ready for Development. Soul Petals nomenclature only.",
+      "source_inventory_row": 78,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-STORY-768-ID-077",
+      "base_screen_id": "FAI-SCR-077",
+      "seq": 77,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "STORY",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-077 · Beautiful Soul Rewards Overview · ID · 768",
+      "title": "Beautiful Soul Rewards Overview",
+      "route": "/rewards",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Finance + reward policy + change request",
+      "source_references": [
+        "R23",
+        "R24",
+        "VOL2-B37"
+      ],
+      "states": [
+        "reference",
+        "future-tier",
+        "disabled-cta"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Design now; not Ready for Development. Soul Petals nomenclature only.",
+      "source_inventory_row": 78,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-STORY-1024-ID-077",
+      "base_screen_id": "FAI-SCR-077",
+      "seq": 77,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "STORY",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-077 · Beautiful Soul Rewards Overview · ID · 1024",
+      "title": "Beautiful Soul Rewards Overview",
+      "route": "/rewards",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Finance + reward policy + change request",
+      "source_references": [
+        "R23",
+        "R24",
+        "VOL2-B37"
+      ],
+      "states": [
+        "reference",
+        "future-tier",
+        "disabled-cta"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Design now; not Ready for Development. Soul Petals nomenclature only.",
+      "source_inventory_row": 78,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-STORY-1440-ID-077",
+      "base_screen_id": "FAI-SCR-077",
+      "seq": 77,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "STORY",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-077 · Beautiful Soul Rewards Overview · ID · 1440",
+      "title": "Beautiful Soul Rewards Overview",
+      "route": "/rewards",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Finance + reward policy + change request",
+      "source_references": [
+        "R23",
+        "R24",
+        "VOL2-B37"
+      ],
+      "states": [
+        "reference",
+        "future-tier",
+        "disabled-cta"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Design now; not Ready for Development. Soul Petals nomenclature only.",
+      "source_inventory_row": 78,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-STORY-360-EN-077",
+      "base_screen_id": "FAI-SCR-077",
+      "seq": 77,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "STORY",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-077 · Beautiful Soul Rewards Overview · EN · 360",
+      "title": "Beautiful Soul Rewards Overview",
+      "route": "/rewards",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Finance + reward policy + change request",
+      "source_references": [
+        "R23",
+        "R24",
+        "VOL2-B37"
+      ],
+      "states": [
+        "reference",
+        "future-tier",
+        "disabled-cta"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Design now; not Ready for Development. Soul Petals nomenclature only.",
+      "source_inventory_row": 78,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-STORY-768-EN-077",
+      "base_screen_id": "FAI-SCR-077",
+      "seq": 77,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "STORY",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-077 · Beautiful Soul Rewards Overview · EN · 768",
+      "title": "Beautiful Soul Rewards Overview",
+      "route": "/rewards",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Finance + reward policy + change request",
+      "source_references": [
+        "R23",
+        "R24",
+        "VOL2-B37"
+      ],
+      "states": [
+        "reference",
+        "future-tier",
+        "disabled-cta"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Design now; not Ready for Development. Soul Petals nomenclature only.",
+      "source_inventory_row": 78,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-STORY-1024-EN-077",
+      "base_screen_id": "FAI-SCR-077",
+      "seq": 77,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "STORY",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-077 · Beautiful Soul Rewards Overview · EN · 1024",
+      "title": "Beautiful Soul Rewards Overview",
+      "route": "/rewards",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Finance + reward policy + change request",
+      "source_references": [
+        "R23",
+        "R24",
+        "VOL2-B37"
+      ],
+      "states": [
+        "reference",
+        "future-tier",
+        "disabled-cta"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Design now; not Ready for Development. Soul Petals nomenclature only.",
+      "source_inventory_row": 78,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-REWARDS-STORY-1440-EN-077",
+      "base_screen_id": "FAI-SCR-077",
+      "seq": 77,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "REWARDS",
+      "screen": "STORY",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-077 · Beautiful Soul Rewards Overview · EN · 1440",
+      "title": "Beautiful Soul Rewards Overview",
+      "route": "/rewards",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Finance + reward policy + change request",
+      "source_references": [
+        "R23",
+        "R24",
+        "VOL2-B37"
+      ],
+      "states": [
+        "reference",
+        "future-tier",
+        "disabled-cta"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Design now; not Ready for Development. Soul Petals nomenclature only.",
+      "source_inventory_row": 78,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACCOUNT-WISHLIST-360-ID-078",
+      "base_screen_id": "FAI-SCR-078",
+      "seq": 78,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACCOUNT",
+      "screen": "WISHLIST",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-078 · Wishlist · ID · 360",
+      "title": "Wishlist",
+      "route": "/account/wishlist",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Stock/price opt-in behavior",
+      "source_references": [
+        "R21",
+        "VOL2-B40"
+      ],
+      "states": [
+        "empty",
+        "items",
+        "out-of-stock",
+        "changed-price"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "Notifications only with opt-in.",
+      "source_inventory_row": 79,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACCOUNT-WISHLIST-768-ID-078",
+      "base_screen_id": "FAI-SCR-078",
+      "seq": 78,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACCOUNT",
+      "screen": "WISHLIST",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-078 · Wishlist · ID · 768",
+      "title": "Wishlist",
+      "route": "/account/wishlist",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Stock/price opt-in behavior",
+      "source_references": [
+        "R21",
+        "VOL2-B40"
+      ],
+      "states": [
+        "empty",
+        "items",
+        "out-of-stock",
+        "changed-price"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "Notifications only with opt-in.",
+      "source_inventory_row": 79,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACCOUNT-WISHLIST-1024-ID-078",
+      "base_screen_id": "FAI-SCR-078",
+      "seq": 78,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACCOUNT",
+      "screen": "WISHLIST",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-078 · Wishlist · ID · 1024",
+      "title": "Wishlist",
+      "route": "/account/wishlist",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Stock/price opt-in behavior",
+      "source_references": [
+        "R21",
+        "VOL2-B40"
+      ],
+      "states": [
+        "empty",
+        "items",
+        "out-of-stock",
+        "changed-price"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "Notifications only with opt-in.",
+      "source_inventory_row": 79,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACCOUNT-WISHLIST-1440-ID-078",
+      "base_screen_id": "FAI-SCR-078",
+      "seq": 78,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACCOUNT",
+      "screen": "WISHLIST",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-078 · Wishlist · ID · 1440",
+      "title": "Wishlist",
+      "route": "/account/wishlist",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Stock/price opt-in behavior",
+      "source_references": [
+        "R21",
+        "VOL2-B40"
+      ],
+      "states": [
+        "empty",
+        "items",
+        "out-of-stock",
+        "changed-price"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "Notifications only with opt-in.",
+      "source_inventory_row": 79,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACCOUNT-WISHLIST-360-EN-078",
+      "base_screen_id": "FAI-SCR-078",
+      "seq": 78,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACCOUNT",
+      "screen": "WISHLIST",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-078 · Wishlist · EN · 360",
+      "title": "Wishlist",
+      "route": "/account/wishlist",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Stock/price opt-in behavior",
+      "source_references": [
+        "R21",
+        "VOL2-B40"
+      ],
+      "states": [
+        "empty",
+        "items",
+        "out-of-stock",
+        "changed-price"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "Notifications only with opt-in.",
+      "source_inventory_row": 79,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACCOUNT-WISHLIST-768-EN-078",
+      "base_screen_id": "FAI-SCR-078",
+      "seq": 78,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACCOUNT",
+      "screen": "WISHLIST",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-078 · Wishlist · EN · 768",
+      "title": "Wishlist",
+      "route": "/account/wishlist",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Stock/price opt-in behavior",
+      "source_references": [
+        "R21",
+        "VOL2-B40"
+      ],
+      "states": [
+        "empty",
+        "items",
+        "out-of-stock",
+        "changed-price"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "Notifications only with opt-in.",
+      "source_inventory_row": 79,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACCOUNT-WISHLIST-1024-EN-078",
+      "base_screen_id": "FAI-SCR-078",
+      "seq": 78,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACCOUNT",
+      "screen": "WISHLIST",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-078 · Wishlist · EN · 1024",
+      "title": "Wishlist",
+      "route": "/account/wishlist",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Stock/price opt-in behavior",
+      "source_references": [
+        "R21",
+        "VOL2-B40"
+      ],
+      "states": [
+        "empty",
+        "items",
+        "out-of-stock",
+        "changed-price"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "Notifications only with opt-in.",
+      "source_inventory_row": 79,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACCOUNT-WISHLIST-1440-EN-078",
+      "base_screen_id": "FAI-SCR-078",
+      "seq": 78,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACCOUNT",
+      "screen": "WISHLIST",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-078 · Wishlist · EN · 1440",
+      "title": "Wishlist",
+      "route": "/account/wishlist",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Stock/price opt-in behavior",
+      "source_references": [
+        "R21",
+        "VOL2-B40"
+      ],
+      "states": [
+        "empty",
+        "items",
+        "out-of-stock",
+        "changed-price"
+      ],
+      "flows": [
+        "RETURNING"
+      ],
+      "notes": "Notifications only with opt-in.",
+      "source_inventory_row": 79,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-MEMBERHOME-360-ID-083",
+      "base_screen_id": "FAI-SCR-083",
+      "seq": 83,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "MEMBERHOME",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-083 · Beranda Member Community · ID · 360",
+      "title": "Beranda Member Community",
+      "route": "/community/home",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Moderation, privacy and operations readiness",
+      "source_references": [
+        "R25",
+        "VOL2-B33/B34"
+      ],
+      "states": [
+        "feed",
+        "empty",
+        "muted",
+        "report-menu"
+      ],
+      "flows": [
+        "RELATIONSHIP",
+        "REFERENCE"
+      ],
+      "notes": "Full feed deferred; design retained as future reference.",
+      "source_inventory_row": 84,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-MEMBERHOME-768-ID-083",
+      "base_screen_id": "FAI-SCR-083",
+      "seq": 83,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "MEMBERHOME",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-083 · Beranda Member Community · ID · 768",
+      "title": "Beranda Member Community",
+      "route": "/community/home",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Moderation, privacy and operations readiness",
+      "source_references": [
+        "R25",
+        "VOL2-B33/B34"
+      ],
+      "states": [
+        "feed",
+        "empty",
+        "muted",
+        "report-menu"
+      ],
+      "flows": [
+        "RELATIONSHIP",
+        "REFERENCE"
+      ],
+      "notes": "Full feed deferred; design retained as future reference.",
+      "source_inventory_row": 84,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-MEMBERHOME-1024-ID-083",
+      "base_screen_id": "FAI-SCR-083",
+      "seq": 83,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "MEMBERHOME",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-083 · Beranda Member Community · ID · 1024",
+      "title": "Beranda Member Community",
+      "route": "/community/home",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Moderation, privacy and operations readiness",
+      "source_references": [
+        "R25",
+        "VOL2-B33/B34"
+      ],
+      "states": [
+        "feed",
+        "empty",
+        "muted",
+        "report-menu"
+      ],
+      "flows": [
+        "RELATIONSHIP",
+        "REFERENCE"
+      ],
+      "notes": "Full feed deferred; design retained as future reference.",
+      "source_inventory_row": 84,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-MEMBERHOME-1440-ID-083",
+      "base_screen_id": "FAI-SCR-083",
+      "seq": 83,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "MEMBERHOME",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-083 · Beranda Member Community · ID · 1440",
+      "title": "Beranda Member Community",
+      "route": "/community/home",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Moderation, privacy and operations readiness",
+      "source_references": [
+        "R25",
+        "VOL2-B33/B34"
+      ],
+      "states": [
+        "feed",
+        "empty",
+        "muted",
+        "report-menu"
+      ],
+      "flows": [
+        "RELATIONSHIP",
+        "REFERENCE"
+      ],
+      "notes": "Full feed deferred; design retained as future reference.",
+      "source_inventory_row": 84,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-MEMBERHOME-360-EN-083",
+      "base_screen_id": "FAI-SCR-083",
+      "seq": 83,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "MEMBERHOME",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-083 · Community Member Home · EN · 360",
+      "title": "Community Member Home",
+      "route": "/community/home",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Moderation, privacy and operations readiness",
+      "source_references": [
+        "R25",
+        "VOL2-B33/B34"
+      ],
+      "states": [
+        "feed",
+        "empty",
+        "muted",
+        "report-menu"
+      ],
+      "flows": [
+        "RELATIONSHIP",
+        "REFERENCE"
+      ],
+      "notes": "Full feed deferred; design retained as future reference.",
+      "source_inventory_row": 84,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-MEMBERHOME-768-EN-083",
+      "base_screen_id": "FAI-SCR-083",
+      "seq": 83,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "MEMBERHOME",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-083 · Community Member Home · EN · 768",
+      "title": "Community Member Home",
+      "route": "/community/home",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Moderation, privacy and operations readiness",
+      "source_references": [
+        "R25",
+        "VOL2-B33/B34"
+      ],
+      "states": [
+        "feed",
+        "empty",
+        "muted",
+        "report-menu"
+      ],
+      "flows": [
+        "RELATIONSHIP",
+        "REFERENCE"
+      ],
+      "notes": "Full feed deferred; design retained as future reference.",
+      "source_inventory_row": 84,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-MEMBERHOME-1024-EN-083",
+      "base_screen_id": "FAI-SCR-083",
+      "seq": 83,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "MEMBERHOME",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-083 · Community Member Home · EN · 1024",
+      "title": "Community Member Home",
+      "route": "/community/home",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Moderation, privacy and operations readiness",
+      "source_references": [
+        "R25",
+        "VOL2-B33/B34"
+      ],
+      "states": [
+        "feed",
+        "empty",
+        "muted",
+        "report-menu"
+      ],
+      "flows": [
+        "RELATIONSHIP",
+        "REFERENCE"
+      ],
+      "notes": "Full feed deferred; design retained as future reference.",
+      "source_inventory_row": 84,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-MEMBERHOME-1440-EN-083",
+      "base_screen_id": "FAI-SCR-083",
+      "seq": 83,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "MEMBERHOME",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-083 · Community Member Home · EN · 1440",
+      "title": "Community Member Home",
+      "route": "/community/home",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Moderation, privacy and operations readiness",
+      "source_references": [
+        "R25",
+        "VOL2-B33/B34"
+      ],
+      "states": [
+        "feed",
+        "empty",
+        "muted",
+        "report-menu"
+      ],
+      "flows": [
+        "RELATIONSHIP",
+        "REFERENCE"
+      ],
+      "notes": "Full feed deferred; design retained as future reference.",
+      "source_inventory_row": 84,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-EVENT-360-ID-084",
+      "base_screen_id": "FAI-SCR-084",
+      "seq": 84,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "EVENT",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-084 · Detail Event / Deep Talk · ID · 360",
+      "title": "Detail Event / Deep Talk",
+      "route": "/community/events/[slug]",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Host, recording, moderation, platform rules",
+      "source_references": [
+        "R15",
+        "R25",
+        "VOL2-B34"
+      ],
+      "states": [
+        "upcoming",
+        "registered",
+        "live",
+        "replay",
+        "cancelled"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Recording consent/timezone/platform clear.",
+      "source_inventory_row": 85,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-EVENT-768-ID-084",
+      "base_screen_id": "FAI-SCR-084",
+      "seq": 84,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "EVENT",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-084 · Detail Event / Deep Talk · ID · 768",
+      "title": "Detail Event / Deep Talk",
+      "route": "/community/events/[slug]",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Host, recording, moderation, platform rules",
+      "source_references": [
+        "R15",
+        "R25",
+        "VOL2-B34"
+      ],
+      "states": [
+        "upcoming",
+        "registered",
+        "live",
+        "replay",
+        "cancelled"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Recording consent/timezone/platform clear.",
+      "source_inventory_row": 85,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-EVENT-1024-ID-084",
+      "base_screen_id": "FAI-SCR-084",
+      "seq": 84,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "EVENT",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-084 · Detail Event / Deep Talk · ID · 1024",
+      "title": "Detail Event / Deep Talk",
+      "route": "/community/events/[slug]",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Host, recording, moderation, platform rules",
+      "source_references": [
+        "R15",
+        "R25",
+        "VOL2-B34"
+      ],
+      "states": [
+        "upcoming",
+        "registered",
+        "live",
+        "replay",
+        "cancelled"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Recording consent/timezone/platform clear.",
+      "source_inventory_row": 85,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-EVENT-1440-ID-084",
+      "base_screen_id": "FAI-SCR-084",
+      "seq": 84,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "EVENT",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-084 · Detail Event / Deep Talk · ID · 1440",
+      "title": "Detail Event / Deep Talk",
+      "route": "/community/events/[slug]",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Host, recording, moderation, platform rules",
+      "source_references": [
+        "R15",
+        "R25",
+        "VOL2-B34"
+      ],
+      "states": [
+        "upcoming",
+        "registered",
+        "live",
+        "replay",
+        "cancelled"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Recording consent/timezone/platform clear.",
+      "source_inventory_row": 85,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-EVENT-360-EN-084",
+      "base_screen_id": "FAI-SCR-084",
+      "seq": 84,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "EVENT",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-084 · Event / Deep Talk Detail · EN · 360",
+      "title": "Event / Deep Talk Detail",
+      "route": "/community/events/[slug]",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Host, recording, moderation, platform rules",
+      "source_references": [
+        "R15",
+        "R25",
+        "VOL2-B34"
+      ],
+      "states": [
+        "upcoming",
+        "registered",
+        "live",
+        "replay",
+        "cancelled"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Recording consent/timezone/platform clear.",
+      "source_inventory_row": 85,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-EVENT-768-EN-084",
+      "base_screen_id": "FAI-SCR-084",
+      "seq": 84,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "EVENT",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-084 · Event / Deep Talk Detail · EN · 768",
+      "title": "Event / Deep Talk Detail",
+      "route": "/community/events/[slug]",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Host, recording, moderation, platform rules",
+      "source_references": [
+        "R15",
+        "R25",
+        "VOL2-B34"
+      ],
+      "states": [
+        "upcoming",
+        "registered",
+        "live",
+        "replay",
+        "cancelled"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Recording consent/timezone/platform clear.",
+      "source_inventory_row": 85,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-EVENT-1024-EN-084",
+      "base_screen_id": "FAI-SCR-084",
+      "seq": 84,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "EVENT",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-084 · Event / Deep Talk Detail · EN · 1024",
+      "title": "Event / Deep Talk Detail",
+      "route": "/community/events/[slug]",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Host, recording, moderation, platform rules",
+      "source_references": [
+        "R15",
+        "R25",
+        "VOL2-B34"
+      ],
+      "states": [
+        "upcoming",
+        "registered",
+        "live",
+        "replay",
+        "cancelled"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Recording consent/timezone/platform clear.",
+      "source_inventory_row": 85,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-COMMUNITY-EVENT-1440-EN-084",
+      "base_screen_id": "FAI-SCR-084",
+      "seq": 84,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "COMMUNITY",
+      "screen": "EVENT",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-084 · Event / Deep Talk Detail · EN · 1440",
+      "title": "Event / Deep Talk Detail",
+      "route": "/community/events/[slug]",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Host, recording, moderation, platform rules",
+      "source_references": [
+        "R15",
+        "R25",
+        "VOL2-B34"
+      ],
+      "states": [
+        "upcoming",
+        "registered",
+        "live",
+        "replay",
+        "cancelled"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Recording consent/timezone/platform clear.",
+      "source_inventory_row": 85,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-LANDING-360-ID-086",
+      "base_screen_id": "FAI-SCR-086",
+      "seq": 86,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "LANDING",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-086 · Kursus Gratis Beautiful Soul · ID · 360",
+      "title": "Kursus Gratis Beautiful Soul",
+      "route": "/academy/free-course",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Course content + enrollment integration",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "visitor",
+        "enrolled",
+        "capacity-full"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Capacity permitting; not a P0 launch blocker.",
+      "source_inventory_row": 87,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-LANDING-768-ID-086",
+      "base_screen_id": "FAI-SCR-086",
+      "seq": 86,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "LANDING",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-086 · Kursus Gratis Beautiful Soul · ID · 768",
+      "title": "Kursus Gratis Beautiful Soul",
+      "route": "/academy/free-course",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Course content + enrollment integration",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "visitor",
+        "enrolled",
+        "capacity-full"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Capacity permitting; not a P0 launch blocker.",
+      "source_inventory_row": 87,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-LANDING-1024-ID-086",
+      "base_screen_id": "FAI-SCR-086",
+      "seq": 86,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "LANDING",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-086 · Kursus Gratis Beautiful Soul · ID · 1024",
+      "title": "Kursus Gratis Beautiful Soul",
+      "route": "/academy/free-course",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Course content + enrollment integration",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "visitor",
+        "enrolled",
+        "capacity-full"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Capacity permitting; not a P0 launch blocker.",
+      "source_inventory_row": 87,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-LANDING-1440-ID-086",
+      "base_screen_id": "FAI-SCR-086",
+      "seq": 86,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "LANDING",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-086 · Kursus Gratis Beautiful Soul · ID · 1440",
+      "title": "Kursus Gratis Beautiful Soul",
+      "route": "/academy/free-course",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Course content + enrollment integration",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "visitor",
+        "enrolled",
+        "capacity-full"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Capacity permitting; not a P0 launch blocker.",
+      "source_inventory_row": 87,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-LANDING-360-EN-086",
+      "base_screen_id": "FAI-SCR-086",
+      "seq": 86,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "LANDING",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-086 · Beautiful Soul Free Course · EN · 360",
+      "title": "Beautiful Soul Free Course",
+      "route": "/academy/free-course",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Course content + enrollment integration",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "visitor",
+        "enrolled",
+        "capacity-full"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Capacity permitting; not a P0 launch blocker.",
+      "source_inventory_row": 87,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-LANDING-768-EN-086",
+      "base_screen_id": "FAI-SCR-086",
+      "seq": 86,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "LANDING",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-086 · Beautiful Soul Free Course · EN · 768",
+      "title": "Beautiful Soul Free Course",
+      "route": "/academy/free-course",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Course content + enrollment integration",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "visitor",
+        "enrolled",
+        "capacity-full"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Capacity permitting; not a P0 launch blocker.",
+      "source_inventory_row": 87,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-LANDING-1024-EN-086",
+      "base_screen_id": "FAI-SCR-086",
+      "seq": 86,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "LANDING",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-086 · Beautiful Soul Free Course · EN · 1024",
+      "title": "Beautiful Soul Free Course",
+      "route": "/academy/free-course",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Course content + enrollment integration",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "visitor",
+        "enrolled",
+        "capacity-full"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Capacity permitting; not a P0 launch blocker.",
+      "source_inventory_row": 87,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-LANDING-1440-EN-086",
+      "base_screen_id": "FAI-SCR-086",
+      "seq": 86,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "LANDING",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-086 · Beautiful Soul Free Course · EN · 1440",
+      "title": "Beautiful Soul Free Course",
+      "route": "/academy/free-course",
+      "scope": "R1/P1",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1",
+      "included_in_r1_build": false,
+      "gate": "Course content + enrollment integration",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "visitor",
+        "enrolled",
+        "capacity-full"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Capacity permitting; not a P0 launch blocker.",
+      "source_inventory_row": 87,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-MODULE-360-ID-087",
+      "base_screen_id": "FAI-SCR-087",
+      "seq": 87,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "MODULE",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-087 · Detail Modul Kursus · ID · 360",
+      "title": "Detail Modul Kursus",
+      "route": "/academy/course/[slug]/lesson/[id]",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "LMS/progress/accessibility readiness",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "locked",
+        "available",
+        "in-progress",
+        "complete"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Future learning dashboard behavior.",
+      "source_inventory_row": 88,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-MODULE-768-ID-087",
+      "base_screen_id": "FAI-SCR-087",
+      "seq": 87,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "MODULE",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-087 · Detail Modul Kursus · ID · 768",
+      "title": "Detail Modul Kursus",
+      "route": "/academy/course/[slug]/lesson/[id]",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "LMS/progress/accessibility readiness",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "locked",
+        "available",
+        "in-progress",
+        "complete"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Future learning dashboard behavior.",
+      "source_inventory_row": 88,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-MODULE-1024-ID-087",
+      "base_screen_id": "FAI-SCR-087",
+      "seq": 87,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "MODULE",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-087 · Detail Modul Kursus · ID · 1024",
+      "title": "Detail Modul Kursus",
+      "route": "/academy/course/[slug]/lesson/[id]",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "LMS/progress/accessibility readiness",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "locked",
+        "available",
+        "in-progress",
+        "complete"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Future learning dashboard behavior.",
+      "source_inventory_row": 88,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-MODULE-1440-ID-087",
+      "base_screen_id": "FAI-SCR-087",
+      "seq": 87,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "MODULE",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-087 · Detail Modul Kursus · ID · 1440",
+      "title": "Detail Modul Kursus",
+      "route": "/academy/course/[slug]/lesson/[id]",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "LMS/progress/accessibility readiness",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "locked",
+        "available",
+        "in-progress",
+        "complete"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Future learning dashboard behavior.",
+      "source_inventory_row": 88,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-MODULE-360-EN-087",
+      "base_screen_id": "FAI-SCR-087",
+      "seq": 87,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "MODULE",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-087 · Course Module Detail · EN · 360",
+      "title": "Course Module Detail",
+      "route": "/academy/course/[slug]/lesson/[id]",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "LMS/progress/accessibility readiness",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "locked",
+        "available",
+        "in-progress",
+        "complete"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Future learning dashboard behavior.",
+      "source_inventory_row": 88,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-MODULE-768-EN-087",
+      "base_screen_id": "FAI-SCR-087",
+      "seq": 87,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "MODULE",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-087 · Course Module Detail · EN · 768",
+      "title": "Course Module Detail",
+      "route": "/academy/course/[slug]/lesson/[id]",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "LMS/progress/accessibility readiness",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "locked",
+        "available",
+        "in-progress",
+        "complete"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Future learning dashboard behavior.",
+      "source_inventory_row": 88,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-MODULE-1024-EN-087",
+      "base_screen_id": "FAI-SCR-087",
+      "seq": 87,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "MODULE",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-087 · Course Module Detail · EN · 1024",
+      "title": "Course Module Detail",
+      "route": "/academy/course/[slug]/lesson/[id]",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "LMS/progress/accessibility readiness",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "locked",
+        "available",
+        "in-progress",
+        "complete"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Future learning dashboard behavior.",
+      "source_inventory_row": 88,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-ACADEMY-MODULE-1440-EN-087",
+      "base_screen_id": "FAI-SCR-087",
+      "seq": 87,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "ACADEMY",
+      "screen": "MODULE",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-087 · Course Module Detail · EN · 1440",
+      "title": "Course Module Detail",
+      "route": "/academy/course/[slug]/lesson/[id]",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "LMS/progress/accessibility readiness",
+      "source_references": [
+        "R26",
+        "VOL2-B36"
+      ],
+      "states": [
+        "locked",
+        "available",
+        "in-progress",
+        "complete"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "Future learning dashboard behavior.",
+      "source_inventory_row": 88,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-PRIVATEHOME-360-ID-088",
+      "base_screen_id": "FAI-SCR-088",
+      "seq": 88,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "PRIVATEHOME",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-088 · My Journal — Beranda · ID · 360",
+      "title": "My Journal — Beranda",
+      "route": "/my-journal",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Privacy/access/autosave + no AI raw-journal processing",
+      "source_references": [
+        "R27",
+        "VOL2-B35/B39"
+      ],
+      "states": [
+        "empty",
+        "today",
+        "streak",
+        "saved-draft",
+        "loading"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Private by default; raw journal not sent to AI in R1.",
+      "source_inventory_row": 89,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-PRIVATEHOME-768-ID-088",
+      "base_screen_id": "FAI-SCR-088",
+      "seq": 88,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "PRIVATEHOME",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-088 · My Journal — Beranda · ID · 768",
+      "title": "My Journal — Beranda",
+      "route": "/my-journal",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Privacy/access/autosave + no AI raw-journal processing",
+      "source_references": [
+        "R27",
+        "VOL2-B35/B39"
+      ],
+      "states": [
+        "empty",
+        "today",
+        "streak",
+        "saved-draft",
+        "loading"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Private by default; raw journal not sent to AI in R1.",
+      "source_inventory_row": 89,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-PRIVATEHOME-1024-ID-088",
+      "base_screen_id": "FAI-SCR-088",
+      "seq": 88,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "PRIVATEHOME",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-088 · My Journal — Beranda · ID · 1024",
+      "title": "My Journal — Beranda",
+      "route": "/my-journal",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Privacy/access/autosave + no AI raw-journal processing",
+      "source_references": [
+        "R27",
+        "VOL2-B35/B39"
+      ],
+      "states": [
+        "empty",
+        "today",
+        "streak",
+        "saved-draft",
+        "loading"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Private by default; raw journal not sent to AI in R1.",
+      "source_inventory_row": 89,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-PRIVATEHOME-1440-ID-088",
+      "base_screen_id": "FAI-SCR-088",
+      "seq": 88,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "PRIVATEHOME",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-088 · My Journal — Beranda · ID · 1440",
+      "title": "My Journal — Beranda",
+      "route": "/my-journal",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Privacy/access/autosave + no AI raw-journal processing",
+      "source_references": [
+        "R27",
+        "VOL2-B35/B39"
+      ],
+      "states": [
+        "empty",
+        "today",
+        "streak",
+        "saved-draft",
+        "loading"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Private by default; raw journal not sent to AI in R1.",
+      "source_inventory_row": 89,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-PRIVATEHOME-360-EN-088",
+      "base_screen_id": "FAI-SCR-088",
+      "seq": 88,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "PRIVATEHOME",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-088 · My Journal — Home · EN · 360",
+      "title": "My Journal — Home",
+      "route": "/my-journal",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Privacy/access/autosave + no AI raw-journal processing",
+      "source_references": [
+        "R27",
+        "VOL2-B35/B39"
+      ],
+      "states": [
+        "empty",
+        "today",
+        "streak",
+        "saved-draft",
+        "loading"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Private by default; raw journal not sent to AI in R1.",
+      "source_inventory_row": 89,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-PRIVATEHOME-768-EN-088",
+      "base_screen_id": "FAI-SCR-088",
+      "seq": 88,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "PRIVATEHOME",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-088 · My Journal — Home · EN · 768",
+      "title": "My Journal — Home",
+      "route": "/my-journal",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Privacy/access/autosave + no AI raw-journal processing",
+      "source_references": [
+        "R27",
+        "VOL2-B35/B39"
+      ],
+      "states": [
+        "empty",
+        "today",
+        "streak",
+        "saved-draft",
+        "loading"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Private by default; raw journal not sent to AI in R1.",
+      "source_inventory_row": 89,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-PRIVATEHOME-1024-EN-088",
+      "base_screen_id": "FAI-SCR-088",
+      "seq": 88,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "PRIVATEHOME",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-088 · My Journal — Home · EN · 1024",
+      "title": "My Journal — Home",
+      "route": "/my-journal",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Privacy/access/autosave + no AI raw-journal processing",
+      "source_references": [
+        "R27",
+        "VOL2-B35/B39"
+      ],
+      "states": [
+        "empty",
+        "today",
+        "streak",
+        "saved-draft",
+        "loading"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Private by default; raw journal not sent to AI in R1.",
+      "source_inventory_row": 89,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-PRIVATEHOME-1440-EN-088",
+      "base_screen_id": "FAI-SCR-088",
+      "seq": 88,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "PRIVATEHOME",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-088 · My Journal — Home · EN · 1440",
+      "title": "My Journal — Home",
+      "route": "/my-journal",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Privacy/access/autosave + no AI raw-journal processing",
+      "source_references": [
+        "R27",
+        "VOL2-B35/B39"
+      ],
+      "states": [
+        "empty",
+        "today",
+        "streak",
+        "saved-draft",
+        "loading"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "Private by default; raw journal not sent to AI in R1.",
+      "source_inventory_row": 89,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-EDITOR-360-ID-089",
+      "base_screen_id": "FAI-SCR-089",
+      "seq": 89,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "EDITOR",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-089 · Tulis Refleksi · ID · 360",
+      "title": "Tulis Refleksi",
+      "route": "/my-journal/new",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Private storage/autosave/delete rules",
+      "source_references": [
+        "R27",
+        "VOL2-B35"
+      ],
+      "states": [
+        "draft",
+        "autosaving",
+        "saved",
+        "error-recovered"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "No public publish by default.",
+      "source_inventory_row": 90,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-EDITOR-768-ID-089",
+      "base_screen_id": "FAI-SCR-089",
+      "seq": 89,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "EDITOR",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-089 · Tulis Refleksi · ID · 768",
+      "title": "Tulis Refleksi",
+      "route": "/my-journal/new",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Private storage/autosave/delete rules",
+      "source_references": [
+        "R27",
+        "VOL2-B35"
+      ],
+      "states": [
+        "draft",
+        "autosaving",
+        "saved",
+        "error-recovered"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "No public publish by default.",
+      "source_inventory_row": 90,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-EDITOR-1024-ID-089",
+      "base_screen_id": "FAI-SCR-089",
+      "seq": 89,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "EDITOR",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-089 · Tulis Refleksi · ID · 1024",
+      "title": "Tulis Refleksi",
+      "route": "/my-journal/new",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Private storage/autosave/delete rules",
+      "source_references": [
+        "R27",
+        "VOL2-B35"
+      ],
+      "states": [
+        "draft",
+        "autosaving",
+        "saved",
+        "error-recovered"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "No public publish by default.",
+      "source_inventory_row": 90,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-EDITOR-1440-ID-089",
+      "base_screen_id": "FAI-SCR-089",
+      "seq": 89,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "EDITOR",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-089 · Tulis Refleksi · ID · 1440",
+      "title": "Tulis Refleksi",
+      "route": "/my-journal/new",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Private storage/autosave/delete rules",
+      "source_references": [
+        "R27",
+        "VOL2-B35"
+      ],
+      "states": [
+        "draft",
+        "autosaving",
+        "saved",
+        "error-recovered"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "No public publish by default.",
+      "source_inventory_row": 90,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-EDITOR-360-EN-089",
+      "base_screen_id": "FAI-SCR-089",
+      "seq": 89,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "EDITOR",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-089 · Write Reflection · EN · 360",
+      "title": "Write Reflection",
+      "route": "/my-journal/new",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Private storage/autosave/delete rules",
+      "source_references": [
+        "R27",
+        "VOL2-B35"
+      ],
+      "states": [
+        "draft",
+        "autosaving",
+        "saved",
+        "error-recovered"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "No public publish by default.",
+      "source_inventory_row": 90,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-EDITOR-768-EN-089",
+      "base_screen_id": "FAI-SCR-089",
+      "seq": 89,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "EDITOR",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-089 · Write Reflection · EN · 768",
+      "title": "Write Reflection",
+      "route": "/my-journal/new",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Private storage/autosave/delete rules",
+      "source_references": [
+        "R27",
+        "VOL2-B35"
+      ],
+      "states": [
+        "draft",
+        "autosaving",
+        "saved",
+        "error-recovered"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "No public publish by default.",
+      "source_inventory_row": 90,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-EDITOR-1024-EN-089",
+      "base_screen_id": "FAI-SCR-089",
+      "seq": 89,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "EDITOR",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-089 · Write Reflection · EN · 1024",
+      "title": "Write Reflection",
+      "route": "/my-journal/new",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Private storage/autosave/delete rules",
+      "source_references": [
+        "R27",
+        "VOL2-B35"
+      ],
+      "states": [
+        "draft",
+        "autosaving",
+        "saved",
+        "error-recovered"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "No public publish by default.",
+      "source_inventory_row": 90,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-EDITOR-1440-EN-089",
+      "base_screen_id": "FAI-SCR-089",
+      "seq": 89,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "EDITOR",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-089 · Write Reflection · EN · 1440",
+      "title": "Write Reflection",
+      "route": "/my-journal/new",
+      "scope": "R1/P1-CONDITIONAL",
+      "build_commitment": "EXCLUDED_CURRENT_PACKAGE__R1_P1_CONDITIONAL",
+      "included_in_r1_build": false,
+      "gate": "Private storage/autosave/delete rules",
+      "source_references": [
+        "R27",
+        "VOL2-B35"
+      ],
+      "states": [
+        "draft",
+        "autosaving",
+        "saved",
+        "error-recovered"
+      ],
+      "flows": [
+        "RELATIONSHIP"
+      ],
+      "notes": "No public publish by default.",
+      "source_inventory_row": 90,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-HISTORY-360-ID-090",
+      "base_screen_id": "FAI-SCR-090",
+      "seq": 90,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "HISTORY",
+      "language": "ID",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-090 · Riwayat & Insight Journal · ID · 360",
+      "title": "Riwayat & Insight Journal",
+      "route": "/my-journal/history",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Privacy + analytics ethics + product decision",
+      "source_references": [
+        "R27",
+        "VOL2-B39"
+      ],
+      "states": [
+        "empty",
+        "history",
+        "weekly",
+        "monthly"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "No inference/AI processing from raw journal in R1.",
+      "source_inventory_row": 91,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-HISTORY-768-ID-090",
+      "base_screen_id": "FAI-SCR-090",
+      "seq": 90,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "HISTORY",
+      "language": "ID",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-090 · Riwayat & Insight Journal · ID · 768",
+      "title": "Riwayat & Insight Journal",
+      "route": "/my-journal/history",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Privacy + analytics ethics + product decision",
+      "source_references": [
+        "R27",
+        "VOL2-B39"
+      ],
+      "states": [
+        "empty",
+        "history",
+        "weekly",
+        "monthly"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "No inference/AI processing from raw journal in R1.",
+      "source_inventory_row": 91,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-HISTORY-1024-ID-090",
+      "base_screen_id": "FAI-SCR-090",
+      "seq": 90,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "HISTORY",
+      "language": "ID",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-090 · Riwayat & Insight Journal · ID · 1024",
+      "title": "Riwayat & Insight Journal",
+      "route": "/my-journal/history",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Privacy + analytics ethics + product decision",
+      "source_references": [
+        "R27",
+        "VOL2-B39"
+      ],
+      "states": [
+        "empty",
+        "history",
+        "weekly",
+        "monthly"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "No inference/AI processing from raw journal in R1.",
+      "source_inventory_row": 91,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-HISTORY-1440-ID-090",
+      "base_screen_id": "FAI-SCR-090",
+      "seq": 90,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "HISTORY",
+      "language": "ID",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-090 · Riwayat & Insight Journal · ID · 1440",
+      "title": "Riwayat & Insight Journal",
+      "route": "/my-journal/history",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Privacy + analytics ethics + product decision",
+      "source_references": [
+        "R27",
+        "VOL2-B39"
+      ],
+      "states": [
+        "empty",
+        "history",
+        "weekly",
+        "monthly"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "No inference/AI processing from raw journal in R1.",
+      "source_inventory_row": 91,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-HISTORY-360-EN-090",
+      "base_screen_id": "FAI-SCR-090",
+      "seq": 90,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "HISTORY",
+      "language": "EN",
+      "breakpoint": 360,
+      "display_name": "FAI-SCR-090 · Journal History & Insights · EN · 360",
+      "title": "Journal History & Insights",
+      "route": "/my-journal/history",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Privacy + analytics ethics + product decision",
+      "source_references": [
+        "R27",
+        "VOL2-B39"
+      ],
+      "states": [
+        "empty",
+        "history",
+        "weekly",
+        "monthly"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "No inference/AI processing from raw journal in R1.",
+      "source_inventory_row": 91,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-HISTORY-768-EN-090",
+      "base_screen_id": "FAI-SCR-090",
+      "seq": 90,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "HISTORY",
+      "language": "EN",
+      "breakpoint": 768,
+      "display_name": "FAI-SCR-090 · Journal History & Insights · EN · 768",
+      "title": "Journal History & Insights",
+      "route": "/my-journal/history",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Privacy + analytics ethics + product decision",
+      "source_references": [
+        "R27",
+        "VOL2-B39"
+      ],
+      "states": [
+        "empty",
+        "history",
+        "weekly",
+        "monthly"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "No inference/AI processing from raw journal in R1.",
+      "source_inventory_row": 91,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-HISTORY-1024-EN-090",
+      "base_screen_id": "FAI-SCR-090",
+      "seq": 90,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "HISTORY",
+      "language": "EN",
+      "breakpoint": 1024,
+      "display_name": "FAI-SCR-090 · Journal History & Insights · EN · 1024",
+      "title": "Journal History & Insights",
+      "route": "/my-journal/history",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Privacy + analytics ethics + product decision",
+      "source_references": [
+        "R27",
+        "VOL2-B39"
+      ],
+      "states": [
+        "empty",
+        "history",
+        "weekly",
+        "monthly"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "No inference/AI processing from raw journal in R1.",
+      "source_inventory_row": 91,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    },
+    {
+      "stable_id": "FAI-FRM-JOURNAL-HISTORY-1440-EN-090",
+      "base_screen_id": "FAI-SCR-090",
+      "seq": 90,
+      "page_key": "07_R1_IDENTITY_DASHBOARD",
+      "group": "D — Identity, Dashboard & Relationship",
+      "area": "JOURNAL",
+      "screen": "HISTORY",
+      "language": "EN",
+      "breakpoint": 1440,
+      "display_name": "FAI-SCR-090 · Journal History & Insights · EN · 1440",
+      "title": "Journal History & Insights",
+      "route": "/my-journal/history",
+      "scope": "FUTURE/REFERENCE",
+      "build_commitment": "REFERENCE_ONLY",
+      "included_in_r1_build": false,
+      "gate": "Privacy + analytics ethics + product decision",
+      "source_references": [
+        "R27",
+        "VOL2-B39"
+      ],
+      "states": [
+        "empty",
+        "history",
+        "weekly",
+        "monthly"
+      ],
+      "flows": [
+        "REFERENCE"
+      ],
+      "notes": "No inference/AI processing from raw journal in R1.",
+      "source_inventory_row": 91,
+      "source_inventory_sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+      "native_penpot_uuid": "PENDING_NATIVE_CREATION",
+      "native_status": "PENDING_NATIVE_CREATION",
+      "ready_for_development": false
+    }
+  ]
+}

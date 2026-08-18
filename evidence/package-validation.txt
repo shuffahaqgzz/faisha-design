@@ -1,0 +1,6 @@
+PASS_WITH_CONTROLLED_BLOCKERS
+Package v0.9.1 is internally consistent.
+103 base screens / 824 planned frames / 88 R1 screens / 704 R1 frames validated.
+Complete Page Register is embedded in DESIGN.md and mirrored in machine-readable registries.
+BLOCK-GC-DES-003 is resolved as a documentation/materialization defect.
+Native Penpot objects/UUIDs, exact component materialization, open decisions and approvals remain pending.

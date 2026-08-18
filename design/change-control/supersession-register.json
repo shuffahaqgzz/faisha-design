@@ -1,0 +1,32 @@
+{
+  "registry_id": "FAISHA-GC-SUPERSESSION-01",
+  "version": "0.9.0",
+  "date": "2026-08-18",
+  "status": "DRAFT_PENDING_CR_GC_DESIGN_001",
+  "records": [
+    {
+      "artifact": "Gate A Figma Project FAISHA design-source decision",
+      "current_status": "APPROVED",
+      "proposed_status_after_cr": "SUPERSEDED_FOR_GATE_C_PRODUCTION__LEGACY_REFERENCE",
+      "effective_date": "PENDING"
+    },
+    {
+      "artifact": "Previous Penpot Wave 0 native components, variants, frames and prototype links",
+      "current_status": "EXISTING_REFERENCE",
+      "proposed_status_after_cr": "SUPERSEDED_REFERENCE_ONLY",
+      "effective_date": "PENDING"
+    },
+    {
+      "artifact": "FAISHA_Penpot_Frame_Inventory_v1.0 custom Stable IDs",
+      "current_status": "APPROVED_PLANNING_INPUT",
+      "proposed_status_after_cr": "RETAINED_CANONICAL_CUSTOM_IDS",
+      "effective_date": "PENDING"
+    },
+    {
+      "artifact": "27 original PNG visual references",
+      "current_status": "VISUAL_REFERENCE",
+      "proposed_status_after_cr": "RETAINED_VISUAL_REFERENCE",
+      "effective_date": "N/A"
+    }
+  ]
+}

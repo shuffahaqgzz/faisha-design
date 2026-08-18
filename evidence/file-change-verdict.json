@@ -1,0 +1,207 @@
+{
+  "evidence_id": "FAISHA-GC-FILE-CHANGE-VERDICT-001",
+  "comparison": {
+    "from": "0.9.0",
+    "to": "0.9.1",
+    "date": "2026-08-18"
+  },
+  "summary": {
+    "changed": 16,
+    "unchanged": 41,
+    "new": 20,
+    "removed": 0,
+    "total_new_package_files": 77
+  },
+  "changed": [
+    {
+      "path": "DESIGN.md",
+      "reason": "Version bumped to v0.9.1; embeds all 103 source rows; adds complete 824/704 registry model, source conflict controls, blockers and revised next gate."
+    },
+    {
+      "path": "README.md",
+      "reason": "Updated package counts, source integrity, validation and next-step instructions."
+    },
+    {
+      "path": "design/acceptance-matrix.json",
+      "reason": "Corrected out-of-scope references, added missing stories and exact 88-screen coverage metadata."
+    },
+    {
+      "path": "design/change-control/CR-GC-DESIGN-001.md",
+      "reason": "Updated regression evidence and dependencies to reflect completed frame materialization and open decisions."
+    },
+    {
+      "path": "design/frame-registry.json",
+      "reason": "Replaced metadata-only filter contract with 704 actual materialized R1 frame records."
+    },
+    {
+      "path": "design/frontend-stories.md",
+      "reason": "Corrected screen references, expanded exact IDs, added Journal Lite and shipping/returns stories, and added Decision Needed notes."
+    },
+    {
+      "path": "design/gate-c-blockers.md",
+      "reason": "Closed BLOCK-GC-DES-003 as a materialization defect and added DN-related blockers."
+    },
+    {
+      "path": "design/native-id-policy.md",
+      "reason": "Locked deterministic 824/704 Stable-ID generation order and example."
+    },
+    {
+      "path": "design/screen-scope-matrix.md",
+      "reason": "Expanded to all seven source scopes and linked canonical registries."
+    },
+    {
+      "path": "design/traceability-template.csv",
+      "reason": "Rebuilt from 28 story-level rows to 88 exact base-screen rows with eight frame Stable IDs each."
+    },
+    {
+      "path": "evidence/package-validation.txt",
+      "reason": "Updated validator outcome and controlled blockers."
+    },
+    {
+      "path": "package-manifest.json",
+      "reason": "Rebuilt for the v0.9.1 file set, source hashes, materialized registries, validation evidence and file-change counts."
+    },
+    {
+      "path": "schemas/frame-registry.schema.json",
+      "reason": "Now validates exactly 704 materialized frame records and Stable-ID structure."
+    },
+    {
+      "path": "source/UPSTREAM_IMPORT_README.md",
+      "reason": "Frame source bytes are now included; component source remains pending."
+    },
+    {
+      "path": "tools/materialize_filtered_frame_registry.py",
+      "reason": "Now reproducibly materializes 824/704 records from packaged source JSON with XLSX SHA check."
+    },
+    {
+      "path": "tools/validate_package.py",
+      "reason": "Now validates source hash, 103/824/88/704 counts, uniqueness, story coverage, RTM rows and visual SHA files."
+    }
+  ],
+  "unchanged": [
+    "design/change-control/supersession-register.json",
+    "design/component-registry.json",
+    "design/design-token-status.json",
+    "design/localization-contract.md",
+    "design/prototype-registry.json",
+    "design/responsive-parity-rules.md",
+    "design/source-reference-registry.json",
+    "legacy/ITS_FAISHA_Gate_C_Complete_Package_v0.9_REFERENCE_ONLY.md",
+    "reference/R01_ChatGPT Image Jul 23, 2026, 06_03_16 PM.png",
+    "reference/R02_ChatGPT Image Jul 23, 2026, 06_03_19 PM.png",
+    "reference/R03_ChatGPT Image Jul 23, 2026, 06_03_23 PM.png",
+    "reference/R04_ChatGPT Image Jul 23, 2026, 06_03_26 PM.png",
+    "reference/R05_ChatGPT Image Jul 23, 2026, 06_03_30 PM.png",
+    "reference/R06_ChatGPT Image Jul 23, 2026, 06_03_34 PM.png",
+    "reference/R07_ChatGPT Image Jul 23, 2026, 06_03_37 PM.png",
+    "reference/R08_ChatGPT Image Jul 23, 2026, 06_03_44 PM.png",
+    "reference/R09_ChatGPT Image Jul 23, 2026, 06_03_47 PM.png",
+    "reference/R10_ChatGPT Image Jul 23, 2026, 06_03_51 PM.png",
+    "reference/R11_ChatGPT Image Jul 23, 2026, 06_03_54 PM.png",
+    "reference/R12_ChatGPT Image Jul 23, 2026, 06_03_58 PM.png",
+    "reference/R13_ChatGPT Image Jul 23, 2026, 06_04_01 PM.png",
+    "reference/R14_ChatGPT Image Jul 23, 2026, 06_04_06 PM.png",
+    "reference/R15_ChatGPT Image Jul 23, 2026, 06_04_10 PM.png",
+    "reference/R16_ChatGPT Image Jul 23, 2026, 06_04_14 PM.png",
+    "reference/R17_ChatGPT Image Jul 23, 2026, 06_04_17 PM.png",
+    "reference/R18_ChatGPT Image Jul 23, 2026, 06_04_20 PM.png",
+    "reference/R19_ChatGPT Image Jul 23, 2026, 06_04_24 PM.png",
+    "reference/R20_ChatGPT Image Jul 23, 2026, 06_04_28 PM.png",
+    "reference/R21_ChatGPT Image Jul 23, 2026, 06_04_32 PM.png",
+    "reference/R22_ChatGPT Image Jul 23, 2026, 06_04_35 PM.png",
+    "reference/R23_ChatGPT Image Jul 23, 2026, 06_04_39 PM.png",
+    "reference/R24_ChatGPT Image Jul 23, 2026, 06_04_45 PM.png",
+    "reference/R25_ChatGPT Image Jul 23, 2026, 06_04_50 PM.png",
+    "reference/R26_ChatGPT Image Jul 23, 2026, 06_04_54 PM.png",
+    "reference/R27_ChatGPT Image Jul 23, 2026, 06_04_58 PM.png",
+    "reference/faisha_visual_contact_sheet.jpg",
+    "schemas/component-registry.schema.json",
+    "schemas/prototype-registry.schema.json",
+    "schemas/source-reference-registry.schema.json",
+    "source/source-hierarchy.md",
+    "tools/import_component_registry.py"
+  ],
+  "new": [
+    {
+      "path": "design/base-screen-registry.csv",
+      "reason": "Human-readable 103-screen master register."
+    },
+    {
+      "path": "design/base-screen-registry.json",
+      "reason": "Machine-readable 103-screen master register with build treatment and frame IDs."
+    },
+    {
+      "path": "design/change-control/CHG-GC-DESIGN-002.md",
+      "reason": "Controlled documentation-correction record for v0.9.1."
+    },
+    {
+      "path": "design/decision-needed-register.md",
+      "reason": "Records unresolved assessment and Crystal screen-model decisions."
+    },
+    {
+      "path": "design/excluded-reference-screen-register.json",
+      "reason": "Machine-readable 15-screen / 120-frame exclusion register."
+    },
+    {
+      "path": "design/excluded-reference-screen-register.md",
+      "reason": "Human-readable exclusion/reference register."
+    },
+    {
+      "path": "design/file-change-verdict.md",
+      "reason": "Complete v0.9 → v0.9.1 file verdict."
+    },
+    {
+      "path": "design/frame-registry.csv",
+      "reason": "Human-readable 704-frame current R1 registry."
+    },
+    {
+      "path": "design/page-register.md",
+      "reason": "Standalone mirror of the 103-row source table embedded in DESIGN.md."
+    },
+    {
+      "path": "design/planned-frame-registry-all.csv",
+      "reason": "Human-readable 824-frame planning registry."
+    },
+    {
+      "path": "design/planned-frame-registry-all.json",
+      "reason": "Machine-readable 824-frame planning registry."
+    },
+    {
+      "path": "evidence/SHA256SUMS",
+      "reason": "Package file-integrity list; self-excluded."
+    },
+    {
+      "path": "evidence/file-change-verdict.json",
+      "reason": "Machine-readable file comparison evidence."
+    },
+    {
+      "path": "evidence/register-validation.json",
+      "reason": "Structured count, uniqueness, coverage and source-integrity evidence."
+    },
+    {
+      "path": "evidence/register-validation.txt",
+      "reason": "Human-readable register-validation result."
+    },
+    {
+      "path": "schemas/base-screen-registry.schema.json",
+      "reason": "Schema for the exact 103-screen registry."
+    },
+    {
+      "path": "schemas/complete-frame-inventory-source.schema.json",
+      "reason": "Schema for normalized source inventory."
+    },
+    {
+      "path": "source/Complete Frame Inventory v1.0.xlsx",
+      "reason": "Exact user-supplied source workbook."
+    },
+    {
+      "path": "source/complete-frame-inventory-v1.0.csv",
+      "reason": "Source-derived normalized CSV."
+    },
+    {
+      "path": "source/complete-frame-inventory-v1.0.json",
+      "reason": "Source-derived normalized JSON used by deterministic tools."
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://itsfaisha.local/schemas/complete-frame-inventory-source.schema.json",
+  "title": "ITS FAISHA Complete Frame Inventory Source",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "version",
+    "status",
+    "source",
+    "counts",
+    "records"
+  ],
+  "properties": {
+    "registry_id": {
+      "const": "FAISHA-GC-COMPLETE-FRAME-INVENTORY-SOURCE"
+    },
+    "records": {
+      "type": "array",
+      "minItems": 103,
+      "maxItems": 103
+    }
+  },
+  "additionalProperties": true
+}

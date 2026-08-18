@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://itsfaisha.local/schemas/base-screen-registry.schema.json",
+  "title": "ITS FAISHA Base Screen Registry",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "version",
+    "status",
+    "source",
+    "counts",
+    "records"
+  ],
+  "properties": {
+    "registry_id": {
+      "const": "FAISHA-GC-BASE-SCREEN-REGISTRY"
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object"
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "base_screens_total",
+        "base_screens_in_r1_build",
+        "planned_frames_total",
+        "r1_frames"
+      ],
+      "properties": {
+        "base_screens_total": {
+          "const": 103
+        },
+        "base_screens_in_r1_build": {
+          "const": 88
+        },
+        "planned_frames_total": {
+          "const": 824
+        },
+        "r1_frames": {
+          "const": 704
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "minItems": 103,
+      "maxItems": 103,
+      "items": {
+        "type": "object",
+        "required": [
+          "seq",
+          "base_id",
+          "scope",
+          "included_in_r1_build",
+          "frame_stable_ids_all"
+        ],
+        "properties": {
+          "base_id": {
+            "pattern": "^FAI-SCR-[0-9]{3}$"
+          },
+          "frame_stable_ids_all": {
+            "type": "array",
+            "minItems": 8,
+            "maxItems": 8,
+            "uniqueItems": true
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

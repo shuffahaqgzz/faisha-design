@@ -1,0 +1,438 @@
+{
+  "package_id": "ITS_FAISHA_GATE_C_DESIGN_PACKAGE",
+  "version": "0.9.1",
+  "date": "2026-08-18",
+  "status": "APPROVAL_CANDIDATE__REGISTERS_MATERIALIZED__NOT_READY_FOR_DEVELOPMENT",
+  "supersedes_package_version": "0.9.0",
+  "source_inventory": {
+    "filename": "Complete Frame Inventory v1.0.xlsx",
+    "sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001",
+    "sheet_range": "Sheet1!A1:N104",
+    "source_records": 103
+  },
+  "decisions": {
+    "design_source_target": "Penpot after CR approval",
+    "scope": [
+      "R1/P0",
+      "R1/P0-CONDITIONAL",
+      "R1/LITE"
+    ],
+    "parity": "source viewport pixel parity; responsive parity at 360/768/1024/1440",
+    "registry_model": "external canonical registries materialized from packaged source",
+    "native_build": "fresh rebuild; previous Wave 0 proposed superseded"
+  },
+  "counts": {
+    "source_base_screens": 103,
+    "planned_frames_all": 824,
+    "r1_base_screens": 88,
+    "r1_frames": 704,
+    "excluded_reference_base_screens": 15,
+    "excluded_reference_frames": 120,
+    "frontend_story_groups": 30,
+    "traceability_rows": 88,
+    "visual_references": 27,
+    "prototype_flows": 8,
+    "declared_component_inventory": 171,
+    "materialized_component_records": 0
+  },
+  "native_readiness": {
+    "penpot_file_id": "PENDING_NATIVE_FILE_CREATION",
+    "component_uuids": "PENDING_NATIVE_CREATION",
+    "frame_uuids": "PENDING_NATIVE_CREATION",
+    "interaction_ids": "PENDING_NATIVE_CREATION",
+    "ready_for_development": false
+  },
+  "controlled_decisions_needed": [
+    "DN-GC-001",
+    "DN-GC-002"
+  ],
+  "file_change_verdict": {
+    "changed": 16,
+    "unchanged": 41,
+    "new": 20,
+    "removed": 0,
+    "expected_total_files": 77
+  },
+  "manifest_policy": {
+    "self_excluded": true,
+    "sha256sums_excluded": true,
+    "reason": "Avoid self-referential hash cycles; evidence/SHA256SUMS covers package-manifest.json."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 54832,
+      "sha256": "1d2f4f828634377ea44c13347a7ecc9bff76470820780cbb376fc208ed1b130c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1904,
+      "sha256": "56a3b52f01536c849ddc4bb696422582add74390cb48c425d79a76aa1ef3c1ba"
+    },
+    {
+      "path": "design/acceptance-matrix.json",
+      "bytes": 26915,
+      "sha256": "49710ffb1e820ed7e5bb7c83e9be884e2ac1fdbe831136598dfa132514291982"
+    },
+    {
+      "path": "design/base-screen-registry.csv",
+      "bytes": 38029,
+      "sha256": "cae658fd8a86967eb86e62d07bcdb47db4230898e23f58ab085e22d3c071ea07"
+    },
+    {
+      "path": "design/base-screen-registry.json",
+      "bytes": 166666,
+      "sha256": "237c1d62e7ae339c08ad602a608c450b2af841a7a3c5147e4b5607c89ce61752"
+    },
+    {
+      "path": "design/change-control/CHG-GC-DESIGN-002.md",
+      "bytes": 1741,
+      "sha256": "f510b33272f661aee0716571a70e1586265c12aecb1c404cc5a3ab3cb642d478"
+    },
+    {
+      "path": "design/change-control/CR-GC-DESIGN-001.md",
+      "bytes": 3891,
+      "sha256": "251c4cbe354fe6c840ba7df4f4942b48dc64f55c9f9dae13fef395531a073b00"
+    },
+    {
+      "path": "design/change-control/supersession-register.json",
+      "bytes": 1103,
+      "sha256": "21adb0c51cead37b315a0ab47dd0db26e4d565d33a71cc7a7ee955363deef120"
+    },
+    {
+      "path": "design/component-registry.json",
+      "bytes": 12732,
+      "sha256": "1aebb458672562f26698a677c20c8e30e9c83bf4af8f7850842292ed3b90ea85"
+    },
+    {
+      "path": "design/decision-needed-register.md",
+      "bytes": 2656,
+      "sha256": "488cb65079004103b6ef07e807474667bc2a933ca06b9d1ecf99d6231de847ed"
+    },
+    {
+      "path": "design/design-token-status.json",
+      "bytes": 4278,
+      "sha256": "7d0cb5161c0470c1cb1074a6595b930fadd67a22cbd1de03e373227392a61a75"
+    },
+    {
+      "path": "design/excluded-reference-screen-register.json",
+      "bytes": 169357,
+      "sha256": "3b3af8def0973e351a87cae1d71428fc62f30135deeecb6d42eb83745500c37b"
+    },
+    {
+      "path": "design/excluded-reference-screen-register.md",
+      "bytes": 2603,
+      "sha256": "b913930c9fbe1f10bb338243aca4242b525b46a12f6dfb23635e0dda69b54851"
+    },
+    {
+      "path": "design/file-change-verdict.md",
+      "bytes": 8746,
+      "sha256": "e45e9a29d49e9f8fa0aafa23d5d41e3305a09f670da5a66fc8bc6244487cf1c7"
+    },
+    {
+      "path": "design/frame-registry.csv",
+      "bytes": 362888,
+      "sha256": "a9b043d3407706caf0884a7b5ad18dfc0d2f3b982d64857639ac9f0c5246201b"
+    },
+    {
+      "path": "design/frame-registry.json",
+      "bytes": 844275,
+      "sha256": "c0cd1a6a902a0c5c53d943c5f0b977b17abeecd45625ff8e1bca7131d9b32945"
+    },
+    {
+      "path": "design/frontend-stories.md",
+      "bytes": 35609,
+      "sha256": "317dde3bb56c9d7352064508020257a5a559a0a7a37807339692bdf53504c50c"
+    },
+    {
+      "path": "design/gate-c-blockers.md",
+      "bytes": 5910,
+      "sha256": "4481b78a1803e86a13ab1cce92d863b2c60e122a27fba4eecbc9b2e9dfa64b4a"
+    },
+    {
+      "path": "design/localization-contract.md",
+      "bytes": 1089,
+      "sha256": "8b7bc4f3ee8afbd3454c26c2aea4b82e0dccc16dc0e330dade357fa5a145fd03"
+    },
+    {
+      "path": "design/native-id-policy.md",
+      "bytes": 2101,
+      "sha256": "ecc6ea3cb46ff37af79297315f1dec1542bbe62b3af59ccf974e87fa9f6a62b4"
+    },
+    {
+      "path": "design/page-register.md",
+      "bytes": 32932,
+      "sha256": "6712f85cb72c994aa1472a3b7099f0fb717b60deadec48f27fa8f7e57ab23d91"
+    },
+    {
+      "path": "design/planned-frame-registry-all.csv",
+      "bytes": 428804,
+      "sha256": "f77841ad16f4cdd91146e64680a62575fd98ca6252701f5e5dd8108968d300a8"
+    },
+    {
+      "path": "design/planned-frame-registry-all.json",
+      "bytes": 992365,
+      "sha256": "5275c691600d49c6ce28e5f99a5b7ecbdff5dc0a95a47f6d615e0ea870d928e2"
+    },
+    {
+      "path": "design/prototype-registry.json",
+      "bytes": 6957,
+      "sha256": "4cb8615290d2d56bb1e45394fb2d13d41fca055758a49659e49104a48234ea0c"
+    },
+    {
+      "path": "design/responsive-parity-rules.md",
+      "bytes": 1983,
+      "sha256": "4484dc21235d44e993e596105c2dca00f944492d89aea9fc00482cebcfc197d7"
+    },
+    {
+      "path": "design/screen-scope-matrix.md",
+      "bytes": 1998,
+      "sha256": "1d8c77c8f11e51d4c41f4f126df516cec93667a12888a7bd1ab6a7467fd0f75d"
+    },
+    {
+      "path": "design/source-reference-registry.json",
+      "bytes": 25307,
+      "sha256": "8c13d220ae45898725c533a5fa5429ec0e2655af65dfd5091e3925f47df67492"
+    },
+    {
+      "path": "design/traceability-template.csv",
+      "bytes": 62078,
+      "sha256": "f6f0f420af479d26c9102f3412b43635544ac9798fc3b9d89040a9d63e27c9fb"
+    },
+    {
+      "path": "evidence/file-change-verdict.json",
+      "bytes": 8141,
+      "sha256": "0fea9e1ff3a42fdc3412b00668b4abf77d99611da64da0ace726f67812bb3103"
+    },
+    {
+      "path": "evidence/package-validation.txt",
+      "bytes": 424,
+      "sha256": "9a53e717b632766f7abc372c9a5ba6d9fe86cebccc241a614fa7ce47e4e26a03"
+    },
+    {
+      "path": "evidence/register-validation.json",
+      "bytes": 1567,
+      "sha256": "e2432ed2f84992618cc623e03e62434483123499c2412d81619f9f63668d018b"
+    },
+    {
+      "path": "evidence/register-validation.txt",
+      "bytes": 722,
+      "sha256": "9ff1ecadff89a937e6d3b8c1582dd0d2a811d732d4365b60d0416461de19244b"
+    },
+    {
+      "path": "legacy/ITS_FAISHA_Gate_C_Complete_Package_v0.9_REFERENCE_ONLY.md",
+      "bytes": 213388,
+      "sha256": "bdb136a295ba0ff7278935be53c1193c3bd6bcd0b69483828be0da1350adc26f"
+    },
+    {
+      "path": "reference/R01_ChatGPT Image Jul 23, 2026, 06_03_16 PM.png",
+      "bytes": 2074135,
+      "sha256": "22d603b4bc4bc8d64097f9bdb71da9b18ffda709c6e7b31d8191175552d414b3"
+    },
+    {
+      "path": "reference/R02_ChatGPT Image Jul 23, 2026, 06_03_19 PM.png",
+      "bytes": 1747451,
+      "sha256": "1a29efcf2c33aa9e3404fc512f95cd1dec494378ecaf022eed7ada848ff64cf3"
+    },
+    {
+      "path": "reference/R03_ChatGPT Image Jul 23, 2026, 06_03_23 PM.png",
+      "bytes": 1913949,
+      "sha256": "f4542f22946dc028124ebef1396249b2e3f8a6abb795f6dcace27f1e01a93b91"
+    },
+    {
+      "path": "reference/R04_ChatGPT Image Jul 23, 2026, 06_03_26 PM.png",
+      "bytes": 1619892,
+      "sha256": "e4e3916d1cad2dff61c8194c90a154226ba1393f304b9837596583633706d2be"
+    },
+    {
+      "path": "reference/R05_ChatGPT Image Jul 23, 2026, 06_03_30 PM.png",
+      "bytes": 1987251,
+      "sha256": "43b90edd4902c9173a0f71cd87f042cc7f2745eb1568d667addf6592620a7999"
+    },
+    {
+      "path": "reference/R06_ChatGPT Image Jul 23, 2026, 06_03_34 PM.png",
+      "bytes": 1768540,
+      "sha256": "0767dab7fe9fa595ed9034ce0ca305abb5b4cef2a9471de02c76ddf36ef6c8e8"
+    },
+    {
+      "path": "reference/R07_ChatGPT Image Jul 23, 2026, 06_03_37 PM.png",
+      "bytes": 1779021,
+      "sha256": "046b201e76875061974e5d7eb5ad259cb756e6843b32b73b0e34709a6ee36bf9"
+    },
+    {
+      "path": "reference/R08_ChatGPT Image Jul 23, 2026, 06_03_44 PM.png",
+      "bytes": 1864030,
+      "sha256": "2fdde1fedb7e3b0b2c62092b393e84c109a69d8f0dfd86028ee74cddfdd61fab"
+    },
+    {
+      "path": "reference/R09_ChatGPT Image Jul 23, 2026, 06_03_47 PM.png",
+      "bytes": 1663124,
+      "sha256": "b292bc46289da546091fb5af77e1b3417828bdcc5f124231d71c6f6b9e5a7b46"
+    },
+    {
+      "path": "reference/R10_ChatGPT Image Jul 23, 2026, 06_03_51 PM.png",
+      "bytes": 1746189,
+      "sha256": "6f1fec28873fa88b2bf87e7f08578ea9d0073f75a664d474063e83ee934fd094"
+    },
+    {
+      "path": "reference/R11_ChatGPT Image Jul 23, 2026, 06_03_54 PM.png",
+      "bytes": 1703295,
+      "sha256": "ec8e1dac24f033c44213f84ea76001df542fcbc0c19b7934da7d4ad8b9fb4c74"
+    },
+    {
+      "path": "reference/R12_ChatGPT Image Jul 23, 2026, 06_03_58 PM.png",
+      "bytes": 1784125,
+      "sha256": "fafe7d7d566e85a51526ac6c96207688032c7ba4d5c84d4aac82bfc762a2907f"
+    },
+    {
+      "path": "reference/R13_ChatGPT Image Jul 23, 2026, 06_04_01 PM.png",
+      "bytes": 1716945,
+      "sha256": "88f029c976e1739221113e1d8f609aa56dd007769bf4a5d9071cf333de26f8aa"
+    },
+    {
+      "path": "reference/R14_ChatGPT Image Jul 23, 2026, 06_04_06 PM.png",
+      "bytes": 1739993,
+      "sha256": "23a8708cc19da9134d734dc293fc6f97400dfa5cbdaa26c3ef7099a83e14b3d9"
+    },
+    {
+      "path": "reference/R15_ChatGPT Image Jul 23, 2026, 06_04_10 PM.png",
+      "bytes": 1703553,
+      "sha256": "53aae797b7513f91c64e5d034f963f92e5ec5dd12b0adef038cc664c6320aa08"
+    },
+    {
+      "path": "reference/R16_ChatGPT Image Jul 23, 2026, 06_04_14 PM.png",
+      "bytes": 1680788,
+      "sha256": "0edc871224b169d321c8b0fc06a887cad8b59c517b83d5354f3d74c8ce615fce"
+    },
+    {
+      "path": "reference/R17_ChatGPT Image Jul 23, 2026, 06_04_17 PM.png",
+      "bytes": 1809897,
+      "sha256": "ccd7acce03b949bbdf811570bc46dc1239cec836cec58abfa05d292a059d5fcf"
+    },
+    {
+      "path": "reference/R18_ChatGPT Image Jul 23, 2026, 06_04_20 PM.png",
+      "bytes": 1845447,
+      "sha256": "5cb426cb5547706f41d89de107a3183cbf668356dcd0749aa4cf4733889dc9aa"
+    },
+    {
+      "path": "reference/R19_ChatGPT Image Jul 23, 2026, 06_04_24 PM.png",
+      "bytes": 1777044,
+      "sha256": "0723e901b2ccbd2b94174062786a7b0c227b657f5d6dd351dd2d53864fa62226"
+    },
+    {
+      "path": "reference/R20_ChatGPT Image Jul 23, 2026, 06_04_28 PM.png",
+      "bytes": 1699154,
+      "sha256": "f3ebe6c7288abc530496287590186ce1641f4c8a164c2c1709023ca4c68f2d4a"
+    },
+    {
+      "path": "reference/R21_ChatGPT Image Jul 23, 2026, 06_04_32 PM.png",
+      "bytes": 1648683,
+      "sha256": "f50a5ee44d63430874921a56574ee5a59472775a8abec32fe1294acd037bdec0"
+    },
+    {
+      "path": "reference/R22_ChatGPT Image Jul 23, 2026, 06_04_35 PM.png",
+      "bytes": 1904974,
+      "sha256": "8aa797c69e8415541cbf8ad2c51ec17f1e132522b5bf1800a54f4a1d35543505"
+    },
+    {
+      "path": "reference/R23_ChatGPT Image Jul 23, 2026, 06_04_39 PM.png",
+      "bytes": 1882811,
+      "sha256": "ac7e204d257eb4ad82614075d2a6ca3005a8630c78f48181a7e89a280e591fda"
+    },
+    {
+      "path": "reference/R24_ChatGPT Image Jul 23, 2026, 06_04_45 PM.png",
+      "bytes": 2018091,
+      "sha256": "c96ec429bfcde0c8816a896b5067bb6948c92fed513e7c02dced4b2eb2185c34"
+    },
+    {
+      "path": "reference/R25_ChatGPT Image Jul 23, 2026, 06_04_50 PM.png",
+      "bytes": 1900808,
+      "sha256": "3a3ab1440cfa69ae92ccb35a357f5ab764a0d47569bccd55483544521b447605"
+    },
+    {
+      "path": "reference/R26_ChatGPT Image Jul 23, 2026, 06_04_54 PM.png",
+      "bytes": 1922991,
+      "sha256": "8b79d66740f622ce5405f05eb559335babbb56836a959a670e84c4388426e12d"
+    },
+    {
+      "path": "reference/R27_ChatGPT Image Jul 23, 2026, 06_04_58 PM.png",
+      "bytes": 1555795,
+      "sha256": "294903373db9a6b88fa22899fb42c99efbf63f170ae0d62a116a660d7a154710"
+    },
+    {
+      "path": "reference/faisha_visual_contact_sheet.jpg",
+      "bytes": 623257,
+      "sha256": "b69017116c53dd8be4fcf61baff526fd99e9e4da3cd06f3c1ec0f75914603469"
+    },
+    {
+      "path": "schemas/base-screen-registry.schema.json",
+      "bytes": 1650,
+      "sha256": "72b11b76a171efbad379f0d02dd5677c42b479f69409a3ad6fc0ed6da99496c6"
+    },
+    {
+      "path": "schemas/complete-frame-inventory-source.schema.json",
+      "bytes": 573,
+      "sha256": "809c5291fff3327259f3093aca91be7fc03b2a66ee6ed048ad67b5cf2941d70c"
+    },
+    {
+      "path": "schemas/component-registry.schema.json",
+      "bytes": 559,
+      "sha256": "e41bd12b155dd5515834848d4fbd70784ffe09919654527d5598e1b73bdafced"
+    },
+    {
+      "path": "schemas/frame-registry.schema.json",
+      "bytes": 2599,
+      "sha256": "5700ea8db19d14dcbd636d32af6b08992d60eb24d975b4a10b2191c90c657e8c"
+    },
+    {
+      "path": "schemas/prototype-registry.schema.json",
+      "bytes": 431,
+      "sha256": "9dbb13254a947d57aeb6255e309c7c939cccb2c5bcb4e18266588165261f9595"
+    },
+    {
+      "path": "schemas/source-reference-registry.schema.json",
+      "bytes": 433,
+      "sha256": "5bc130eae11d237bcbdf31f362d0857ecfeac35fc535682f87a45931bb107584"
+    },
+    {
+      "path": "source/Complete Frame Inventory v1.0.xlsx",
+      "bytes": 22698,
+      "sha256": "7d057e028a2c820eaa27da2749077d2a3e0acf143c100d6e0e2a64b503776001"
+    },
+    {
+      "path": "source/UPSTREAM_IMPORT_README.md",
+      "bytes": 938,
+      "sha256": "1633aca482dfbdf5833644129282703267c3c64e7e73852d88948ac563a4dda4"
+    },
+    {
+      "path": "source/complete-frame-inventory-v1.0.csv",
+      "bytes": 29599,
+      "sha256": "0da382f4b845521d2960ece185e2f9a993e3fd39a71a1cee846c957fcfb93f4e"
+    },
+    {
+      "path": "source/complete-frame-inventory-v1.0.json",
+      "bytes": 59740,
+      "sha256": "c1fcf2fb3e85c5ed50a820b4bb78ad002211426337280f62a1891f39e9b634b1"
+    },
+    {
+      "path": "source/source-hierarchy.md",
+      "bytes": 1151,
+      "sha256": "60b65708689f2ccf0a90d38e72f1b75980c6d7dd3b04575d57f058f03ee2bea4"
+    },
+    {
+      "path": "tools/import_component_registry.py",
+      "bytes": 1918,
+      "sha256": "ffffd478faf5fd89521ee695f615dbe2932980b98453fc9945859c2d77322443"
+    },
+    {
+      "path": "tools/materialize_filtered_frame_registry.py",
+      "bytes": 4585,
+      "sha256": "ad9fe5de425a4faa0fae002555a1a86dd33489a270916b1e08c09a6be047d097"
+    },
+    {
+      "path": "tools/validate_package.py",
+      "bytes": 6612,
+      "sha256": "bfc9fab8b001da69aed7a27a97cd1f2fd860d9827cd80c24a3222a65f291a1af"
+    }
+  ]
+}
