@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ITS FAISHA Admin - Daftar Pesanan</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#d0c3c7",
+                        "on-primary-fixed": "#27171f",
+                        "surface-bright": "#fff8f7",
+                        "primary-fixed-dim": "#dbbfca",
+                        "warm-ivory": "#FAF3EE",
+                        "on-secondary": "#ffffff",
+                        "warning-honey": "#B8860B",
+                        "inverse-surface": "#402b28",
+                        "surface-tint": "#6e5962",
+                        "secondary-fixed": "#ffd9e0",
+                        "primary-container": "#5b4750",
+                        "on-tertiary-fixed": "#27180e",
+                        "on-primary-fixed-variant": "#55414a",
+                        "outline": "#7f7478",
+                        "primary": "#433139",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "tertiary": "#443327",
+                        "on-secondary-container": "#7b575f",
+                        "on-primary-container": "#d1b6c1",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "surface-container-low": "#fff0ee",
+                        "surface-container-highest": "#fedbd6",
+                        "surface-variant": "#fedbd6",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#ffe2de",
+                        "secondary-container": "#ffd1da",
+                        "primary-fixed": "#f8dbe6",
+                        "surface-dim": "#f5d2cd",
+                        "info-slate": "#4A6984",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#5c493c",
+                        "surface-container": "#F7F1EE",
+                        "inverse-primary": "#dbbfca",
+                        "success-botanical": "#3D6852",
+                        "on-secondary-fixed": "#2d131b",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#ffedea",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#fff8f7",
+                        "secondary": "#78555d",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "tertiary-fixed": "#f9ddcc",
+                        "background": "#fff8f7",
+                        "on-surface-variant": "#4d4448",
+                        "error-earthy": "#9E3B3B",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#d3b9a8",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "on-surface": "#291714",
+                        "on-background": "#291714"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "section-desktop": "100px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "gutter": "24px",
+                        "3xl": "64px",
+                        "sm": "8px",
+                        "unit": "4px",
+                        "section-mobile": "56px",
+                        "xs": "4px",
+                        "2xl": "48px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.warm-ivory'); }
+        .glass-header {
+            background-color: rgba(250, 243, 238, 0.85);
+            backdrop-filter: blur(12px);
+        }
+        .soft-shadow {
+            box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04);
+        }
+        .hairline-border {
+            border: 1px solid #BDA494;
+        }
+    </style>
+</head>
+<body class="font-body-base text-on-surface antialiased flex">
+<!-- JSON Navigation Data (Simulated Parsing for HTML Output) -->
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-lg h-16 bg-primary dark:bg-on-primary-fixed shadow-sm">
+<div class="flex items-center gap-md">
+<span class="font-headline-md text-headline-md font-bold text-warm-ivory">ITS FAISHA Admin</span>
+</div>
+<div class="flex items-center gap-md">
+<div class="relative">
+<span class="material-symbols-outlined text-warm-ivory absolute left-3 top-1/2 -translate-y-1/2 text-sm">search</span>
+<input class="pl-10 pr-4 py-2 bg-primary-container text-warm-ivory border-none rounded-md text-sm w-64 focus:ring-1 focus:ring-warm-ivory placeholder-primary-fixed-dim" placeholder="Cari ID pesanan / email / resi" type="text"/>
+</div>
+<div class="flex items-center gap-sm bg-primary-container px-3 py-1.5 rounded-full border border-outline-variant/30">
+<img alt="Rani Support Lead Avatar" class="w-6 h-6 rounded-full object-cover" data-alt="A detailed, realistic portrait of an administrative professional, warm lighting, professional attire, soft focused background, conveying trust and efficiency, high resolution, modern corporate portrait style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZzU6E5EtrFEOZ3IE7z6orcG2wkOllqeM16obJq2BEOeU2lnScSD4KfhTBdDlFpmT-pezKqf0e_-55MpmhUULnq2fOkLT4OJbTxKEuUaWnkDBAQJBnLMmWVBCkPZ_Dl4FnqX9uxQadTJWJInHu2Uco6_CzMoliX192ogS9RTWzxJNEk7oa6e8hWgJUmYbK-InXn2AdZJPCecWpeBZtuyvy01g1LgGUZhP3gizb4zyWJsgVW-IdEijxNTTq4d-4OGTrEUxQu2myqy0"/>
+<span class="text-warm-ivory font-label-caps text-label-caps">Admin: Rani - Support Lead</span>
+</div>
+</div>
+</header>
+<!-- SideNavBar -->
+<nav class="fixed left-0 top-16 h-[calc(100vh-64px)] w-64 flex flex-col py-lg bg-surface-container-lowest dark:bg-surface-container-low border-r border-outline-variant overflow-y-auto z-40">
+<div class="px-md mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed">ITS FAISHA</h2>
+<p class="text-on-surface-variant font-label-lg text-label-lg">Management Portal</p>
+</div>
+<ul class="flex flex-col gap-sm px-sm flex-grow">
+<!-- Dashboard -->
+<li>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-variant hover:text-primary transition-all duration-200 ease-in-out font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                    Dashboard
+                </a>
+</li>
+<!-- Hasil Assessment -->
+<li>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-variant hover:text-primary transition-all duration-200 ease-in-out font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+                    Hasil Assessment
+                </a>
+</li>
+<!-- Pesanan (Active) -->
+<li>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-primary dark:text-primary-fixed font-bold border-r-4 border-primary dark:border-primary-fixed bg-surface-container dark:bg-surface-container-high transition-all duration-200 ease-in-out font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+                    Pesanan
+                </a>
+</li>
+<!-- Produk -->
+<li>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-variant hover:text-primary transition-all duration-200 ease-in-out font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+                    Produk
+                </a>
+</li>
+<!-- Anggota -->
+<li>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-variant hover:text-primary transition-all duration-200 ease-in-out font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+                    Anggota
+                </a>
+</li>
+<!-- Pengaturan -->
+<li>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-variant hover:text-primary transition-all duration-200 ease-in-out font-label-lg text-label-lg mt-auto" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                    Pengaturan
+                </a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Area -->
+<main class="ml-64 mt-16 p-lg md:p-margin-desktop w-full max-w-[1200px] mx-auto flex flex-col gap-lg min-h-screen">
+<!-- Error Banner -->
+<div class="bg-error-container text-on-error-container p-md rounded-lg flex items-center justify-between shadow-sm border border-error/20">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined">warning</span>
+<span class="font-body-bold text-body-bold">Sinkronisasi kurir JNE tertunda 15 mnt - data mungkin basi</span>
+</div>
+<button class="bg-error text-on-error px-4 py-2 rounded-md font-label-caps text-label-caps hover:opacity-90 transition-opacity">
+                Muat ulang
+            </button>
+</div>
+<!-- Header Title -->
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Daftar Pesanan</h1>
+<p class="text-on-surface-variant mt-sm">Kelola pesanan dan pantau status fulfillment.</p>
+</div>
+<!-- KPI Strip -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-md rounded-xl hairline-border soft-shadow flex flex-col justify-between">
+<span class="text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">Pesanan Hari Ini</span>
+<span class="font-display-lg-mobile text-display-lg-mobile text-primary mt-sm">14</span>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-md rounded-xl hairline-border soft-shadow flex flex-col justify-between">
+<span class="text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">Menunggu Pembayaran</span>
+<span class="font-display-lg-mobile text-display-lg-mobile text-warning-honey mt-sm">3</span>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-md rounded-xl hairline-border soft-shadow flex flex-col justify-between">
+<span class="text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">Perlu Dikirim</span>
+<span class="font-display-lg-mobile text-display-lg-mobile text-success-botanical mt-sm">8</span>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-md rounded-xl hairline-border border-error-earthy/50 soft-shadow flex flex-col justify-between">
+<span class="text-error-earthy font-label-sm text-label-sm uppercase tracking-wider">Kendala</span>
+<span class="font-display-lg-mobile text-display-lg-mobile text-error-earthy mt-sm">1</span>
+</div>
+</div>
+<!-- Toolbar -->
+<div class="flex flex-col md:flex-row gap-md items-center justify-between bg-surface-container-lowest p-md rounded-xl hairline-border soft-shadow">
+<div class="relative w-full md:w-auto flex-1 max-w-md">
+<span class="material-symbols-outlined text-outline absolute left-3 top-1/2 -translate-y-1/2">search</span>
+<input class="w-full pl-10 pr-4 py-3 bg-warm-ivory border hairline-border rounded-lg focus:border-primary focus:ring-1 focus:ring-primary transition-colors text-sm" placeholder="Cari ID pesanan / email / resi" type="text"/>
+</div>
+<div class="flex flex-wrap gap-sm w-full md:w-auto">
+<select class="bg-warm-ivory border hairline-border rounded-lg px-4 py-3 text-sm text-on-surface-variant focus:border-primary focus:ring-primary">
+<option>Status (Semua)</option>
+<option>Lunas</option>
+<option>Pending</option>
+</select>
+<select class="bg-warm-ivory border hairline-border rounded-lg px-4 py-3 text-sm text-on-surface-variant focus:border-primary focus:ring-primary">
+<option>Kanal (Web)</option>
+<option>Mobile</option>
+</select>
+<select class="bg-warm-ivory border hairline-border rounded-lg px-4 py-3 text-sm text-on-surface-variant focus:border-primary focus:ring-primary">
+<option>Kurir (Semua)</option>
+<option>JNE</option>
+<option>GoSend</option>
+</select>
+<button class="bg-warm-ivory border hairline-border rounded-lg px-4 py-3 flex items-center gap-sm text-sm text-on-surface-variant hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                    Pilih Tanggal
+                </button>
+</div>
+</div>
+<!-- Data Table -->
+<div class="bg-surface-container-lowest rounded-xl hairline-border soft-shadow overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container border-b border-outline-variant">
+<tr>
+<th class="p-4 font-label-caps text-label-caps text-on-surface-variant">ID Pesanan</th>
+<th class="p-4 font-label-caps text-label-caps text-on-surface-variant">Pelanggan</th>
+<th class="p-4 font-label-caps text-label-caps text-on-surface-variant">Tanggal</th>
+<th class="p-4 font-label-caps text-label-caps text-on-surface-variant">Item</th>
+<th class="p-4 font-label-caps text-label-caps text-on-surface-variant">Total</th>
+<th class="p-4 font-label-caps text-label-caps text-on-surface-variant">Pembayaran</th>
+<th class="p-4 font-label-caps text-label-caps text-on-surface-variant">Fulfillment</th>
+<th class="p-4 font-label-caps text-label-caps text-on-surface-variant text-center">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant font-body-base text-sm">
+<!-- Row 1: Highlighted (Kendala) -->
+<tr class="bg-error-container/20 hover:bg-error-container/30 transition-colors">
+<td class="p-4 font-body-bold flex items-center gap-xs">
+                            FAI-2026-030855
+                            <span class="material-symbols-outlined text-error-earthy text-sm" title="Kendala kurir">error</span>
+</td>
+<td class="p-4">
+<div>Rani P.</div>
+<div class="text-xs text-on-surface-variant">r***@email.com</div>
+</td>
+<td class="p-4 text-on-surface-variant">11 Mar 2026</td>
+<td class="p-4">2 Item</td>
+<td class="p-4 font-body-bold">Rp 450.000</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-success-botanical/10 text-success-botanical border border-success-botanical/20">Lunas</span>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-info-slate/10 text-info-slate border border-info-slate/20">Dikemas</span>
+</td>
+<td class="p-4 text-center">
+<button class="text-primary hover:text-primary-container font-label-lg transition-colors border border-transparent hover:border-primary/30 px-3 py-1 rounded-md">Detail</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="p-4 font-body-bold">FAI-2026-030854</td>
+<td class="p-4">
+<div>Budi S.</div>
+<div class="text-xs text-on-surface-variant">b***@email.com</div>
+</td>
+<td class="p-4 text-on-surface-variant">11 Mar 2026</td>
+<td class="p-4">1 Item</td>
+<td class="p-4 font-body-bold">Rp 189.000</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-warning-honey/10 text-warning-honey border border-warning-honey/20">Pending</span>
+</td>
+<td class="p-4 text-on-surface-variant text-center">-</td>
+<td class="p-4 text-center">
+<button class="text-primary hover:text-primary-container font-label-lg transition-colors border border-transparent hover:border-primary/30 px-3 py-1 rounded-md">Detail</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="p-4 font-body-bold">FAI-2026-030850</td>
+<td class="p-4">
+<div>Siti A.</div>
+<div class="text-xs text-on-surface-variant">s***@email.com</div>
+</td>
+<td class="p-4 text-on-surface-variant">10 Mar 2026</td>
+<td class="p-4">3 Item</td>
+<td class="p-4 font-body-bold">Rp 685.600</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-success-botanical/10 text-success-botanical border border-success-botanical/20">Lunas</span>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-success-botanical/10 text-success-botanical border border-success-botanical/20">Terkirim</span>
+</td>
+<td class="p-4 text-center">
+<button class="text-primary hover:text-primary-container font-label-lg transition-colors border border-transparent hover:border-primary/30 px-3 py-1 rounded-md">Detail</button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="p-4 font-body-bold">FAI-2026-030849</td>
+<td class="p-4">
+<div>Dewi K.</div>
+<div class="text-xs text-on-surface-variant">d***@email.com</div>
+</td>
+<td class="p-4 text-on-surface-variant">10 Mar 2026</td>
+<td class="p-4">1 Item</td>
+<td class="p-4 font-body-bold">Rp 210.000</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-success-botanical/10 text-success-botanical border border-success-botanical/20">Lunas</span>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-primary/10 text-primary border border-primary/20">Dikirim</span>
+</td>
+<td class="p-4 text-center">
+<button class="text-primary hover:text-primary-container font-label-lg transition-colors border border-transparent hover:border-primary/30 px-3 py-1 rounded-md">Detail</button>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="p-4 font-body-bold">FAI-2026-030845</td>
+<td class="p-4">
+<div>Andi W.</div>
+<div class="text-xs text-on-surface-variant">a***@email.com</div>
+</td>
+<td class="p-4 text-on-surface-variant">09 Mar 2026</td>
+<td class="p-4">5 Item</td>
+<td class="p-4 font-body-bold">Rp 1.250.000</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-error-earthy/10 text-error-earthy border border-error-earthy/20">Gagal</span>
+</td>
+<td class="p-4 text-on-surface-variant text-center">-</td>
+<td class="p-4 text-center">
+<button class="text-primary hover:text-primary-container font-label-lg transition-colors border border-transparent hover:border-primary/30 px-3 py-1 rounded-md">Detail</button>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="p-4 font-body-bold">FAI-2026-030842</td>
+<td class="p-4">
+<div>Maya R.</div>
+<div class="text-xs text-on-surface-variant">m***@email.com</div>
+</td>
+<td class="p-4 text-on-surface-variant">09 Mar 2026</td>
+<td class="p-4">2 Item</td>
+<td class="p-4 font-body-bold">Rp 420.000</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-success-botanical/10 text-success-botanical border border-success-botanical/20">Lunas</span>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-success-botanical/10 text-success-botanical border border-success-botanical/20">Terkirim</span>
+</td>
+<td class="p-4 text-center">
+<button class="text-primary hover:text-primary-container font-label-lg transition-colors border border-transparent hover:border-primary/30 px-3 py-1 rounded-md">Detail</button>
+</td>
+</tr>
+<!-- Row 7 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="p-4 font-body-bold">FAI-2026-030840</td>
+<td class="p-4">
+<div>Reza P.</div>
+<div class="text-xs text-on-surface-variant">r***@email.com</div>
+</td>
+<td class="p-4 text-on-surface-variant">08 Mar 2026</td>
+<td class="p-4">1 Item</td>
+<td class="p-4 font-body-bold">Rp 155.000</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-success-botanical/10 text-success-botanical border border-success-botanical/20">Lunas</span>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-success-botanical/10 text-success-botanical border border-success-botanical/20">Terkirim</span>
+</td>
+<td class="p-4 text-center">
+<button class="text-primary hover:text-primary-container font-label-lg transition-colors border border-transparent hover:border-primary/30 px-3 py-1 rounded-md">Detail</button>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Pagination -->
+<div class="p-4 border-t border-outline-variant flex items-center justify-between bg-surface-container-lowest">
+<span class="text-sm text-on-surface-variant">Menampilkan 1-7 dari 124 pesanan</span>
+<div class="flex items-center gap-unit">
+<button class="p-2 border hairline-border rounded-md text-on-surface-variant hover:bg-surface-container transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-sm">chevron_left</span>
+</button>
+<button class="px-3 py-1 bg-primary text-on-primary rounded-md text-sm font-medium">1</button>
+<button class="px-3 py-1 border hairline-border rounded-md text-on-surface-variant hover:bg-surface-container transition-colors text-sm font-medium">2</button>
+<button class="px-3 py-1 border hairline-border rounded-md text-on-surface-variant hover:bg-surface-container transition-colors text-sm font-medium">3</button>
+<span class="px-2 text-on-surface-variant">...</span>
+<button class="px-3 py-1 border hairline-border rounded-md text-on-surface-variant hover:bg-surface-container transition-colors text-sm font-medium">18</button>
+<button class="p-2 border hairline-border rounded-md text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

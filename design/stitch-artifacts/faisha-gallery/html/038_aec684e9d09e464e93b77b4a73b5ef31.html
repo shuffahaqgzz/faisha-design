@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout - Tinjau Pesanan | ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "info-slate": "#4A6984",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "tertiary-fixed": "#f9ddcc",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "surface-container-low": "#fff0ee",
+                        "secondary-container": "#ffd1da",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "success-botanical": "#3D6852",
+                        "outline-variant": "#d0c3c7",
+                        "on-primary-fixed": "#27171f",
+                        "primary-container": "#5b4750",
+                        "on-tertiary-container": "#d3b9a8",
+                        "warm-ivory": "#FAF3EE",
+                        "error-earthy": "#9E3B3B",
+                        "surface-tint": "#F2E9E5",
+                        "on-tertiary-fixed": "#27180e",
+                        "inverse-surface": "#402b28",
+                        "on-surface-variant": "#4d4448",
+                        "surface-container-high": "#ffe2de",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "background": "#fff8f7",
+                        "surface-bright": "#fff8f7",
+                        "warning-honey": "#B8860B",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "surface-dim": "#f5d2cd",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#78555d",
+                        "on-secondary-container": "#7b575f",
+                        "inverse-on-surface": "#ffedea",
+                        "on-primary-container": "#d1b6c1",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#ffd9e0",
+                        "inverse-primary": "#dbbfca",
+                        "on-background": "#291714",
+                        "surface-variant": "#fedbd6",
+                        "on-error": "#ffffff",
+                        "surface-container": "#F7F1EE",
+                        "outline": "#7f7478",
+                        "champagne-taupe": "#BDA494",
+                        "deep-plum": "#5B4750",
+                        "on-primary-fixed-variant": "#55414a",
+                        "primary": "#433139",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#291714",
+                        "tertiary-container": "#5c493c",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#fedbd6",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#443327",
+                        "surface": "#fff8f7",
+                        "on-secondary-fixed": "#2d131b",
+                        "primary-fixed": "#f8dbe6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "section-desktop": "100px",
+                        "sm": "8px",
+                        "3xl": "64px",
+                        "gutter": "24px",
+                        "md": "16px",
+                        "section-mobile": "56px",
+                        "margin-mobile": "16px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "margin-desktop": "40px",
+                        "lg": "24px",
+                        "2xl": "48px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background-color: #BDA494; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface font-body-base antialiased selection:bg-surface-dim selection:text-primary min-h-screen flex flex-col">
+<!-- TopNavBar (Suppressed due to linear/transactional intent of Checkout) -->
+<header class="bg-warm-ivory py-md border-b border-champagne-taupe/30">
+<div class="max-w-[1200px] mx-auto px-margin-desktop flex justify-between items-center">
+<div class="font-display-lg text-headline-md tracking-tight text-primary">ITS FAISHA™</div>
+<a class="text-on-surface hover:text-primary transition-colors flex items-center gap-2" href="#">
+<span class="font-label-caps text-label-caps">Kembali ke Keranjang</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</header>
+<main class="flex-grow max-w-[1200px] mx-auto w-full px-margin-desktop py-section-desktop">
+<!-- Progress Stepper -->
+<div class="mb-2xl flex items-center justify-center max-w-3xl mx-auto">
+<div class="flex items-center w-full">
+<!-- Step 1 -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-deep-plum text-warm-ivory flex items-center justify-center mb-sm shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">Kontak &amp; Pengiriman</span>
+</div>
+<!-- Line 1 -->
+<div class="flex-grow border-t-2 border-deep-plum mx-sm -mt-6 z-0"></div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-deep-plum text-warm-ivory flex items-center justify-center mb-sm shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">Pembayaran</span>
+</div>
+<!-- Line 2 -->
+<div class="flex-grow border-t-2 border-deep-plum mx-sm -mt-6 z-0"></div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-warm-ivory border-2 border-deep-plum text-deep-plum flex items-center justify-center mb-sm shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<span class="font-title-md text-title-md">3</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">Tinjau Pesanan</span>
+</div>
+</div>
+</div>
+<div class="mb-xl text-center md:text-left">
+<h1 class="font-headline-lg text-headline-lg text-primary mb-xs">Tinjau Pesananmu</h1>
+<p class="font-body-base text-body-base text-on-surface-variant">Pastikan semuanya sudah tepat sebelum konfirmasi.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-xl">
+<!-- Left Column: Details -->
+<div class="md:col-span-8 flex flex-col gap-lg">
+<!-- Products Card -->
+<section class="bg-surface-container-lowest p-lg border border-champagne-taupe/50 rounded-lg shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<h2 class="font-title-lg text-title-lg text-primary mb-md border-b border-champagne-taupe/30 pb-sm">Produk (3)</h2>
+<div class="flex flex-col gap-md">
+<!-- Product 1 -->
+<div class="flex items-start gap-md py-sm border-b border-champagne-taupe/10 last:border-0">
+<div class="w-20 h-20 bg-surface-tint rounded border border-champagne-taupe/20 overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A beautifully styled still life of a premium scented candle in a frosted glass jar on a minimalist stone pedestal. The lighting is soft and ethereal, creating a calming, high-end sanctuary aesthetic. Neutral warm tones of ivory, taupe, and subtle hints of plum." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDekx7iYDa8TS_3kfBiU3ByxqQR-o6SAh6iU9a2PPwCc-TaK5Ol2BzZIMdjYx4L5SOQvRxTV0I7xXXehxvu1CfC79-lufy9tfW4NPQVjZGY7Dfvj9TMKABB2Z8li5YSblxU_rdb62EWCfhXy-rjk38Iz0_VpWquQw54eY40R87fDbzqoQVdLQxScyNz-XrnTD-SXbH_zV4IVPDhguWTQHwe8nuDkWJOv6ryNNa8QL8RlUkNYQYtUyEn3KG0TupDlrFYOsLDpgHDEf4"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-body-bold text-body-bold text-primary">Calm Morning Candle</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-xs">200g</p>
+<p class="font-label-lg text-label-lg text-primary">Qty: 2</p>
+</div>
+<div class="text-right">
+<p class="font-body-bold text-body-bold text-primary">Rp 378.000</p>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="flex items-start gap-md py-sm border-b border-champagne-taupe/10 last:border-0">
+<div class="w-20 h-20 bg-surface-tint rounded border border-champagne-taupe/20 overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A delicate glass spray bottle containing pillow mist, resting on soft, flowing silk fabric. The scene is illuminated by gentle morning light filtering through linen curtains. The mood is serene, luxurious, and restful, featuring warm ivory and muted purple tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzpPwqe0dWCsPkfh1fcIYTDHO7O_-14MFvWTGZhk0sw1-F6qkuBTyoj21nsuymlomaM1U23Dt3WMCsGswb0d9OljRFWHCimLgfdrxi-OaUzYIhLzgECPvdC2L3vU_KiiIQZTOkPdk7qmdSGzoE6-6QQzJSWBod7cCR3NVvWKAe41NW9ghPQYl7q9q_I0euMte97q5ieSBvk5dpmsT6tqRAS-RWk5zo8nh54YLgbES21IT6uKcIf66ZQwyoO_KyCtiq04ULJhiP8QU"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-body-bold text-body-bold text-primary">Lavender Dream Pillow Mist</h3>
+<p class="font-label-lg text-label-lg text-primary mt-sm">Qty: 1</p>
+</div>
+<div class="text-right">
+<p class="font-body-bold text-body-bold text-primary">Rp 149.000</p>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="flex items-start gap-md py-sm border-b border-champagne-taupe/10 last:border-0">
+<div class="w-20 h-20 bg-surface-tint rounded border border-champagne-taupe/20 overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A premium, linen-bound journal lying open on a clean, light wood desk. Beside it rests a sleek metallic pen. The aesthetic is tactile minimalism, conveying mindfulness and intention. The color palette is earthy and sophisticated, centered around warm cream and taupe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgjDvH2f_xdNjXnTTLysDYVBvkLlSPFcxnUMkR62DQKO9103ABGtMOzOC_7InLd1mDSV0epe9XCMB8NKNDHw0ryWb0N8npk0_4Zoswz86RcXuVM0uwW6OOO3Y1bvIIlhQYyuYIsdQo4umS6FSvz5VnEqSiZk1wgDhCcZxF6lp5r5mn0yX6M8Rf61uDUCVbRgfm4gjRRsVvONQjuxyr5XfXSNQSzilzhha7F5Dmila6HZIfyf8BNmt2aZNdU2xjsyd4TXwr2jg-lVI"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-body-bold text-body-bold text-primary">Gratitude Journal</h3>
+<p class="font-label-lg text-label-lg text-primary mt-sm">Qty: 1</p>
+</div>
+<div class="text-right">
+<p class="font-body-bold text-body-bold text-primary">Rp 149.000</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Shipping Address -->
+<section class="bg-surface-container-lowest p-lg border border-champagne-taupe/50 rounded-lg shadow-[0_4px_20px_rgba(91,71,80,0.04)] relative">
+<div class="flex justify-between items-center mb-md border-b border-champagne-taupe/30 pb-sm">
+<h2 class="font-title-lg text-title-lg text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-deep-plum">location_on</span>
+                            Alamat Pengiriman
+                        </h2>
+<button class="font-label-caps text-label-caps text-deep-plum hover:underline">Ubah</button>
+</div>
+<div class="font-body-base text-body-base text-on-surface">
+<p class="font-body-bold text-body-bold mb-xs">Nadia Prameswari</p>
+<p class="text-on-surface-variant mb-xs">0812 3456 7890</p>
+<p class="text-on-surface-variant">Jl. Kemang Timur No. 24, Apartemen Tower B Unit 12,<br/>Jakarta Selatan 12560</p>
+</div>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Shipping Method -->
+<section class="bg-surface-container-lowest p-lg border border-champagne-taupe/50 rounded-lg shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<div class="flex justify-between items-center mb-md border-b border-champagne-taupe/30 pb-sm">
+<h2 class="font-title-lg text-title-lg text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-deep-plum">local_shipping</span>
+                                Metode Pengiriman
+                            </h2>
+<button class="font-label-caps text-label-caps text-deep-plum hover:underline">Ubah</button>
+</div>
+<p class="font-body-base text-body-base text-on-surface">Reguler 3-5 hari</p>
+<p class="font-body-bold text-body-bold text-primary mt-xs">Rp 22.000</p>
+</section>
+<!-- Payment Method -->
+<section class="bg-surface-container-lowest p-lg border border-champagne-taupe/50 rounded-lg shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<div class="flex justify-between items-center mb-md border-b border-champagne-taupe/30 pb-sm">
+<h2 class="font-title-lg text-title-lg text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-deep-plum">payments</span>
+                                Metode Pembayaran
+                            </h2>
+<button class="font-label-caps text-label-caps text-deep-plum hover:underline">Ubah</button>
+</div>
+<p class="font-body-base text-body-base text-on-surface">BCA Virtual Account</p>
+</section>
+</div>
+<!-- Order Notes -->
+<section class="bg-surface-container-lowest p-lg border border-champagne-taupe/50 rounded-lg shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<h2 class="font-title-lg text-title-lg text-primary mb-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-deep-plum">edit_note</span>
+                        Catatan Pesanan <span class="text-on-surface-variant text-sm font-normal">(Opsional)</span>
+</h2>
+<textarea class="w-full min-h-[100px] p-md border border-champagne-taupe bg-white focus:border-deep-plum focus:ring-0 transition-colors font-body-base text-body-base text-on-surface resize-y custom-scrollbar rounded-none placeholder:text-on-surface-variant/50" placeholder="Tulis catatan untuk pesananmu..."></textarea>
+</section>
+</div>
+<!-- Right Column: Summary (Sticky) -->
+<div class="md:col-span-4">
+<div class="sticky top-[100px] bg-surface-container-lowest p-lg border border-champagne-taupe/50 rounded-lg shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<h2 class="font-title-lg text-title-lg text-primary mb-md border-b border-champagne-taupe/30 pb-sm">Ringkasan Pesanan</h2>
+<div class="flex flex-col gap-sm mb-lg font-body-base text-body-base">
+<div class="flex justify-between text-on-surface">
+<span>Subtotal</span>
+<span>Rp 676.000</span>
+</div>
+<div class="flex justify-between text-success-botanical">
+<span>Diskon</span>
+<span>-Rp 14.900</span>
+</div>
+<div class="flex justify-between text-on-surface">
+<span>Ongkir</span>
+<span>Rp 22.000</span>
+</div>
+<div class="flex justify-between text-on-surface">
+<span>Biaya Layanan</span>
+<span>Rp 2.500</span>
+</div>
+</div>
+<div class="border-t border-champagne-taupe/30 pt-md mb-lg">
+<div class="flex justify-between items-end">
+<span class="font-body-bold text-body-bold text-primary">TOTAL AKHIR</span>
+<span class="font-headline-md text-headline-md text-deep-plum">Rp 685.600</span>
+</div>
+</div>
+<!-- Terms Checkbox -->
+<div class="mb-lg">
+<label class="flex items-start gap-sm cursor-pointer group">
+<div class="relative flex items-start pt-1">
+<input class="w-5 h-5 border-champagne-taupe text-deep-plum focus:ring-deep-plum rounded-sm bg-white cursor-pointer mt-0.5" id="terms-checkbox" type="checkbox"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors leading-relaxed">
+                                Saya menyetujui <a class="underline hover:text-deep-plum" href="#">Syarat &amp; Ketentuan</a> dan <a class="underline hover:text-deep-plum" href="#">Kebijakan Privasi</a> ITS FAISHA
+                            </span>
+</label>
+<p class="font-label-sm text-label-sm text-error mt-xs ml-8 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">error</span>
+                            Wajib disetujui sebelum konfirmasi
+                        </p>
+</div>
+<!-- CTA -->
+<button class="w-full bg-surface-variant text-on-surface-variant/50 font-label-caps text-label-caps py-4 transition-colors duration-300 flex items-center justify-center gap-2 cursor-not-allowed" disabled="">
+<span>Konfirmasi &amp; Bayar</span>
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</button>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant mt-sm italic">
+                        *total sesuai dengan keranjang
+                    </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer (Suppressed due to linear/transactional intent of Checkout) -->
+<script>
+        // Simple script to toggle button state based on checkbox
+        document.addEventListener('DOMContentLoaded', () => {
+            const checkbox = document.getElementById('terms-checkbox');
+            const submitBtn = document.querySelector('button[disabled]');
+            const errorText = document.querySelector('.text-error');
+            
+            if(checkbox && submitBtn && errorText) {
+                checkbox.addEventListener('change', (e) => {
+                    if(e.target.checked) {
+                        submitBtn.removeAttribute('disabled');
+                        submitBtn.classList.remove('bg-surface-variant', 'text-on-surface-variant/50', 'cursor-not-allowed');
+                        submitBtn.classList.add('bg-deep-plum', 'text-warm-ivory', 'hover:bg-primary', 'cursor-pointer');
+                        errorText.style.opacity = '0';
+                        // change icon
+                        submitBtn.querySelector('.material-symbols-outlined').textContent = 'arrow_forward';
+                    } else {
+                        submitBtn.setAttribute('disabled', 'true');
+                        submitBtn.classList.add('bg-surface-variant', 'text-on-surface-variant/50', 'cursor-not-allowed');
+                        submitBtn.classList.remove('bg-deep-plum', 'text-warm-ivory', 'hover:bg-primary', 'cursor-pointer');
+                        errorText.style.opacity = '1';
+                        submitBtn.querySelector('.material-symbols-outlined').textContent = 'lock';
+                    }
+                });
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,8 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-049 ASSESS/Q3; Page "Pertanyaan 3 — Pola Pikir"; route /analysis/3.
+Chrome: Minimal logo top-left, progress bar top-center "Pertanyaan 3 dari 7 (Layer: Pola Pikir)". Layout: Single centered card (max-w-2xl), 4 single-select radio options with border, bottom bar with Secondary "Sebelumnya" (outline) dan Primary "Lanjut" (solid #5B4750). Top-right: <button class="h-9 px-4 text-xs bg-[#5B4750] text-[#FAF3EE] rounded">Simpan & Keluar</button>. No navbar/footer.
+Sections: assessment intro/question/status, guidance, primary/recovery action.
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render halaman dalam keadaan aktif dan terisi untuk customer Nadia Prameswari. Tampilkan affordance interaktif yang mengindikasikan kesiapan transisi ke state lain: unanswered, selected, focus, autosaving, validation-error.
+Registry Rule: One question per viewport; layer: Mindset.
+Governance: reflective, non-diagnostic language; deterministic result; preserve answers.

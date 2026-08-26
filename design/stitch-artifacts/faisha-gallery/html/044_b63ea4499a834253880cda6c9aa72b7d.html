@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Personal Fragrance Analysis | ITS FAISHA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#55414a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#d3b9a8",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "inverse-on-surface": "#ffedea",
+                        "on-primary-container": "#d1b6c1",
+                        "success-botanical": "#3D6852",
+                        "primary-fixed": "#f8dbe6",
+                        "surface-container-highest": "#fedbd6",
+                        "tertiary": "#443327",
+                        "surface": "#fff8f7",
+                        "warning-honey": "#B8860B",
+                        "on-primary-fixed": "#27171f",
+                        "surface-variant": "#fedbd6",
+                        "surface-dim": "#f5d2cd",
+                        "primary-fixed-dim": "#dbbfca",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "secondary-fixed": "#ffd9e0",
+                        "tertiary-container": "#5c493c",
+                        "on-secondary-container": "#7b575f",
+                        "background": "#fff8f7",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#5b4750",
+                        "outline-variant": "#d0c3c7",
+                        "on-primary": "#ffffff",
+                        "error-earthy": "#9E3B3B",
+                        "surface-bright": "#fff8f7",
+                        "on-surface-variant": "#4d4448",
+                        "outline": "#7f7478",
+                        "inverse-surface": "#402b28",
+                        "surface-tint": "#F2E9E5",
+                        "warm-ivory": "#FAF3EE",
+                        "error": "#ba1a1a",
+                        "surface-container": "#ffe9e6",
+                        "on-tertiary-fixed": "#27180e",
+                        "primary": "#433139",
+                        "surface-container-high": "#ffe2de",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#2d131b",
+                        "on-surface": "#291714",
+                        "surface-container-low": "#fff0ee",
+                        "info-slate": "#4A6984",
+                        "inverse-primary": "#dbbfca",
+                        "on-background": "#291714",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "secondary-container": "#ffd1da",
+                        "secondary": "#78555d",
+                        "tertiary-fixed": "#f9ddcc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "3xl": "64px",
+                        "margin-desktop": "40px",
+                        "md": "16px",
+                        "section-mobile": "56px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "2xl": "48px",
+                        "section-desktop": "100px",
+                        "lg": "24px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "unit": "4px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .custom-shadow-diffused {
+            box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04);
+        }
+        .bg-gradient-radial {
+            background-image: radial-gradient(circle, var(--tw-gradient-stops));
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface antialiased font-body-base min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-warm-ivory/85 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-desktop h-20">
+<!-- Navigation Links (Left) -->
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 hover:opacity-80 transition-opacity" href="#">Beranda</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1 hover:opacity-80 transition-opacity" href="#">Journey</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 hover:opacity-80 transition-opacity" href="#">Ritual</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 hover:opacity-80 transition-opacity" href="#">Shop</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 hover:opacity-80 transition-opacity" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 hover:opacity-80 transition-opacity" href="#">Tentang</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<!-- Brand Logo (Center) -->
+<a class="font-display-lg text-headline-md tracking-tight text-primary dark:text-inverse-primary hover:opacity-80 transition-opacity absolute left-1/2 transform -translate-x-1/2" href="#">ITS FAISHA</a>
+<!-- Trailing Icons (Right) -->
+<div class="flex gap-gutter items-center text-primary dark:text-inverse-primary">
+<!-- Search (Implicit from search_bar: "on_right" logic, though not explicit in array, keeping icons) -->
+<button class="hover:opacity-80 transition-opacity Active: scale-95 duration-150">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="hover:opacity-80 transition-opacity Active: scale-95 duration-150">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-[100px] pb-section-desktop">
+<!-- Hero Section -->
+<section class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop pt-12 md:pt-24 flex flex-col md:flex-row items-center gap-12 md:gap-24 mb-section-desktop">
+<!-- Image / Visual Side -->
+<div class="w-full md:w-1/2 relative rounded-xl overflow-hidden aspect-[4/5] custom-shadow-diffused">
+<!-- Fallback to a placeholder gradient if actual image is missing, but using the requested placeholder -->
+<div class="w-full h-full bg-cover bg-center absolute inset-0" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQkk0vpNWBCb9cYwfmbr_g-Yoyw1yLpldI3BVQzvyUqw2YsTPFWZrYb1r6wnvUyIiaXVK80TvvV4D0PxocKFNC_PCYy2MqZZnfJ_qBX1g7ZcH6BPPkxCG0MaBEG34wCpiwCSzFDGkvgATKEHD3_qzO2hggEcdMDo2Y8riN2IiCk2CHWhSWUdZWcTNTHWloBpsmk4gA4KGWlG2VKODDimoK_Wgv33sgxFsh3vu3eLgiWiMvzb-h6GGZgrirnocU2xEBrgiUZmpWBZY')"></div>
+<!-- Subtle overlay for warmth -->
+<div class="absolute inset-0 bg-primary-container/10"></div>
+</div>
+<!-- Content Side -->
+<div class="w-full md:w-1/2 flex flex-col justify-center">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-[#F2E9E5] text-primary font-label-sm text-label-sm uppercase tracking-widest mb-6 w-max border border-[#BDA494]">
+                    Soulful Discovery
+                </div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6 leading-tight">
+                    Temukan Aroma yang Mencerminkan Dirimu
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg leading-relaxed">
+                    Personal Fragrance Analysis - assessment 7 pertanyaan, sekitar 5 menit, untuk memetakan profil aromamu.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 mb-6">
+<button class="bg-primary-container text-warm-ivory px-8 py-4 rounded-md font-label-lg text-label-lg hover:bg-primary transition-colors flex items-center justify-center min-h-[48px] shadow-sm">
+                        Mulai Assessment
+                    </button>
+<button class="border-[1.5px] border-[#BDA494] text-primary px-8 py-4 rounded-md font-label-lg text-label-lg hover:bg-surface-tint transition-colors flex items-center justify-center min-h-[48px]">
+                        Pelajari Cara Kerjanya
+                    </button>
+</div>
+<a class="font-body-base text-body-base text-secondary hover:text-primary underline underline-offset-4 decoration-outline-variant mb-12 self-start transition-colors" href="#">
+                    Sudah pernah mulai? Lanjutkan assessment-mu
+                </a>
+<!-- Trust Strip -->
+<div class="flex flex-col sm:flex-row gap-6 sm:gap-12 pt-8 border-t border-[#BDA494]/30">
+<div class="flex items-center gap-3">
+<img alt="" aria-hidden="true" class="w-6 h-6 object-contain opacity-80" src="https://lh3.googleusercontent.com/aida/AEtjO1U1NG2ezkqXwBGVg3TEmfa3vt1qN3nlKtmSgI-CQSb4ZCOfD4Lhb7n7tlG3YXKe_UsYliC6X7xP45lU02dpwwl2FLx_dngfEY5Qb5rYtorc_dkwZY2qfgfY1ILh35J_WzCM-r1XX6GaXYgxzI6LzGgX4bwnHcSzqwI0gFlEjcTewRHiOt2MGDNq5qRgNSvfZqwNIfpmqf5tX8wg3PrUfnSlf0GGxMNO7WDWO3vwIXpwRPrDk2WC1NE0JlE"/>
+<span class="font-body-base text-body-base text-on-surface-variant text-sm">Tanpa akun untuk mulai</span>
+</div>
+<div class="flex items-center gap-3">
+<img alt="" aria-hidden="true" class="w-6 h-6 object-contain opacity-80" src="https://lh3.googleusercontent.com/aida/AEtjO1WClFjv7oca38JFHLY8P2E80XgL8wn1UdFC6jYBkLdtaowpbxXSUpgMSqxCxjcfmV3YTSAGhItscicQH21DWKSk8cvfSwL8mE_14Cyc_YFQ7whpUv4Zyzy6z4zV_2UTcdkysORVagRNwgvwOXGG9TVqenNGqYC24aPIkpqUXbixYEVaD3evtSoUZGzhUaKZbjKsvmby7GcJgxSQHI_4xm-WAWvP1n9kpqPjEroo4gMTzZ5rV3wSdVxUMQ"/>
+<span class="font-body-base text-body-base text-on-surface-variant text-sm">Jawaban tersimpan otomatis</span>
+</div>
+<div class="flex items-center gap-3">
+<img alt="" aria-hidden="true" class="w-6 h-6 object-contain opacity-80" src="https://lh3.googleusercontent.com/aida/AEtjO1U4Pu1u9MxcoHNDJIgj-UMUtVVr1O9hN_2uhzadyWnKyfg-3TTJXlGhlJyFPSfBl-ic_TAtKfRLKR1KmIAA37fMDFGgUWls05CeJWTTjNj8wVRmgQ8XAJ3b4eDSSoOEzgTIxY77RVbecmTF7dtD_XSSpWeAzWlTeq8yNebZRWvjliqgeJHSqNkzBlK1cCc7s0jD9vlMqokiZ1XFsxZ_fPtNdmufyWkWtHjsgxpJi4s3qybewLSq-o-01jM"/>
+<span class="font-body-base text-body-base text-on-surface-variant text-sm">Hasil singkat gratis selamanya</span>
+</div>
+</div>
+</div>
+</section>
+<!-- "Yang Akan Kamu Dapatkan" Section -->
+<section class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop py-section-desktop bg-surface-container-low rounded-2xl md:rounded-3xl border border-outline-variant/20 mx-4 md:mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Yang Akan Kamu Dapatkan</h2>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-2xl mx-auto">Sebuah panduan komprehensif yang dirancang khusus untuk resonansi jiwamu.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter mb-12">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-[#BDA494]/40 custom-shadow-diffused hover:-translate-y-1 transition-transform duration-300 flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-surface-tint flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<img alt="" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1W1ZGrIVEH8NJyZkclJ1vXpMzDaLuwVmmXVsmP3JSSawmf_asVv2DLARR3B0yJhUepxmDZ75_tNum1DiPiQP3ccVWanZgsxqamFdY4wpDZfi234TNdigTRJCmu6NCsdOPowsCTbbOz_X6ASTnhB9MZfHKkqnj8J30w2gdd0Si_3NKXumwhIW4zFf_4st8LkeKX1rBQHRxbt_Cepn8ye90teATUTrfQOnpkSuy8tASg-61voP7U_MojiiQ"/>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Aroma Archetype</h3>
+<p class="font-body-base text-sm text-on-surface-variant">Temukan karakter inti yang mendasari preferensi sensorimu.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-[#BDA494]/40 custom-shadow-diffused hover:-translate-y-1 transition-transform duration-300 flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-surface-tint overflow-hidden mb-6 flex items-center justify-center border border-[#BDA494]/20 group-hover:scale-110 transition-transform duration-300">
+<!-- Using IMAGE_131 as a thumbnail here as requested -->
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQkk0vpNWBCb9cYwfmbr_g-Yoyw1yLpldI3BVQzvyUqw2YsTPFWZrYb1r6wnvUyIiaXVK80TvvV4D0PxocKFNC_PCYy2MqZZnfJ_qBX1g7ZcH6BPPkxCG0MaBEG34wCpiwCSzFDGkvgATKEHD3_qzO2hggEcdMDo2Y8riN2IiCk2CHWhSWUdZWcTNTHWloBpsmk4gA4KGWlG2VKODDimoK_Wgv33sgxFsh3vu3eLgiWiMvzb-h6GGZgrirnocU2xEBrgiUZmpWBZY')"></div>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Personal Scent Profile</h3>
+<p class="font-body-base text-sm text-on-surface-variant">Pemetaan mendetail dari notes aroma yang selaras dengan energimu.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-[#BDA494]/40 custom-shadow-diffused hover:-translate-y-1 transition-transform duration-300 flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-surface-tint flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<img alt="" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XX6pUhNgiXvVp44rs6u6QuePbDiluNoHN1vA47zd_CXJ3mI9Jo8M7i6k-GzUPc9MAHf1G1ipbIZJ4pO9oTRpG39Gmk8dVW2Tksxk_lO4yqSPqJCd3kVJnZMY3lgwcMIhG6naM0iBnPrSxqqgrdQPC6DP2IQeVNjODQJjrMC8NKy7ZgBC-mrTN4DYKA7RIqkkTCTIzxCpzIRMsc00ZUKVUXtfgX8_DdBB2-16u1owvBRC3eSWyv0RF7_4g"/>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Crystal Trinity</h3>
+<p class="font-body-base text-sm text-on-surface-variant">Tiga kristal pelengkap untuk mendukung perjalanan ritual aromamu.</p>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-[#BDA494]/40 custom-shadow-diffused hover:-translate-y-1 transition-transform duration-300 flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-surface-tint flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<img alt="" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1U4Pu1u9MxcoHNDJIgj-UMUtVVr1O9hN_2uhzadyWnKyfg-3TTJXlGhlJyFPSfBl-ic_TAtKfRLKR1KmIAA37fMDFGgUWls05CeJWTTjNj8wVRmgQ8XAJ3b4eDSSoOEzgTIxY77RVbecmTF7dtD_XSSpWeAzWlTeq8yNebZRWvjliqgeJHSqNkzBlK1cCc7s0jD9vlMqokiZ1XFsxZ_fPtNdmufyWkWtHjsgxpJi4s3qybewLSq-o-01jM"/>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Rekomendasi Ritual &amp; Produk</h3>
+<p class="font-body-base text-sm text-on-surface-variant">Kurasi khusus produk ITS FAISHA untuk melengkapi keseharianmu.</p>
+</div>
+</div>
+<p class="text-center font-body-base text-sm text-outline italic opacity-80 mt-8">
+                *Bukan diagnosis medis - ini panduan ritual &amp; aroma yang bersifat personal.
+            </p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-highest w-full py-section-desktop px-margin-desktop border-t border-outline-variant flat no shadows">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-[1200px] mx-auto">
+<!-- Brand Column -->
+<div class="col-span-1 md:col-span-2 mb-8 md:mb-0">
+<h2 class="font-display-lg text-headline-lg text-primary mb-4">ITS FAISHA</h2>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-sm">
+                    Crafted for Soulful Discovery.
+                </p>
+</div>
+<!-- Links Column -->
+<div class="col-span-1 flex flex-col gap-3">
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary hover:underline transition-all Default link behavior" href="#">FAQ</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary hover:underline transition-all Default link behavior" href="#">Privacy Policy</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary hover:underline transition-all Default link behavior" href="#">Terms of Service</a>
+</div>
+<!-- More Links Column -->
+<div class="col-span-1 flex flex-col gap-3">
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary hover:underline transition-all Default link behavior" href="#">Shipping</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary hover:underline transition-all Default link behavior" href="#">Returns</a>
+</div>
+<!-- Copyright -->
+<div class="col-span-1 md:col-span-4 mt-12 pt-8 border-t border-outline-variant/30 text-center md:text-left">
+<p class="font-body-base text-sm text-on-surface-variant">© 2024 ITS FAISHA. Crafted for Soulful Discovery.</p>
+</div>
+</div>
+</footer>
+</body></html>

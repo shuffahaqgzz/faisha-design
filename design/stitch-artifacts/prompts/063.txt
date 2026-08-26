@@ -1,0 +1,8 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-063 RESULT/WHY; Page "Mengapa Ini Direkomendasikan"; route /my-result/[id]#why.
+Chrome: storefront SPEC-NAV. Header[sticky top-0 z-50 bg-[#FAF3EE]/85 backdrop-blur-md border-b border-[#BDA494]/20 h-20 px-8 flex items-center justify-between]; wordmark left[font-serif text-2xl tracking-wider text-[#47312E]]:ITS FAISHA(TM); nav center[hidden md:flex gap-8 uppercase text-xs tracking-widest text-[#5B4750]]:Beranda|Shop|Rituals|The Journey|Journal; right[flex items-center gap-4]:[Profile][Cart], no text CTA; primary[h-12 bg-[#5B4750] text-[#FAF3EE] px-6 font-medium text-sm flex items-center justify-center]; footer[bg-[#F7F1EE] text-[#47312E] py-16 px-8 border-t border-[#BDA494]/20]:4 cols Shop|Sanctuary|Bantuan|Legal + brand/copyright.
+Sections: THE NURTURER insight, recommendation detail, primary/recovery action.
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render halaman dalam keadaan aktif dan terisi untuk customer Nadia Prameswari. Tampilkan affordance interaktif yang mengindikasikan kesiapan transisi ke state lain: collapsed, expanded, fallback.
+Registry Rule: Explain signals in plain language without raw weights.
+Governance: non-diagnostic/symbolic language; privacy-safe sharing; no raw scores.

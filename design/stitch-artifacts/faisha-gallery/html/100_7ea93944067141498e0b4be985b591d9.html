@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Library Consent State - ITS FAISHA Design System</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed-variant": "#564336",
+                      "surface-container-low": "#fff0ee",
+                      "on-primary-container": "#d1b6c1",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed": "#27180e",
+                      "error-earthy": "#9E3B3B",
+                      "on-primary-fixed-variant": "#55414a",
+                      "primary-fixed-dim": "#dbbfca",
+                      "primary": "#433139",
+                      "surface-tint": "#F2E9E5",
+                      "inverse-surface": "#402b28",
+                      "on-secondary-fixed": "#2d131b",
+                      "error": "#ba1a1a",
+                      "surface": "#fff8f7",
+                      "on-primary-fixed": "#27171f",
+                      "inverse-on-surface": "#ffedea",
+                      "outline": "#7f7478",
+                      "tertiary-container": "#5c493c",
+                      "on-secondary-fixed-variant": "#5e3e45",
+                      "warm-ivory": "#FAF3EE",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#78555d",
+                      "on-error": "#ffffff",
+                      "on-surface": "#291714",
+                      "outline-variant": "#d0c3c7",
+                      "on-secondary": "#ffffff",
+                      "background": "#fff8f7",
+                      "primary-container": "#5b4750",
+                      "tertiary": "#443327",
+                      "inverse-primary": "#dbbfca",
+                      "info-slate": "#4A6984",
+                      "tertiary-fixed-dim": "#dcc1b1",
+                      "surface-container": "#F7F1EE",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-container": "#d3b9a8",
+                      "on-secondary-container": "#7b575f",
+                      "primary-fixed": "#f8dbe6",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#fedbd6",
+                      "surface-container-high": "#ffe2de",
+                      "surface-dim": "#f5d2cd",
+                      "on-background": "#291714",
+                      "secondary-fixed": "#ffd9e0",
+                      "surface-container-highest": "#fedbd6",
+                      "error-container": "#ffdad6",
+                      "surface-bright": "#fff8f7",
+                      "secondary-fixed-dim": "#e8bbc4",
+                      "secondary-container": "#ffd1da",
+                      "tertiary-fixed": "#f9ddcc",
+                      "success-botanical": "#3D6852",
+                      "on-surface-variant": "#4d4448",
+                      "warning-honey": "#B8860B",
+                      "champagne-taupe": "#BDA494",
+                      "deep-soul-plum": "#433139"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "margin-desktop": "40px",
+                      "xs": "4px",
+                      "xl": "32px",
+                      "unit": "4px",
+                      "3xl": "64px",
+                      "lg": "24px",
+                      "md": "16px",
+                      "gutter": "24px",
+                      "section-desktop": "100px",
+                      "section-mobile": "56px",
+                      "2xl": "48px",
+                      "sm": "8px"
+              },
+              "fontFamily": {
+                      "title-lg": [
+                              "Plus Jakarta Sans", "sans-serif"
+                      ],
+                      "body-base": [
+                              "Plus Jakarta Sans", "sans-serif"
+                      ],
+                      "label-lg": [
+                              "Plus Jakarta Sans", "sans-serif"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display", "serif"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display", "serif"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans", "sans-serif"
+                      ],
+                      "body-bold": [
+                              "Plus Jakarta Sans", "sans-serif"
+                      ],
+                      "headline-md": [
+                              "Playfair Display", "serif"
+                      ],
+                      "display-lg": [
+                              "Playfair Display", "serif"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans", "sans-serif"
+                      ],
+                      "title-md": [
+                              "Plus Jakarta Sans", "sans-serif"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans", "sans-serif"
+                      ]
+              },
+              "fontSize": {
+                      "title-lg": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-base": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "38px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-bold": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.06em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "title-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .custom-shadow {
+            box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04);
+        }
+        .hairline-border {
+            border: 1px solid #BDA494;
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface font-body-base antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-warm-ivory/85 dark:bg-warm-ivory/85 docked full-width top-0 sticky backdrop-blur-md border-b border-outline-variant/30 flat no shadows z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto h-16">
+<div class="text-title-lg font-title-lg font-bold tracking-tight text-primary dark:text-primary-fixed-dim">
+                ITS FAISHA Design System
+            </div>
+<nav class="hidden md:flex gap-md items-center">
+<a class="text-on-surface-variant font-label-caps hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70 transition-all" href="#">Foundations</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 text-label-caps font-label-caps cursor-pointer active:opacity-70 transition-all" href="#">Components</a>
+<a class="text-on-surface-variant font-label-caps hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70 transition-all" href="#">Patterns</a>
+<a class="text-on-surface-variant font-label-caps hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70 transition-all" href="#">Guidelines</a>
+</nav>
+<button class="hidden md:block px-md py-sm bg-primary text-warm-ivory font-label-lg rounded transition-opacity hover:opacity-90">
+                Documentation
+            </button>
+<!-- Mobile Menu Icon (Hidden on Desktop) -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto w-full py-section-mobile md:py-section-desktop">
+<!-- Header Section -->
+<div class="mb-2xl md:mb-3xl max-w-2xl">
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg-mobile md:font-display-lg text-primary mb-md">Consent States</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant">
+                A restorative approach to user consent. Transparency and fairness prioritized over commercial urgency. No dark patterns, honest and unhurried UI.
+            </p>
+</div>
+<div class="flex flex-col lg:flex-row gap-xl md:gap-3xl items-start">
+<!-- Grid Layout for Variants -->
+<div class="w-full lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-lg md:gap-xl">
+<!-- Variant 1: ACCEPT -->
+<div class="bg-surface-container-lowest custom-shadow rounded-lg p-lg flex flex-col hairline-border relative overflow-hidden group">
+<div class="text-label-caps font-label-caps text-outline mb-md uppercase tracking-widest">1. Accept (Banner)</div>
+<div class="mt-auto bg-warm-ivory p-md rounded border border-outline-variant/30 flex flex-col gap-md">
+<p class="text-body-base font-body-base text-primary">
+                            Kami menggunakan cookie esensial &amp; analitik anonim untuk meningkatkan pengalaman Anda.
+                        </p>
+<div class="flex flex-col sm:flex-row gap-sm">
+<button class="flex-1 min-h-[48px] border-[1.5px] border-champagne-taupe text-primary font-label-lg rounded hover:bg-surface-tint transition-colors">
+                                Tolak Non-Esensial
+                            </button>
+<button class="flex-1 min-h-[48px] border-[1.5px] border-champagne-taupe text-primary font-label-lg rounded hover:bg-surface-tint transition-colors">
+                                Terima Semua
+                            </button>
+</div>
+</div>
+</div>
+<!-- Variant 2: GRANULAR -->
+<div class="bg-surface-container-lowest custom-shadow rounded-lg p-lg flex flex-col hairline-border relative">
+<div class="text-label-caps font-label-caps text-outline mb-md uppercase tracking-widest">2. Granular (Modal)</div>
+<div class="flex flex-col gap-md mt-md">
+<h3 class="text-title-lg font-title-lg text-primary mb-sm">Preferensi Cookie</h3>
+<div class="flex justify-between items-center border-b border-outline-variant/30 pb-sm">
+<span class="text-body-base font-body-base text-on-surface-variant">Cookie Esensial (Wajib)</span>
+<div class="w-10 h-5 bg-outline-variant rounded-full relative opacity-50 cursor-not-allowed">
+<div class="w-4 h-4 bg-white rounded-full absolute right-0.5 top-0.5"></div>
+</div>
+</div>
+<div class="flex justify-between items-center border-b border-outline-variant/30 pb-sm">
+<span class="text-body-base font-body-base text-on-surface-variant">Cookie Analitik</span>
+<div class="w-10 h-5 bg-primary-container rounded-full relative cursor-pointer">
+<div class="w-4 h-4 bg-white rounded-full absolute right-0.5 top-0.5"></div>
+</div>
+</div>
+<div class="flex justify-between items-center border-b border-outline-variant/30 pb-sm">
+<span class="text-body-base font-body-base text-on-surface-variant">Pemasaran &amp; Promosi</span>
+<div class="w-10 h-5 bg-outline-variant rounded-full relative cursor-pointer">
+<div class="w-4 h-4 bg-white rounded-full absolute left-0.5 top-0.5"></div>
+</div>
+</div>
+<div class="flex justify-between items-center pb-sm">
+<span class="text-body-base font-body-base text-on-surface-variant">Personalisasi</span>
+<div class="w-10 h-5 bg-outline-variant rounded-full relative cursor-pointer">
+<div class="w-4 h-4 bg-white rounded-full absolute left-0.5 top-0.5"></div>
+</div>
+</div>
+<button class="mt-md w-full min-h-[48px] bg-primary text-warm-ivory font-label-lg rounded hover:opacity-90 transition-opacity">
+                            Simpan Pilihan
+                        </button>
+</div>
+</div>
+<!-- Variant 3: WITHDRAW -->
+<div class="bg-surface-container-lowest custom-shadow rounded-lg p-lg flex flex-col hairline-border relative overflow-hidden">
+<div class="text-label-caps font-label-caps text-outline mb-md uppercase tracking-widest">3. Withdraw (Panel)</div>
+<div class="mt-md bg-surface-tint/50 p-lg rounded-lg hairline-border text-center flex flex-col items-center justify-center h-full">
+<span class="material-symbols-outlined text-3xl text-primary mb-sm" style="font-variation-settings: 'FILL' 0;">shield_person</span>
+<h4 class="text-title-md font-title-md text-primary mb-xs">Privasi Anda</h4>
+<p class="text-body-base font-body-base text-on-surface-variant mb-lg">Cabut persetujuan kapan saja.</p>
+<button class="min-h-[48px] px-lg border-[1.5px] border-champagne-taupe text-primary font-label-lg rounded hover:bg-surface-tint transition-colors w-full">
+                            Cabut Persetujuan Pemasaran
+                        </button>
+</div>
+<!-- Toast Notification Mock -->
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-primary text-warm-ivory px-md py-sm rounded-full text-label-sm font-label-sm shadow-md flex items-center gap-2 w-max">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        Pilihan diperbarui
+                    </div>
+</div>
+<!-- Variant 4: REJECT-HONORED -->
+<div class="bg-surface-container-lowest custom-shadow rounded-lg p-lg flex flex-col hairline-border relative">
+<div class="text-label-caps font-label-caps text-outline mb-md uppercase tracking-widest">4. Reject-Honored</div>
+<div class="flex-grow flex items-end">
+<div class="w-full py-md px-lg bg-surface-container rounded flex flex-col sm:flex-row justify-between items-start sm:items-center gap-sm">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-lg opacity-70" style="font-variation-settings: 'FILL' 0;">cookie</span>
+<span class="text-label-sm font-label-sm">Pilihanmu dihormati - hanya cookie esensial aktif</span>
+</div>
+<button class="text-primary underline text-label-sm font-label-sm hover:text-secondary transition-colors">
+                                Ubah Pilihan
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Documentation Panel -->
+<aside class="w-full lg:w-1/3 bg-surface-tint p-lg md:p-xl rounded-lg hairline-border sticky top-24">
+<h2 class="text-headline-md font-headline-md text-primary border-b border-champagne-taupe pb-md mb-md">Pedoman Desain</h2>
+<p class="text-body-base font-body-base text-on-surface-variant mb-md italic">
+                    Konsisten dengan prinsip Restorative Minimalism, UI persetujuan harus menghargai agensi pengguna.
+                </p>
+<ul class="space-y-sm text-body-base font-body-base text-primary">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-error-earthy mt-1 text-[20px]" style="font-variation-settings: 'FILL' 1;">block</span>
+<span><strong>Dilarang:</strong> pre-checked marketing. Pilihan harus opt-in, bukan opt-out.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-error-earthy mt-1 text-[20px]" style="font-variation-settings: 'FILL' 1;">block</span>
+<span><strong>Dilarang:</strong> tombol tolak disembunyikan. Harus memiliki bobot visual yang seimbang dengan tombol terima.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-error-earthy mt-1 text-[20px]" style="font-variation-settings: 'FILL' 1;">block</span>
+<span><strong>Dilarang:</strong> guilt-tripping copy. Gunakan bahasa netral dan informatif.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-error-earthy mt-1 text-[20px]" style="font-variation-settings: 'FILL' 1;">block</span>
+<span><strong>Dilarang:</strong> consent dipaksa sebelum akses konten gratis (cookie walls tidak etis).</span>
+</li>
+</ul>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-low w-full py-xl bg-surface-container flat no shadows mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto gap-md text-body-base font-body-base">
+<div class="text-title-md font-title-md text-primary">
+                ITS FAISHA Design System
+            </div>
+<div class="flex flex-wrap justify-center gap-md text-secondary dark:text-secondary-fixed-dim">
+<a class="text-on-surface-variant text-label-sm font-label-sm hover:text-primary transition-colors transition-opacity duration-200" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant text-label-sm font-label-sm hover:text-primary transition-colors transition-opacity duration-200" href="#">Terms of Service</a>
+<a class="text-on-surface-variant text-label-sm font-label-sm hover:text-primary transition-colors transition-opacity duration-200" href="#">Accessibility</a>
+<a class="text-on-surface-variant text-label-sm font-label-sm hover:text-primary transition-colors transition-opacity duration-200" href="#">Github</a>
+</div>
+<div class="text-label-sm font-label-sm text-secondary dark:text-secondary-fixed-dim text-center md:text-right">
+                © 2024 ITS FAISHA. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

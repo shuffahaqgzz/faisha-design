@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Library Loading &amp; Skeleton - ITS FAISHA Design System</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#402b28",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "warning-honey": "#B8860B",
+                        "primary-container": "#5b4750",
+                        "tertiary-fixed": "#f9ddcc",
+                        "surface-container-low": "#fff0ee",
+                        "on-primary-container": "#d1b6c1",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "info-slate": "#4A6984",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#fedbd6",
+                        "primary": "#433139",
+                        "on-surface-variant": "#4d4448",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#5c493c",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#f8dbe6",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#2d131b",
+                        "surface-container": "#ffe9e6",
+                        "success-botanical": "#3D6852",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "secondary-container": "#ffd1da",
+                        "surface": "#fff8f7",
+                        "background": "#fff8f7",
+                        "error-earthy": "#9E3B3B",
+                        "inverse-on-surface": "#ffedea",
+                        "secondary-fixed": "#ffd9e0",
+                        "outline": "#7f7478",
+                        "on-primary-fixed": "#27171f",
+                        "secondary": "#78555d",
+                        "on-surface": "#291714",
+                        "on-background": "#291714",
+                        "surface-container-high": "#ffe2de",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "on-secondary-container": "#7b575f",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "surface-bright": "#fff8f7",
+                        "surface-dim": "#f5d2cd",
+                        "surface-tint": "#6e5962",
+                        "on-tertiary-container": "#d3b9a8",
+                        "on-primary-fixed-variant": "#55414a",
+                        "warm-ivory": "#FAF3EE",
+                        "outline-variant": "#d0c3c7",
+                        "tertiary": "#443327",
+                        "inverse-primary": "#dbbfca",
+                        "on-tertiary-fixed": "#27180e",
+                        "surface-container-highest": "#fedbd6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "lg": "24px",
+                        "unit": "4px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "2xl": "48px",
+                        "section-mobile": "56px",
+                        "margin-desktop": "40px",
+                        "md": "16px",
+                        "3xl": "64px",
+                        "xl": "32px",
+                        "section-desktop": "100px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .skeleton-pulse {
+            animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .skeleton-pulse {
+                animation: none;
+                opacity: 0.7;
+            }
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface antialiased flex">
+<!-- Side Navigation Shell -->
+<nav class="h-screen w-64 fixed left-0 top-0 bg-surface dark:bg-inverse-surface border-r border-outline-variant/30 hidden md:flex flex-col p-md space-y-sm z-40">
+<div class="mb-xl px-sm">
+<h1 class="font-headline-md text-headline-md text-primary">ITS FAISHA™</h1>
+<p class="font-body-base text-body-base text-on-surface-variant mt-unit">Design System v1.0</p>
+</div>
+<div class="flex-1 space-y-unit">
+<a class="flex items-center gap-sm px-sm py-sm text-on-surface-variant hover:bg-surface-container-low rounded-lg font-body-base text-body-base hover:bg-surface-container-high dark:hover:bg-tertiary-container transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">dashboard</span>
+                Overview
+            </a>
+<a class="flex items-center gap-sm px-sm py-sm text-on-surface-variant hover:bg-surface-container-low rounded-lg font-body-base text-body-base hover:bg-surface-container-high dark:hover:bg-tertiary-container transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">palette</span>
+                Foundation
+            </a>
+<a class="flex items-center gap-sm px-sm py-sm bg-secondary-container text-on-secondary-container rounded-lg font-bold font-body-base text-body-base hover:bg-surface-container-high dark:hover:bg-tertiary-container transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">extension</span>
+                Components
+            </a>
+<a class="flex items-center gap-sm px-sm py-sm text-on-surface-variant hover:bg-surface-container-low rounded-lg font-body-base text-body-base hover:bg-surface-container-high dark:hover:bg-tertiary-container transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">grid_view</span>
+                Layout
+            </a>
+<a class="flex items-center gap-sm px-sm py-sm text-on-surface-variant hover:bg-surface-container-low rounded-lg font-body-base text-body-base hover:bg-surface-container-high dark:hover:bg-tertiary-container transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu_book</span>
+                Resources
+            </a>
+</div>
+<div class="mt-auto space-y-unit border-t border-outline-variant/30 pt-sm">
+<a class="flex items-center gap-sm px-sm py-sm text-on-surface-variant hover:bg-surface-container-low rounded-lg font-body-base text-body-base hover:bg-surface-container-high dark:hover:bg-tertiary-container transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+                Settings
+            </a>
+<a class="flex items-center gap-sm px-sm py-sm text-on-surface-variant hover:bg-surface-container-low rounded-lg font-body-base text-body-base hover:bg-surface-container-high dark:hover:bg-tertiary-container transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">help_outline</span>
+                Support
+            </a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full md:ml-64 min-h-screen flex flex-col">
+<!-- Top App Bar (Mobile Nav Alternative) -->
+<header class="sticky top-0 w-full z-50 bg-warm-ivory/85 backdrop-blur-md dark:bg-inverse-surface/85 border-b border-outline-variant/30 md:hidden">
+<div class="flex justify-between items-center px-margin-mobile py-md w-full">
+<span class="font-title-lg text-title-lg font-semibold text-primary dark:text-primary-fixed-dim">ITS FAISHA™</span>
+<button class="text-primary active:opacity-70 transition-opacity">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<div class="flex-1 max-w-[1200px] w-full mx-auto px-margin-mobile md:px-margin-desktop py-section-mobile md:py-section-desktop">
+<!-- Page Header -->
+<div class="mb-3xl max-w-3xl">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-sm">Loading &amp; Skeleton States</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Restorative minimalism applied to transitional states. Skeletons provide structural reassurance, reducing cognitive load during brief moments of wait.
+                </p>
+</div>
+<!-- Bento Grid Showcase -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg mb-section-desktop">
+<!-- 1. PAGE Loading -->
+<div class="col-span-1 lg:col-span-2 bg-surface rounded-xl p-lg border border-outline-variant/30 shadow-[0_4px_20px_rgba(91,71,80,0.04)] flex flex-col relative overflow-hidden group">
+<div class="mb-md flex justify-between items-center z-10 relative">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">PAGE loading</span>
+<div class="px-sm py-xs bg-surface-container-low rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Full-page ghost screen</span>
+</div>
+</div>
+<div class="flex-1 bg-warm-ivory rounded-lg border border-outline-variant/20 p-md flex flex-col gap-md">
+<!-- Nav Skeleton -->
+<div class="flex justify-between items-center border-b border-outline-variant/20 pb-sm">
+<div class="w-32 h-6 bg-surface-container-highest rounded skeleton-pulse"></div>
+<div class="flex gap-sm hidden md:flex">
+<div class="w-16 h-4 bg-surface-container-high rounded skeleton-pulse"></div>
+<div class="w-16 h-4 bg-surface-container-high rounded skeleton-pulse"></div>
+<div class="w-16 h-4 bg-surface-container-high rounded skeleton-pulse"></div>
+</div>
+</div>
+<!-- Hero Skeleton -->
+<div class="flex-1 flex flex-col justify-center items-center gap-md py-xl">
+<div class="w-3/4 max-w-md h-12 bg-surface-container-highest rounded-lg skeleton-pulse"></div>
+<div class="w-1/2 max-w-sm h-6 bg-surface-container-high rounded skeleton-pulse"></div>
+<div class="w-full max-w-lg h-48 bg-surface-container rounded-xl mt-lg skeleton-pulse"></div>
+</div>
+</div>
+</div>
+<!-- 2. CARD Loading -->
+<div class="col-span-1 bg-surface rounded-xl p-lg border border-outline-variant/30 shadow-[0_4px_20px_rgba(91,71,80,0.04)] flex flex-col">
+<div class="mb-md flex justify-between items-center">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">CARD loading</span>
+</div>
+<div class="flex-1 bg-warm-ivory rounded-lg border border-outline-variant/20 overflow-hidden flex flex-col">
+<!-- Image Block Skeleton -->
+<div class="w-full h-40 bg-surface-container-highest skeleton-pulse flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant/50 text-4xl">image</span>
+</div>
+<!-- Text Lines Skeleton -->
+<div class="p-md flex flex-col gap-sm">
+<div class="w-3/4 h-5 bg-surface-container-highest rounded skeleton-pulse"></div>
+<div class="w-full h-4 bg-surface-container-high rounded skeleton-pulse mt-sm"></div>
+<div class="w-5/6 h-4 bg-surface-container-high rounded skeleton-pulse"></div>
+<div class="w-1/2 h-4 bg-surface-container-high rounded skeleton-pulse"></div>
+</div>
+</div>
+</div>
+<!-- 3. LIST Loading -->
+<div class="col-span-1 bg-surface rounded-xl p-lg border border-outline-variant/30 shadow-[0_4px_20px_rgba(91,71,80,0.04)] flex flex-col">
+<div class="mb-md flex justify-between items-center">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">LIST loading</span>
+</div>
+<div class="flex-1 bg-warm-ivory rounded-lg border border-outline-variant/20 p-md flex flex-col gap-md">
+<!-- List Rows Skeleton -->
+<div class="flex items-center gap-md pb-md border-b border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest skeleton-pulse shrink-0"></div>
+<div class="flex-1 flex flex-col gap-unit">
+<div class="w-2/3 h-5 bg-surface-container-highest rounded skeleton-pulse"></div>
+<div class="w-1/3 h-4 bg-surface-container-high rounded skeleton-pulse"></div>
+</div>
+</div>
+<div class="flex items-center gap-md pb-md border-b border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest skeleton-pulse shrink-0"></div>
+<div class="flex-1 flex flex-col gap-unit">
+<div class="w-3/4 h-5 bg-surface-container-highest rounded skeleton-pulse"></div>
+<div class="w-1/2 h-4 bg-surface-container-high rounded skeleton-pulse"></div>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest skeleton-pulse shrink-0"></div>
+<div class="flex-1 flex flex-col gap-unit">
+<div class="w-1/2 h-5 bg-surface-container-highest rounded skeleton-pulse"></div>
+<div class="w-1/4 h-4 bg-surface-container-high rounded skeleton-pulse"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- 4. FORM Loading -->
+<div class="col-span-1 bg-surface rounded-xl p-lg border border-outline-variant/30 shadow-[0_4px_20px_rgba(91,71,80,0.04)] flex flex-col">
+<div class="mb-md flex justify-between items-center">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">FORM loading</span>
+</div>
+<div class="flex-1 bg-warm-ivory rounded-lg border border-outline-variant/20 p-md flex flex-col gap-lg justify-center">
+<!-- Input Skeletons -->
+<div class="flex flex-col gap-unit">
+<div class="w-1/4 h-4 bg-surface-container-highest rounded skeleton-pulse mb-xs"></div>
+<div class="w-full h-12 bg-surface-container-low border border-outline-variant/30 rounded skeleton-pulse"></div>
+</div>
+<div class="flex flex-col gap-unit">
+<div class="w-1/3 h-4 bg-surface-container-highest rounded skeleton-pulse mb-xs"></div>
+<div class="w-full h-12 bg-surface-container-low border border-outline-variant/30 rounded skeleton-pulse"></div>
+</div>
+<div class="w-full h-12 bg-surface-container-highest rounded mt-sm skeleton-pulse"></div>
+</div>
+</div>
+<!-- 5. CHECKOUT Loading -->
+<div class="col-span-1 lg:col-span-1 bg-surface rounded-xl p-lg border border-outline-variant/30 shadow-[0_4px_20px_rgba(91,71,80,0.04)] flex flex-col items-center justify-center text-center">
+<div class="w-full mb-auto flex justify-start">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">CHECKOUT loading</span>
+</div>
+<div class="flex flex-col items-center justify-center flex-1 my-xl">
+<!-- Delicate Brand Spinner -->
+<div class="relative w-16 h-16 mb-md">
+<svg class="animate-spin w-full h-full text-outline-variant" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"></circle>
+<path class="opacity-75 text-primary-container" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" fill="currentColor"></path>
+</svg>
+</div>
+<h4 class="font-title-md text-title-md text-primary">Memproses...</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mt-xs">Mohon jangan tutup halaman ini</p>
+</div>
+</div>
+</div>
+<!-- Documentation Panel -->
+<div class="bg-warm-ivory border border-outline-variant/30 rounded-xl p-xl max-w-3xl shadow-[0_4px_20px_rgba(91,71,80,0.04)] relative">
+<!-- Decorative element -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-fixed-dim/20 rounded-bl-full -z-10 pointer-events-none"></div>
+<div class="flex items-center gap-sm mb-lg">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">rule</span>
+<h3 class="font-headline-md text-headline-md text-primary">Perilaku &amp; Panduan</h3>
+</div>
+<ul class="space-y-md font-body-base text-body-base text-on-surface-variant">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span>
+<span><strong>Struktur Autentik:</strong> Skeleton harus mengikuti bentuk, proporsi, dan tata letak konten asli sebisa mungkin untuk meminimalisir pergeseran layout (layout shift) saat konten dimuat.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span>
+<span><strong>Animasi:</strong> Gunakan animasi <i>pulse</i> halus (durasi 1.5s, kurva cubic-bezier) pada elemen skeleton untuk mengomunikasikan aktivitas di latar belakang tanpa terlalu menarik perhatian.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span>
+<span><strong>Aksesibilitas (Screen-reader):</strong> Pastikan status pemuatan diumumkan ke pengguna pembaca layar, misal menggunakan <code>aria-live="polite"</code> dengan teks "Memuat konten...".</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span>
+<span><strong>Aksesibilitas (Gerak Berkurang):</strong> Hormati preferensi sistem pengguna <code>prefers-reduced-motion</code>. Jika aktif, gantikan animasi pulse dengan opasitas statis.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span>
+<span><strong>Penggunaan Spinner:</strong> Batasi penggunaan spinner melingkar hanya untuk aksi transaksional (seperti submit form atau memproses pembayaran). Jangan gunakan spinner untuk memuat halaman penuh.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Shared Footer -->
+<footer class="w-full py-xl border-t border-outline-variant/30 bg-warm-ivory dark:bg-inverse-surface mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-[1200px] mx-auto gap-md">
+<span class="font-label-caps text-label-caps text-primary">© 2024 ITS FAISHA. All rights reserved.</span>
+<div class="flex gap-lg">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors opacity-80 hover:opacity-100" href="#">Github</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors opacity-80 hover:opacity-100" href="#">Figma</a>
+</div>
+</div>
+</footer>
+</main>
+</body></html>

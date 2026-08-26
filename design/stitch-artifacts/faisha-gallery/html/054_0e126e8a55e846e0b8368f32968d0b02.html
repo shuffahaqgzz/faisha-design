@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ITS FAISHA - Memproses Hasil</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-on-surface": "#ffedea",
+                      "on-tertiary-fixed-variant": "#564336",
+                      "on-secondary-container": "#7b575f",
+                      "primary-container": "#5b4750",
+                      "tertiary-container": "#5c493c",
+                      "on-background": "#291714",
+                      "outline": "#7f7478",
+                      "error-earthy": "#9E3B3B",
+                      "primary-fixed-dim": "#dbbfca",
+                      "surface-container-highest": "#fedbd6",
+                      "primary-fixed": "#f8dbe6",
+                      "surface-container": "#ffe9e6",
+                      "on-surface-variant": "#4d4448",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#f5d2cd",
+                      "on-primary-fixed": "#27171f",
+                      "surface": "#fff8f7",
+                      "surface-bright": "#fff8f7",
+                      "surface-tint": "#6e5962",
+                      "outline-variant": "#d0c3c7",
+                      "on-secondary": "#ffffff",
+                      "secondary": "#78555d",
+                      "inverse-primary": "#dbbfca",
+                      "surface-variant": "#fedbd6",
+                      "on-secondary-fixed-variant": "#5e3e45",
+                      "on-surface": "#291714",
+                      "surface-container-high": "#ffe2de",
+                      "background": "#fff8f7",
+                      "on-error-container": "#93000a",
+                      "success-botanical": "#3D6852",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed-dim": "#e8bbc4",
+                      "error": "#ba1a1a",
+                      "on-error": "#ffffff",
+                      "warm-ivory": "#FAF3EE",
+                      "tertiary-fixed-dim": "#dcc1b1",
+                      "primary": "#433139",
+                      "on-primary-container": "#d1b6c1",
+                      "warning-honey": "#B8860B",
+                      "tertiary": "#443327",
+                      "inverse-surface": "#402b28",
+                      "tertiary-fixed": "#f9ddcc",
+                      "info-slate": "#4A6984",
+                      "secondary-fixed": "#ffd9e0",
+                      "on-tertiary-fixed": "#27180e",
+                      "on-tertiary-container": "#d3b9a8",
+                      "on-primary-fixed-variant": "#55414a",
+                      "on-secondary-fixed": "#2d131b",
+                      "surface-container-low": "#fff0ee",
+                      "secondary-container": "#ffd1da"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "4px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "40px",
+                      "sm": "8px",
+                      "section-mobile": "56px",
+                      "section-desktop": "100px",
+                      "lg": "24px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "2xl": "48px",
+                      "3xl": "64px",
+                      "xl": "32px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "label-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "title-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "title-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-base": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-bold": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "38px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-lg": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-base": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.06em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-bold": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        @keyframes rotatingText {
+            0%, 20% { opacity: 1; transform: translateY(0); }
+            25%, 100% { opacity: 0; transform: translateY(-10px); }
+        }
+        .animate-spin-slow {
+            animation: spin 3s linear infinite;
+        }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface font-body-base min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- Header (Transactional / Non-Navigation) -->
+<header class="w-full py-md px-margin-mobile md:px-margin-desktop flex items-center justify-between z-10 sticky top-0 bg-warm-ivory/90 backdrop-blur-sm">
+<div class="font-headline-md text-headline-md text-primary tracking-tight">ITS FAISHA™</div>
+<a class="text-secondary font-label-lg text-label-lg hover:text-primary transition-colors hover:underline decoration-outline-variant underline-offset-4" href="#">
+            Keluar tanpa kehilangan jawaban
+        </a>
+</header>
+<!-- Progress Bar -->
+<div class="w-full h-1 bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary transition-all duration-1000 ease-out w-[85%] rounded-r-full"></div>
+</div>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center px-margin-mobile md:px-margin-desktop py-section-mobile md:py-section-desktop w-full max-w-[720px] mx-auto">
+<!-- Animation Viewport -->
+<div class="w-full max-w-sm aspect-square mx-auto mb-12 rounded-full overflow-hidden flex items-center justify-center bg-surface-container-lowest/50 shadow-[0_4px_20px_rgba(91,71,80,0.04)] border border-[#BDA494]/20 relative">
+<!-- STITCH_SVG_START:ANIMATION_146 class="w-64 h-64 mx-auto" --><div class="w-64 h-64 mx-auto" id="animated-svg-ANIMATION_146" style="display:block;"><svg class="w-full h-full" viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<!-- Soft Bloom/Smoke Background -->
+<circle cx="100" cy="100" fill="#5B4750" opacity="0.1" r="40">
+<animate attributename="r" dur="8s" repeatcount="indefinite" values="40;60;40"></animate>
+<animate attributename="opacity" dur="8s" repeatcount="indefinite" values="0.1;0.2;0.1"></animate>
+</circle>
+<!-- Ink/Smoke Flower Silhouette -->
+<g class="candle-flame">
+<path d="M100 60 C110 80 130 90 100 140 C70 90 90 80 100 60" fill="#5B4750" opacity="0.6">
+<animate attributename="d" dur="4s" repeatcount="indefinite" values="M100 60 C110 80 130 90 100 140 C70 90 90 80 100 60;
+                       M100 55 C115 85 135 95 100 145 C65 95 85 85 100 55;
+                       M100 60 C110 80 130 90 100 140 C70 90 90 80 100 60"></animate>
+</path>
+<path d="M100 70 C120 90 140 100 100 130 C60 100 80 90 100 70" fill="#5B4750" opacity="0.4">
+<animatetransform attributename="transform" dur="20s" from="0 100 110" repeatcount="indefinite" to="360 100 110" type="rotate"></animatetransform>
+</path>
+<path d="M100 70 C120 90 140 100 100 130 C60 100 80 90 100 70" fill="#5B4750" opacity="0.3">
+<animatetransform attributename="transform" dur="25s" from="120 100 110" repeatcount="indefinite" to="480 100 110" type="rotate"></animatetransform>
+</path>
+</g>
+</svg></div><!-- STITCH_SVG_END:ANIMATION_146 -->
+</div>
+<!-- Typography -->
+<div class="text-center mb-xl w-full">
+<h1 class="font-headline-lg text-headline-lg md:font-display-lg md:text-display-lg text-primary mb-sm">
+                Merangkai Profil Aromamu...
+            </h1>
+<div class="h-8 relative overflow-hidden flex justify-center items-center">
+<p class="font-body-lg text-body-lg text-on-surface-variant absolute w-full transition-all duration-500">
+                    Membaca ketujuh lapisan jawabanmu
+                </p>
+<!-- Add more rotating phrases here if needed via JS -->
+</div>
+</div>
+<!-- Layer Chips Grid -->
+<div class="w-full max-w-lg mb-12">
+<div class="flex flex-wrap justify-center gap-sm">
+<!-- Chip 1 -->
+<div class="flex items-center gap-xs px-md py-sm bg-[#F2E9E5] border border-outline-variant/30 rounded-full">
+<span class="material-symbols-outlined text-[16px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface">Identitas</span>
+</div>
+<!-- Chip 2 -->
+<div class="flex items-center gap-xs px-md py-sm bg-[#F2E9E5] border border-outline-variant/30 rounded-full">
+<span class="material-symbols-outlined text-[16px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface">Emosi</span>
+</div>
+<!-- Chip 3 -->
+<div class="flex items-center gap-xs px-md py-sm bg-[#F2E9E5] border border-outline-variant/30 rounded-full">
+<span class="material-symbols-outlined text-[16px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface">Pola Pikir</span>
+</div>
+<!-- Chip 4 -->
+<div class="flex items-center gap-xs px-md py-sm bg-[#F2E9E5] border border-outline-variant/30 rounded-full">
+<span class="material-symbols-outlined text-[16px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface">Energi</span>
+</div>
+<!-- Chip 5 -->
+<div class="flex items-center gap-xs px-md py-sm bg-[#F2E9E5] border border-outline-variant/30 rounded-full">
+<span class="material-symbols-outlined text-[16px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface">Perilaku</span>
+</div>
+<!-- Chip 6 -->
+<div class="flex items-center gap-xs px-md py-sm bg-[#F2E9E5] border border-outline-variant/30 rounded-full">
+<span class="material-symbols-outlined text-[16px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface">Kebutuhan</span>
+</div>
+<!-- Chip 7 (Processing) -->
+<div class="flex items-center gap-xs px-md py-sm bg-surface-container-lowest border border-[#BDA494] shadow-[0_4px_20px_rgba(91,71,80,0.04)] rounded-full transform transition-all">
+<span class="material-symbols-outlined text-[16px] text-primary-container animate-spin-slow">sync</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Visi</span>
+</div>
+</div>
+<p class="text-center mt-md font-label-caps text-label-caps text-outline uppercase tracking-wider">
+                Biasanya 2-5 detik
+            </p>
+</div>
+<!-- Actions -->
+<div class="flex flex-col items-center gap-lg w-full max-w-sm mx-auto">
+<!-- Ready Early Button (Secondary Style) -->
+<button class="w-full flex items-center justify-center gap-sm px-lg py-3 min-h-[48px] bg-transparent border-[1.5px] border-[#BDA494] text-on-background rounded-lg font-label-lg text-label-lg hover:bg-surface-container-low hover:border-primary transition-all duration-300">
+<span>Hasilmu sudah siap - Lihat Sekarang</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<!-- Fallback Hint Card -->
+<div class="w-full bg-surface-container-lowest/50 border border-outline-variant/30 rounded-xl p-md flex flex-col sm:flex-row items-center justify-between gap-sm text-center sm:text-left mt-xl">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[20px]">info</span>
+<p class="font-body-base text-body-base text-on-surface-variant text-sm">
+                        Lebih lama dari biasanya? Tenang, jawabanmu aman.
+                    </p>
+</div>
+<button class="text-primary-container font-label-lg text-label-lg hover:text-primary hover:bg-[#F2E9E5] px-sm py-2 rounded transition-colors whitespace-nowrap">
+                    Muat Ulang
+                </button>
+</div>
+</div>
+</main>
+</body></html>

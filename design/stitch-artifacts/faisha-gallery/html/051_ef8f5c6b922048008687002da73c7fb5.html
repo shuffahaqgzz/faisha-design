@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pertanyaan 5 - Perilaku | ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "on-primary-container": "#d1b6c1",
+                        "on-tertiary-container": "#d3b9a8",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-background": "#291714",
+                        "tertiary-container": "#5c493c",
+                        "success-botanical": "#3D6852",
+                        "outline-variant": "#d0c3c7",
+                        "tertiary-fixed": "#f9ddcc",
+                        "surface-container": "#F7F1EE",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#433139",
+                        "on-secondary-container": "#7b575f",
+                        "surface-bright": "#fff8f7",
+                        "warning-honey": "#B8860B",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffd9e0",
+                        "info-slate": "#4A6984",
+                        "warm-ivory": "#FAF3EE",
+                        "secondary": "#78555d",
+                        "primary-fixed-dim": "#dbbfca",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#402b28",
+                        "error-earthy": "#9E3B3B",
+                        "surface": "#fff8f7",
+                        "background": "#fff8f7",
+                        "on-secondary-fixed": "#2d131b",
+                        "surface-dim": "#f5d2cd",
+                        "primary-container": "#5b4750",
+                        "primary-fixed": "#f8dbe6",
+                        "surface-tint": "#6e5962",
+                        "on-surface": "#291714",
+                        "surface-variant": "#fedbd6",
+                        "surface-container-low": "#fff0ee",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "inverse-primary": "#dbbfca",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#27180e",
+                        "inverse-on-surface": "#ffedea",
+                        "on-primary-fixed": "#27171f",
+                        "outline": "#7f7478",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#4d4448",
+                        "secondary-container": "#ffd1da",
+                        "on-primary-fixed-variant": "#55414a",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#443327",
+                        "surface-container-high": "#ffe2de",
+                        "surface-container-highest": "#fedbd6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xl": "32px",
+                        "unit": "4px",
+                        "margin-desktop": "40px",
+                        "3xl": "64px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "section-mobile": "56px",
+                        "section-desktop": "100px",
+                        "2xl": "48px"
+                    },
+                    "fontFamily": {
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #FAF3EE; /* Soft warm background */
+        }
+        .choice-card {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04);
+        }
+        .choice-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(91, 71, 80, 0.08);
+        }
+        .choice-card.selected {
+            border-color: #433139; /* Deep Soul Plum */
+            background-color: #F2E9E5; /* Soft tint */
+        }
+        .hairline-border {
+            border: 1px solid #BDA494; /* Champagne Taupe */
+        }
+    </style>
+</head>
+<body class="font-body-base text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface/85 backdrop-blur-md dark:bg-surface-container/85 text-primary dark:text-primary-fixed-dim font-label-caps text-label-caps text-on-surface-variant fixed top-0 w-full z-50 border-b border-outline-variant/30 flat no shadows transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 w-full max-w-[1200px] mx-auto">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-primary-fixed-dim">
+                ITS FAISHA™
+            </div>
+<button class="hover:opacity-70 transition-opacity flex items-center gap-2 text-on-surface-variant">
+<span class="hidden md:inline">Keluar tanpa kehilangan jawaban</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">close</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[100px] pb-section-desktop px-margin-mobile md:px-margin-desktop flex flex-col items-center">
+<div class="w-full max-w-[720px] mx-auto">
+<!-- Progress Section -->
+<div class="w-full mb-12">
+<div class="flex justify-between items-center mb-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-widest uppercase">Lapisan 5 dari 7: Perilaku</span>
+<span class="font-label-sm text-label-sm text-outline">71%</span>
+</div>
+<div class="w-full h-[2px] bg-[#BDA494]/30 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500 ease-out" style="width: 71%;"></div>
+</div>
+</div>
+<!-- Question Section -->
+<div class="mb-12">
+<div class="font-display-lg text-display-lg md:text-display-lg text-secondary/40 mb-6 font-light">05</div>
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4 leading-tight">
+                    Kebiasaan kecil yang paling sering kamu lakukan untuk menenangkan diri adalah...
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">
+                    "Yang benar-benar kamu lakukan, bukan yang ideal"
+                </p>
+</div>
+<!-- Answer Options (2x2 Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 mb-8">
+<!-- Option A -->
+<button class="choice-card hairline-border bg-surface-container-lowest rounded-xl p-8 text-left h-full min-h-[140px] flex flex-col justify-center group focus:outline-none focus:ring-2 focus:ring-primary/50">
+<span class="font-label-caps text-label-caps text-outline mb-3">A</span>
+<span class="font-title-md text-title-md text-primary group-hover:text-primary transition-colors">Scroll ponsel sampai lupa waktu</span>
+</button>
+<!-- Option B (Selected) -->
+<button class="choice-card hairline-border selected rounded-xl p-8 text-left h-full min-h-[140px] flex flex-col justify-center focus:outline-none focus:ring-2 focus:ring-primary/50 relative overflow-hidden">
+<div class="absolute top-4 right-4 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary mb-3">B</span>
+<span class="font-title-md text-title-md text-primary font-semibold">Membuat minuman hangat dan duduk diam</span>
+</button>
+<!-- Option C -->
+<button class="choice-card hairline-border bg-surface-container-lowest rounded-xl p-8 text-left h-full min-h-[140px] flex flex-col justify-center group focus:outline-none focus:ring-2 focus:ring-primary/50">
+<span class="font-label-caps text-label-caps text-outline mb-3">C</span>
+<span class="font-title-md text-title-md text-primary group-hover:text-primary transition-colors">Membersihkan atau merapikan sesuatu</span>
+</button>
+<!-- Option D -->
+<button class="choice-card hairline-border bg-surface-container-lowest rounded-xl p-8 text-left h-full min-h-[140px] flex flex-col justify-center group focus:outline-none focus:ring-2 focus:ring-primary/50">
+<span class="font-label-caps text-label-caps text-outline mb-3">D</span>
+<span class="font-title-md text-title-md text-primary group-hover:text-primary transition-colors">Langsung tidur atau berbaring</span>
+</button>
+</div>
+<!-- Autosave Indicator -->
+<div class="flex items-center justify-center gap-2 text-outline font-label-sm text-label-sm opacity-70 mb-16">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 0;">cloud_done</span>
+<span>Tersimpan otomatis</span>
+</div>
+<!-- Footer Navigation (Assessment Specific) -->
+<div class="flex justify-between items-center pt-8 border-t border-[#BDA494]/30">
+<button class="font-label-lg text-label-lg text-primary hover:opacity-70 transition-opacity flex items-center gap-2 py-3 px-4">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+                    Kembali
+                </button>
+<button class="bg-primary text-warm-ivory font-label-lg text-label-lg py-3 px-8 rounded flex items-center gap-2 hover:bg-primary/90 transition-colors shadow-sm min-h-[48px]">
+                    Lanjut
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Global Footer -->
+<footer class="bg-warm-ivory dark:bg-on-background text-secondary dark:text-secondary-fixed-dim font-label-sm text-label-sm uppercase tracking-widest w-full mt-2xl border-t border-outline-variant/20 flat no shadows opacity-80 hover:opacity-100 transition-opacity duration-300">
+<div class="flex flex-col md:flex-row justify-between items-center py-xl px-margin-mobile md:px-margin-desktop w-full max-w-[1200px] mx-auto gap-8 md:gap-0">
+<div class="font-headline-lg text-headline-lg text-primary">
+                ITS FAISHA™
+            </div>
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Wellness Rituals</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Us</a>
+</nav>
+<div class="text-on-surface-variant font-label-sm text-label-sm text-center md:text-right">
+                © 2024 ITS FAISHA™. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

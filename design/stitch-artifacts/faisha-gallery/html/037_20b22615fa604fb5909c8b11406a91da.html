@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout - Pembayaran | ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#291714",
+                        "on-surface-variant": "#4d4448",
+                        "surface-container": "#F7F1EE",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#5c493c",
+                        "primary-fixed": "#f8dbe6",
+                        "inverse-surface": "#402b28",
+                        "error-earthy": "#9E3B3B",
+                        "tertiary-fixed": "#f9ddcc",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffd9e0",
+                        "success-botanical": "#3D6852",
+                        "inverse-on-surface": "#ffedea",
+                        "on-primary-fixed-variant": "#55414a",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "primary": "#433139",
+                        "surface-tint": "#6e5962",
+                        "secondary": "#78555d",
+                        "on-primary-fixed": "#27171f",
+                        "surface-container-high": "#ffe2de",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#fedbd6",
+                        "on-tertiary-fixed": "#27180e",
+                        "surface-container-highest": "#fedbd6",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#dbbfca",
+                        "background": "#fff8f7",
+                        "tertiary": "#443327",
+                        "inverse-primary": "#dbbfca",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#ffd1da",
+                        "on-primary-container": "#d1b6c1",
+                        "on-surface": "#291714",
+                        "outline": "#7f7478",
+                        "on-tertiary-container": "#d3b9a8",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "on-error-container": "#93000a",
+                        "warm-ivory": "#FAF3EE",
+                        "surface-dim": "#f5d2cd",
+                        "surface-bright": "#fff8f7",
+                        "surface-container-low": "#fff0ee",
+                        "primary-container": "#5b4750",
+                        "outline-variant": "#d0c3c7",
+                        "surface": "#fff8f7",
+                        "info-slate": "#4A6984",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "on-secondary-container": "#7b575f",
+                        "on-secondary-fixed": "#2d131b",
+                        "warning-honey": "#B8860B",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "gutter": "24px",
+                        "section-mobile": "56px",
+                        "2xl": "48px",
+                        "section-desktop": "100px",
+                        "3xl": "64px",
+                        "unit": "4px",
+                        "xl": "32px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.warm-ivory'); }
+    </style>
+</head>
+<body class="font-body-base text-body-base text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Transactional - Nav hidden, Brand only) -->
+<header class="bg-warm-ivory/85 backdrop-blur-md full-width top-0 sticky border-b border-[#BDA494]/30 flat no shadows z-50">
+<div class="flex justify-between items-center px-margin-desktop w-full max-w-[1200px] mx-auto h-[80px]">
+<a class="font-display-lg text-display-lg text-primary tracking-tight" href="#">ITS FAISHA™</a>
+<div class="flex items-center gap-lg">
+<button aria-label="Cart" class="text-primary hover:text-secondary transition-colors duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-margin-desktop py-section-desktop min-h-screen">
+<!-- Progress Stepper -->
+<div class="flex items-center justify-center mb-xl md:mb-3xl max-w-2xl mx-auto w-full">
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-primary text-warm-ivory flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-sm">check</span>
+</div>
+<span class="mt-sm font-label-caps text-label-caps text-primary text-center">Kontak &amp;<br/>Pengiriman</span>
+</div>
+<div class="flex-1 h-[1px] bg-primary/20 -mt-8 relative z-0 mx-4"></div>
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-primary text-warm-ivory flex items-center justify-center shadow-sm">
+<span class="font-label-lg text-label-lg">2</span>
+</div>
+<span class="mt-sm font-label-caps text-label-caps text-primary text-center">Pembayaran</span>
+</div>
+<div class="flex-1 h-[1px] bg-outline-variant -mt-8 relative z-0 mx-4"></div>
+<div class="flex flex-col items-center relative z-10 opacity-50">
+<div class="w-8 h-8 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant flex items-center justify-center">
+<span class="font-label-lg text-label-lg">3</span>
+</div>
+<span class="mt-sm font-label-caps text-label-caps text-on-surface-variant text-center">Tinjau<br/>Pesanan</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-2xl relative">
+<!-- Left Column: Payment Methods -->
+<div class="w-full md:w-2/3 flex flex-col gap-xl">
+<h1 class="font-headline-lg text-headline-lg text-primary">Metode Pembayaran</h1>
+<!-- Virtual Account -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#BDA494] overflow-hidden">
+<div class="px-lg py-md border-b border-[#BDA494]/30 bg-[#F2E9E5]/30">
+<h2 class="font-title-md text-title-md text-primary">Virtual Account</h2>
+</div>
+<div class="flex flex-col divide-y divide-[#BDA494]/30">
+<!-- BCA VA Selected -->
+<label class="px-lg py-md flex flex-col cursor-pointer bg-[#F2E9E5]/50 transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<input checked="" class="text-primary focus:ring-primary border-[#BDA494]" name="payment_method" type="radio" value="bca_va"/>
+<span class="font-body-bold text-body-bold text-on-surface">BCA VA</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant border border-outline-variant px-2 py-1 rounded">BCA</span>
+</div>
+<div class="ml-8 mt-2 text-sm text-on-surface-variant">
+                                Nomor VA akan diberikan setelah pesanan dikonfirmasi.
+                            </div>
+</label>
+<!-- Mandiri VA -->
+<label class="px-lg py-md flex items-center justify-between cursor-pointer hover:bg-[#F2E9E5]/20 transition-colors">
+<div class="flex items-center gap-md">
+<input class="text-primary focus:ring-primary border-[#BDA494]" name="payment_method" type="radio" value="mandiri_va"/>
+<span class="font-body-base text-body-base text-on-surface">Mandiri VA</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant border border-outline-variant px-2 py-1 rounded">MANDIRI</span>
+</label>
+<!-- BNI VA -->
+<label class="px-lg py-md flex items-center justify-between cursor-pointer hover:bg-[#F2E9E5]/20 transition-colors">
+<div class="flex items-center gap-md">
+<input class="text-primary focus:ring-primary border-[#BDA494]" name="payment_method" type="radio" value="bni_va"/>
+<span class="font-body-base text-body-base text-on-surface">BNI VA</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant border border-outline-variant px-2 py-1 rounded">BNI</span>
+</label>
+</div>
+</div>
+<!-- E-Wallet -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#BDA494] overflow-hidden">
+<div class="px-lg py-md border-b border-[#BDA494]/30 bg-[#F2E9E5]/30">
+<h2 class="font-title-md text-title-md text-primary">E-Wallet</h2>
+</div>
+<div class="flex flex-col divide-y divide-[#BDA494]/30">
+<label class="px-lg py-md flex items-center justify-between cursor-pointer hover:bg-[#F2E9E5]/20 transition-colors">
+<div class="flex items-center gap-md">
+<input class="text-primary focus:ring-primary border-[#BDA494]" name="payment_method" type="radio" value="gopay"/>
+<span class="font-body-base text-body-base text-on-surface">GoPay</span>
+</div>
+</label>
+<label class="px-lg py-md flex items-center justify-between cursor-pointer hover:bg-[#F2E9E5]/20 transition-colors">
+<div class="flex items-center gap-md">
+<input class="text-primary focus:ring-primary border-[#BDA494]" name="payment_method" type="radio" value="ovo"/>
+<span class="font-body-base text-body-base text-on-surface">OVO</span>
+</div>
+</label>
+<label class="px-lg py-md flex items-center justify-between cursor-pointer hover:bg-[#F2E9E5]/20 transition-colors">
+<div class="flex items-center gap-md">
+<input class="text-primary focus:ring-primary border-[#BDA494]" name="payment_method" type="radio" value="dana"/>
+<span class="font-body-base text-body-base text-on-surface">DANA</span>
+</div>
+</label>
+<label class="px-lg py-md flex items-center justify-between cursor-pointer hover:bg-[#F2E9E5]/20 transition-colors">
+<div class="flex items-center gap-md">
+<input class="text-primary focus:ring-primary border-[#BDA494]" name="payment_method" type="radio" value="shopeepay"/>
+<span class="font-body-base text-body-base text-on-surface">ShopeePay</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Lainnya -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#BDA494] overflow-hidden">
+<div class="px-lg py-md border-b border-[#BDA494]/30 bg-[#F2E9E5]/30">
+<h2 class="font-title-md text-title-md text-primary">Lainnya</h2>
+</div>
+<div class="flex flex-col divide-y divide-[#BDA494]/30">
+<label class="px-lg py-md flex items-center justify-between opacity-50 cursor-not-allowed">
+<div class="flex items-center gap-md">
+<input class="text-primary border-[#BDA494]" disabled="" name="payment_method" type="radio" value="cc"/>
+<span class="font-body-base text-body-base text-on-surface flex flex-col">
+                                    Kartu Kredit (Visa/Mastercard)
+                                    <span class="text-xs text-on-surface-variant">Sementara tidak tersedia</span>
+</span>
+</div>
+</label>
+<label class="px-lg py-md flex items-center justify-between cursor-pointer hover:bg-[#F2E9E5]/20 transition-colors">
+<div class="flex items-center gap-md">
+<input class="text-primary focus:ring-primary border-[#BDA494]" name="payment_method" type="radio" value="qris"/>
+<span class="font-body-base text-body-base text-on-surface">QRIS</span>
+</div>
+</label>
+<label class="px-lg py-md flex items-center justify-between cursor-pointer hover:bg-[#F2E9E5]/20 transition-colors">
+<div class="flex items-center gap-md">
+<input class="text-primary focus:ring-primary border-[#BDA494]" name="payment_method" type="radio" value="retail"/>
+<span class="font-body-base text-body-base text-on-surface">Gerai Retail (Indomaret, Alfamart)</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Billing Summary Mobile (visible only on small screens) -->
+<div class="md:hidden mt-lg">
+<!-- omitted for brevity in 0.25 effort, will focus on desktop layout -->
+</div>
+<!-- Actions -->
+<div class="mt-lg flex flex-col gap-md">
+<button class="bg-primary text-warm-ivory font-label-lg text-label-lg h-12 px-lg rounded flex items-center justify-center hover:bg-primary/90 transition-colors">
+                        Buat Pesanan
+                    </button>
+<div class="flex items-center justify-center gap-sm text-on-surface-variant mt-sm">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="text-sm">Pembayaran diproses aman &amp; terenkripsi</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Sticky Recap -->
+<div class="w-full md:w-1/3">
+<div class="sticky top-[100px] flex flex-col gap-lg">
+<!-- Order Summary Card -->
+<div class="bg-surface-container-lowest p-lg rounded-xl border border-[#BDA494] shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<h3 class="font-headline-md text-headline-md text-primary mb-md">Ringkasan Pesanan</h3>
+<div class="flex flex-col gap-md mb-lg">
+<div class="flex gap-md items-center">
+<img class="w-16 h-16 object-cover rounded" data-alt="A detailed product shot of a premium dark plum scented candle on a warm ivory surface, soft natural lighting highlighting the glass texture, minimalist and sophisticated wellness aesthetic." src="https://lh3.googleusercontent.com/aida/AEtjO1Uw6SSfwBOikhpm2jRoL3O9WqqONO40Sve4qrSaUku2oWmOmpWDLCBUS9AahNFDgRUE-1kSTE1Lqm7Kt9ipfZNAqra_-iNAG7zy17S5be_nPnvEoj1hX2w-aTIn2Z_Qgp4qOkE5NXxYrh2uQu4BW9kjchiuGcoqe5oqQgIy75YHzzoAlbnAAosIEh0v3WmNWMk302qyZMRvbes2ZDjZhFN7G__RV59jSjqb-fCQV1Wq_dzCEP6IGxnROxU"/>
+<div class="flex-1">
+<div class="font-body-bold text-body-bold text-on-surface">Calm Morning Candle</div>
+<div class="text-sm text-on-surface-variant">1 x Rp 350.000</div>
+</div>
+</div>
+<div class="flex gap-md items-center">
+<div class="w-16 h-16 bg-surface-variant rounded flex items-center justify-center text-on-surface-variant text-xs text-center p-1">Image<br/>44</div>
+<div class="flex-1">
+<div class="font-body-bold text-body-bold text-on-surface">Lavender Dream Mist</div>
+<div class="text-sm text-on-surface-variant">1 x Rp 167.000</div>
+</div>
+</div>
+<div class="flex gap-md items-center">
+<img class="w-16 h-16 object-cover rounded" data-alt="A sophisticated flat lay photograph of a minimalist linen cover journal with gold foil text 'Evening Reflection', resting on a light neutral background, emphasizing wellness and premium stationery design." src="https://lh3.googleusercontent.com/aida/AEtjO1V-qpV3p8hFPNWfDyeAPxCiFRVImFpwEXFJ76jul6Qzy_RqHyffHoP_hws8PaGN0bhkPRot4fMrA-IMxT7mFFZGPjEpDyNHNVer1hBq2Xk5FGfuUlq0YxZVjG9o8yQckjm9aJ8ph92Mn_cw2cuk0cQ3Zdv58RDPbzwZO-kgRnF_sYCoPWIhijl2Mg91WIFCtHwL-XyqSpRXyBC8AmLlLPyxZegXT4ZTb-zu3XzkpJ9TvUGYtegGrwTz6A"/>
+<div class="flex-1">
+<div class="font-body-bold text-body-bold text-on-surface">Gratitude Journal</div>
+<div class="text-sm text-on-surface-variant">1 x Rp 159.000</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-sm border-t border-[#BDA494]/30 pt-md mb-md">
+<div class="flex justify-between text-on-surface">
+<span>Subtotal</span>
+<span>Rp 676.000</span>
+</div>
+<div class="flex justify-between text-secondary">
+<span>Diskon</span>
+<span>-Rp 14.900</span>
+</div>
+<div class="flex justify-between text-on-surface">
+<span>Pengiriman</span>
+<span>Rp 22.000</span>
+</div>
+<div class="flex justify-between text-on-surface">
+<span>Biaya Layanan</span>
+<span>Rp 2.500</span>
+</div>
+</div>
+<div class="flex justify-between items-center border-t border-[#BDA494]/30 pt-md font-headline-md text-headline-md text-primary">
+<span>TOTAL</span>
+<span>Rp 685.600</span>
+</div>
+</div>
+<!-- Shipping Address Card -->
+<div class="bg-surface-container-lowest p-lg rounded-xl border border-[#BDA494] shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-title-lg text-title-lg text-primary">Alamat Pengiriman</h3>
+<a class="text-sm text-secondary hover:text-primary transition-colors underline underline-offset-2" href="#">Ubah</a>
+</div>
+<div class="text-on-surface font-body-base text-body-base">
+<p class="font-body-bold text-body-bold mb-1">Nadia Prameswari</p>
+<p class="text-on-surface-variant">Jl. Kemang Timur No. 24,<br/>Apartemen Tower B Unit 12,<br/>Jakarta Selatan</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low full-width py-section-desktop border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop max-w-[1200px] mx-auto w-full gap-lg">
+<div>
+<div class="font-display-lg text-display-lg text-primary mb-md">ITS FAISHA™</div>
+<p class="text-sm text-on-surface-variant">© 2024 ITS FAISHA™. All rights reserved.</p>
+</div>
+<div class="flex gap-lg flex-wrap">
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-secondary transition-colors" href="#">Newsletter</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-secondary transition-colors" href="#">Instagram</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-secondary transition-colors" href="#">Pinterest</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy</a>
+</div>
+</div>
+</footer>
+</body></html>

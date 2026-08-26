@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ITS FAISHA(TM) - Rekomendasi Ritual</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#7f7478",
+                        "on-primary-container": "#d1b6c1",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#402b28",
+                        "surface-container": "#F7F1EE",
+                        "outline-variant": "#d0c3c7",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#ffe2de",
+                        "primary-fixed": "#f8dbe6",
+                        "on-surface": "#291714",
+                        "success-botanical": "#3D6852",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-surface-variant": "#4d4448",
+                        "surface-tint": "#6e5962",
+                        "on-secondary-fixed": "#2d131b",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "background": "#fff8f7",
+                        "surface-bright": "#fff8f7",
+                        "surface": "#fff8f7",
+                        "tertiary": "#443327",
+                        "surface-container-low": "#fff0ee",
+                        "tertiary-fixed": "#f9ddcc",
+                        "on-tertiary-container": "#d3b9a8",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-tertiary-fixed": "#27180e",
+                        "on-primary-fixed-variant": "#55414a",
+                        "warning-honey": "#B8860B",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#f5d2cd",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#27171f",
+                        "secondary-container": "#ffd1da",
+                        "primary": "#433139",
+                        "inverse-on-surface": "#ffedea",
+                        "error": "#ba1a1a",
+                        "primary-container": "#5b4750",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "secondary-fixed": "#ffd9e0",
+                        "inverse-primary": "#dbbfca",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "info-slate": "#4A6984",
+                        "tertiary-container": "#5c493c",
+                        "on-background": "#291714",
+                        "on-primary": "#ffffff",
+                        "error-earthy": "#9E3B3B",
+                        "surface-container-highest": "#fedbd6",
+                        "surface-variant": "#fedbd6",
+                        "secondary": "#78555d",
+                        "warm-ivory": "#FAF3EE",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "on-secondary-container": "#7b575f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "2xl": "48px",
+                        "gutter": "24px",
+                        "md": "16px",
+                        "3xl": "64px",
+                        "section-mobile": "56px",
+                        "margin-desktop": "40px",
+                        "sm": "8px",
+                        "xl": "32px",
+                        "section-desktop": "100px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-base min-h-screen flex flex-col">
+<!-- JSON Component: TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-md dark:bg-surface/85 border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-desktop w-full max-w-[1200px] mx-auto h-[80px]">
+<a class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-inverse-primary hover:opacity-80 transition-opacity" href="#">
+                ITS FAISHA(TM)
+            </a>
+<nav class="hidden md:flex items-center gap-xl">
+<a class="font-label-caps text-label-caps text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Beranda</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Journey</a>
+<a class="font-label-caps text-label-caps text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors duration-300" href="#">Ritual</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Shop</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Tentang</a>
+</nav>
+<div class="hidden md:flex items-center">
+<span class="inline-flex items-center justify-center px-4 py-2 bg-[#F2E9E5] text-primary font-label-caps text-label-caps rounded-full border border-outline-variant/50">
+                    THE NURTURER
+                </span>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow pt-[120px] pb-section-desktop px-margin-desktop w-full max-w-[1200px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Sticky Side Navigation (Desktop) -->
+<aside class="hidden md:block md:col-span-3">
+<nav class="sticky top-[120px] pr-lg border-r border-outline-variant/30 flex flex-col gap-md">
+<a class="text-on-surface-variant hover:text-primary font-body-base transition-colors" href="#ringkasan">Ringkasan</a>
+<a class="text-on-surface-variant hover:text-primary font-body-base transition-colors" href="#archetype">Archetype</a>
+<a class="text-on-surface-variant hover:text-primary font-body-base transition-colors" href="#scent">Scent Profile</a>
+<a class="text-on-surface-variant hover:text-primary font-body-base transition-colors" href="#crystal">Crystal Trinity</a>
+<a class="text-primary font-body-bold border-r-2 border-primary -mr-[1px] pr-md" href="#ritual">Ritual</a>
+<a class="text-on-surface-variant hover:text-primary font-body-base transition-colors" href="#produk">Produk</a>
+<a class="text-on-surface-variant hover:text-primary font-body-base transition-colors" href="#mengapa">Mengapa</a>
+</nav>
+</aside>
+<!-- Main Content Column -->
+<div class="md:col-span-9 w-full max-w-[880px]">
+<!-- Saved State Chip -->
+<div class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface-container-low border border-outline-variant/30 rounded-full mb-lg animate-fade-in-up">
+<span class="material-symbols-outlined text-[16px] text-success-botanical" data-icon="check_circle" data-weight="fill">check_circle</span>
+<span class="font-label-sm text-label-sm text-primary">Ritual tersimpan di akunmu</span>
+</div>
+<!-- Section Header -->
+<h1 class="font-headline-lg text-headline-lg text-primary mb-xl">Rekomendasi Ritual Personal</h1>
+<!-- Featured Ritual Card -->
+<div class="rounded-xl overflow-hidden border border-outline-variant/50 bg-warm-ivory mb-2xl">
+<!-- Featured Image -->
+<div class="w-full h-[300px] md:h-[400px] bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBim-P6XusgVsqwRHmQkdqmxu2NRMUGD_ne_Oym7FKTn6zq6rNt8nP6Cia0ZwCeeOOMPR92KGHgt66tiYJPIzmxJDlgWzny7p1SM63VJOkf0rp8sRgvkoaJcIfutjpiKHStLk8hDQagCSvs_x89mNgQMrZ5_Dci_Qy3-xew46cw98BY81j6iHnM-cV9IUgC3s99JayDQ4N8ii4COGxYx0n03j5fQrOBIJhORBlA4AL6jmp02x4DDGWjaox9CkUN5WCG4bpgB_TLpSc')"></div>
+<div class="p-lg md:p-xl">
+<h2 class="font-headline-md text-headline-md text-primary mb-lg">Ritual Malam 15 Menit untuk The Nurturer</h2>
+<!-- Timeline -->
+<div class="relative pl-6 md:pl-8 border-l border-outline-variant/40 space-y-xl my-xl">
+<!-- Step 1 -->
+<div class="relative">
+<div class="absolute -left-[31px] md:-left-[39px] top-1 w-[14px] h-[14px] rounded-full bg-surface border-2 border-primary flex items-center justify-center">
+<div class="w-[6px] h-[6px] rounded-full bg-primary"></div>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">1. Redupkan lampu &amp; nyalakan lilin</h3>
+<p class="font-label-caps text-label-caps text-outline">1 MNT</p>
+</div>
+<!-- Step 2 -->
+<div class="relative">
+<div class="absolute -left-[31px] md:-left-[39px] top-1 w-[14px] h-[14px] rounded-full bg-surface border-2 border-primary flex items-center justify-center">
+<div class="w-[6px] h-[6px] rounded-full bg-primary"></div>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">2. Semprotkan pillow mist</h3>
+<p class="font-label-caps text-label-caps text-outline">1 MNT</p>
+</div>
+<!-- Step 3 -->
+<div class="relative">
+<div class="absolute -left-[31px] md:-left-[39px] top-1 w-[14px] h-[14px] rounded-full bg-surface border-2 border-primary flex items-center justify-center">
+<div class="w-[6px] h-[6px] rounded-full bg-primary"></div>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">3. Jurnal 3 baris: apa yang kamu beri hari ini &amp; apa yang kamu butuhkan</h3>
+<p class="font-label-caps text-label-caps text-outline">8 MNT</p>
+</div>
+<!-- Step 4 -->
+<div class="relative">
+<div class="absolute -left-[31px] md:-left-[39px] top-1 w-[14px] h-[14px] rounded-full bg-surface border-2 border-primary flex items-center justify-center">
+<div class="w-[6px] h-[6px] rounded-full bg-primary"></div>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">4. Tarik napas 4-7-8 sebanyak 5 siklus</h3>
+<p class="font-label-caps text-label-caps text-outline">5 MNT</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Explanation Block -->
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-xl mb-3xl">
+<h3 class="font-title-lg text-title-lg text-primary mb-md">Kenapa ritual ini untukmu</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Sebagai The Nurturer, energi emosionalmu cenderung mudah habis karena secara alami kamu mengutamakan orang lain. Ritual malam 15 menit ini dirancang khusus untuk memutus siklus tersebut, memberikan ruang diri yang aman, dan mengisi kembali apa yang telah kamu berikan sepanjang hari tanpa rasa bersalah.
+                    </p>
+</div>
+<!-- Supporting Products -->
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-sm">Produk pendukung (opsional)</h3>
+<p class="font-body-base text-body-base text-outline mb-lg">Ritual ini tetap bermakna tanpa produk apa pun.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Product 1 -->
+<div class="flex items-center gap-md p-md border border-outline-variant/40 rounded-lg hover:border-primary transition-colors bg-surface">
+<div class="w-20 h-20 rounded-md overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="A beautifully crafted, minimalist scented candle in a frosted glass jar resting on a tactile warm ivory ceramic saucer. The candle sits on a light oak wooden table bathed in soft, diffused morning light coming from a nearby window. The aesthetic is serene, premium, and restorative, reflecting a modern wellness sanctuary with subtle deep plum accents in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpjYP29SJIp8HEWx6q1AY-8eUbXiWttIf0Ohd09y8BrV-ruCiyA_SZfXSgi-uXLlwBm6SPfa01nRcTmPfwROr-jaB_0_tBqt8TQE7fKXDbJzyXFBKggL723q8phgsW2jsHGbgI9TjWHboEu3s1E8WqwVBfGZf5Juet8LpE9KaA4p0rm8W5wH7TX6nmrCiv1g9ru1jH52dhUBoDkIsJenIXu4_SHdtHMiwru_eqyFRvbAkawTBO0epDYoV06ffxQ6BVjgKnItE7Zxs"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-title-md text-title-md text-primary">Tranquil Night Candle</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Calming lavender &amp; vetiver</p>
+</div>
+<button class="shrink-0 h-10 px-4 rounded border border-outline-variant text-primary font-label-caps text-label-caps hover:bg-surface-container-low transition-colors">
+                                Tambah
+                            </button>
+</div>
+<!-- Product 2 -->
+<div class="flex items-center gap-md p-md border border-outline-variant/40 rounded-lg hover:border-primary transition-colors bg-surface">
+<div class="w-20 h-20 rounded-md overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="A sleek, dark amber glass apothecary bottle with a matte black spray nozzle containing pillow mist, standing elegantly on a pristine linen cloth. The setting features a soft focus background of a neatly made bed with warm ivory sheets and a hint of deep soul plum colored pillows. The lighting is low and calming, perfect for an evening wind-down ritual." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu0Ze1ekV6hZR8Fldwpxgih4p1bwaq4tecq5qJpuADoQEZP5YCExfgu--476gJcMGii97TURX5eZz5YJx_zvhunbGjY0CQgTXBQ-IAOG_V7AdfIouta9dMx1nx4i0Lo7kVXkNQMYeGyeRijMZftWQLqsmtyMU5_wrpmBWOQzIfJE5B0uzFe7IJ5-JCY3c3iDmB230dBOA5OTnYBX4UiOK2dM6gclR_227ynR1rw_p3dBJxHC14EUVbBfWtjFjWT0MrggJQM_C8wcw"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-title-md text-title-md text-primary">Lavender Dream Pillow Mist</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Deep sleep essential</p>
+</div>
+<button class="shrink-0 h-10 px-4 rounded border border-outline-variant text-primary font-label-caps text-label-caps hover:bg-surface-container-low transition-colors">
+                                Tambah
+                            </button>
+</div>
+<!-- Product 3 -->
+<div class="flex items-center gap-md p-md border border-outline-variant/40 rounded-lg hover:border-primary transition-colors bg-surface">
+<div class="w-20 h-20 rounded-md overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="A tactile, premium linen-bound journal in a warm champagne taupe color, lying open flat on a smooth wooden desk. Beside it rests an elegant, minimalist gold and black fountain pen. The scene is illuminated by a warm, localized desk lamp, casting gentle shadows that highlight the texture of the thick, high-quality paper, evoking a sense of quiet reflection and intimate self-discovery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9iOIwFnIGIyN0XOWUX5-WXNWhaBEK5gpEEhDeKtkb6u4MAzqlr4PYiCZFUoZHCUh2-QPgyDPitgPLXsp61qtr6jKb_JwsY1KIVRYw5hURZkZo3KkWQ8itzKHT7tlhzZr6LCZWnsw2y_CWbUQ2LEvcxpakt2erKQwNh91PsciTmoRrZ2lDEcMvW-eTtrs2r9_aKP6p3ec7m9QaU77ejfRqBOZJ3oNWY2xhlbRfQMTqEVAIA39AyQ25rnfbLLha45AJzwHvqcLnYYo"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-title-md text-title-md text-primary">Evening Reflection Journal</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Guided prompts</p>
+</div>
+<button class="shrink-0 h-10 px-4 rounded border border-outline-variant text-primary font-label-caps text-label-caps hover:bg-surface-container-low transition-colors">
+                                Tambah
+                            </button>
+</div>
+<!-- Product 4 (Disabled) -->
+<div class="flex items-center gap-md p-md border border-outline-variant/20 rounded-lg bg-surface/50 opacity-60 grayscale">
+<div class="w-20 h-20 rounded-md overflow-hidden shrink-0 bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-outline" data-icon="spa">spa</span>
+</div>
+<div class="flex-grow">
+<h4 class="font-title-md text-title-md text-primary">Soul Ritual Blend</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Segera Hadir</p>
+</div>
+<button class="shrink-0 h-10 px-4 rounded border border-outline-variant/50 text-outline font-label-caps text-label-caps cursor-not-allowed" disabled="">
+                                Tambah
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- JSON Component: Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-high w-full py-section-desktop border-t bg-surface-container-low">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-[1200px] mx-auto">
+<div class="md:col-span-4 flex flex-col items-start gap-md">
+<span class="font-headline-md text-headline-md text-primary">
+                    ITS FAISHA(TM)
+                </span>
+<p class="font-body-base text-body-base text-on-surface-variant mt-sm">
+                    A digital sanctuary for self-discovery and ritual.
+                </p>
+</div>
+<div class="md:col-span-8 flex flex-col md:flex-row justify-end gap-xl md:gap-3xl mt-xl md:mt-0">
+<nav class="flex flex-col gap-sm">
+<a class="font-body-base text-body-base text-on-surface-variant hover:underline transition-all active:scale-[0.99]" href="#">Journal</a>
+<a class="font-body-base text-body-base text-primary font-bold hover:underline transition-all active:scale-[0.99]" href="#">Ritual</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:underline transition-all active:scale-[0.99]" href="#">Shop</a>
+</nav>
+<nav class="flex flex-col gap-sm">
+<a class="font-body-base text-body-base text-on-surface-variant hover:underline transition-all active:scale-[0.99]" href="#">FAQ</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:underline transition-all active:scale-[0.99]" href="#">Privacy Policy</a>
+</nav>
+</div>
+<div class="md:col-span-12 mt-3xl pt-xl border-t border-outline-variant/30 text-center md:text-left">
+<p class="font-body-base text-body-base text-on-surface-variant text-sm">
+                    © 2024 ITS FAISHA(TM). All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>

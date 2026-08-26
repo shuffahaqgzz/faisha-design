@@ -1,0 +1,6 @@
+Header: <header class="sticky top-0 z-50 bg-[#FAF3EE]/85 backdrop-blur-md border-b border-[#BDA494]/20 h-20 px-8 flex items-center justify-between">
+Wordmark KIRI: <span class="font-serif text-2xl tracking-wider text-[#47312E]">ITS FAISHA™</span>
+Nav TENGAH: <nav class="hidden md:flex gap-8 uppercase text-xs tracking-widest text-[#5B4750]"> link urut: Beranda, Shop, Rituals, The Journey, Journal
+KANAN: <div class="flex items-center gap-4"> [icon Profile] [icon Cart] — profile KIRI, cart KANAN (OD-2). TANPA tombol teks Shop Now/Begin Assessment (OD-1).
+CTA primer: class="h-12 bg-[#5B4750] text-[#FAF3EE] px-6 font-medium text-sm flex items-center justify-center" — tidak ada CTA tanpa background.
+Footer: <footer class="bg-[#F7F1EE] text-[#47312E] py-16 px-8 border-t border-[#BDA494]/20"> 4 kolom (Shop, Sanctuary, Bantuan, Legal) + baris brand & copyright.

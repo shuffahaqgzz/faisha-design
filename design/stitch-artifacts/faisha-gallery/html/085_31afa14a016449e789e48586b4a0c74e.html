@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daftar Community - ITS FAISHA™</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#ffe2de",
+                        "surface-container-highest": "#fedbd6",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#ffd1da",
+                        "on-background": "#291714",
+                        "outline": "#7f7478",
+                        "secondary-fixed": "#ffd9e0",
+                        "primary-container": "#5b4750",
+                        "tertiary": "#443327",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#291714",
+                        "surface": "#fff8f7",
+                        "surface-dim": "#f5d2cd",
+                        "inverse-surface": "#402b28",
+                        "on-primary-fixed": "#27171f",
+                        "surface-variant": "#fedbd6",
+                        "primary": "#433139",
+                        "inverse-on-surface": "#ffedea",
+                        "surface-container": "#ffe9e6",
+                        "on-secondary-fixed": "#2d131b",
+                        "warning-honey": "#B8860B",
+                        "outline-variant": "#d0c3c7",
+                        "background": "#fff8f7",
+                        "on-primary-fixed-variant": "#55414a",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "success-botanical": "#3D6852",
+                        "tertiary-container": "#5c493c",
+                        "on-tertiary-container": "#d3b9a8",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#fff0ee",
+                        "surface-tint": "#6e5962",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#4d4448",
+                        "info-slate": "#4A6984",
+                        "primary-fixed": "#f8dbe6",
+                        "error": "#ba1a1a",
+                        "secondary": "#78555d",
+                        "on-primary-container": "#d1b6c1",
+                        "on-secondary-container": "#7b575f",
+                        "on-error": "#ffffff",
+                        "warm-ivory": "#FAF3EE",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "surface-bright": "#fff8f7",
+                        "error-earthy": "#9E3B3B",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-tertiary-fixed": "#27180e",
+                        "tertiary-fixed": "#f9ddcc",
+                        "inverse-primary": "#dbbfca",
+                        "champagne-taupe": "#BDA494",
+                        "deep-soul-plum": "#433139"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "unit": "4px",
+                        "md": "16px",
+                        "section-desktop": "100px",
+                        "xs": "4px",
+                        "3xl": "64px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "16px",
+                        "2xl": "48px",
+                        "gutter": "24px",
+                        "section-mobile": "56px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.warm-ivory'); color: theme('colors.on-background'); }
+        .shadow-soft { box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04); }
+        .border-hairline { border: 1px solid theme('colors.champagne-taupe'); }
+        .input-focus-border:focus { border-color: theme('colors.deep-soul-plum'); outline: none; box-shadow: none; }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+<!-- TopNavBar (Shared Component) -->
+<header class="sticky top-0 w-full z-50 bg-surface/85 backdrop-blur-md border-b border-outline-variant/30">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto h-20">
+<div class="font-headline-md text-headline-md text-primary tracking-tight">
+                ITS FAISHA™
+            </div>
+<!-- Desktop Nav -->
+<ul class="hidden md:flex gap-lg items-center font-label-caps text-label-caps">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer duration-300 ease-in-out" href="#">Beranda</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer duration-300 ease-in-out" href="#">Journey</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer duration-300 ease-in-out" href="#">Ritual</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer duration-300 ease-in-out" href="#">Shop</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer duration-300 ease-in-out" href="#">Journal</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer duration-300 ease-in-out" href="#">Tentang</a></li>
+</ul>
+<div class="hidden md:block">
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-lg py-md rounded-full hover:opacity-80 transition-opacity">
+                    Join
+                </button>
+</div>
+<!-- Mobile Menu Icon (Placeholder logic) -->
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+</div>
+</nav>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop py-section-mobile md:py-section-desktop flex flex-col gap-3xl">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-xl md:gap-3xl items-center">
+<div class="md:col-span-7 order-2 md:order-1 flex flex-col gap-md">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary">
+                    Bergabung dengan Beautiful Soul Community
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Ruang aman untuk berbagi perjalanan ritual - tanpa judgment, tanpa performa.
+                </p>
+</div>
+<div class="md:col-span-5 order-1 md:order-2">
+<div class="rounded-xl overflow-hidden shadow-soft border-hairline aspect-[4/3] relative">
+<img alt="Beautiful Soul Community Gathering" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlQ8oUnagS2acpGerG97DZjtBiwWBfb-l82F3u7NmJ0PMs_JjDW51YC5UxynUGxj3IInULaJe1xkiB4Dc7ax4lyPLyeh_uCsG7mwCBtB8pb95N1YHkSWLoANEykpMS2lizXjhRPEgg6E7H_Eqiv9Kb87cSxTKtjCaAaFYux7OSODvQddOMrVtAJ-kNcRZAdWrRGHKZ2eYdu5pfbZZecjp_uY4_akNRuwABYhNEYbVhL-dvQJdbLGR6fnT2XdurnNq4RPKUnEHg5jg"/>
+</div>
+</div>
+</section>
+<!-- Eligibility & Guidelines Grid (Bento/Asymmetric feel) -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-xl md:gap-gutter">
+<!-- Eligibility Card -->
+<div class="bg-surface-container-lowest rounded-xl p-xl shadow-soft border-hairline flex flex-col gap-lg">
+<h2 class="font-headline-md text-headline-md text-primary">
+                    Ruang ini untuk kamu yang:
+                </h2>
+<ul class="flex flex-col gap-md">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-success-botanical mt-1">check_circle</span>
+<span class="font-body-base text-body-base text-on-surface">Ingin berbagi dengan tulus</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-success-botanical mt-1">check_circle</span>
+<span class="font-body-base text-body-base text-on-surface">Menghargai cerita orang lain</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-success-botanical mt-1">check_circle</span>
+<span class="font-body-base text-body-base text-on-surface">Menjaga privasi anggota</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-success-botanical mt-1">check_circle</span>
+<span class="font-body-base text-body-base text-on-surface">Setuju ruang ini bukan pengganti terapi profesional</span>
+</li>
+</ul>
+</div>
+<!-- Guidelines Summary Card -->
+<div class="bg-surface-container rounded-xl p-xl shadow-soft flex flex-col justify-between gap-lg">
+<div class="flex flex-col gap-lg">
+<div class="flex items-center gap-sm text-primary">
+<span class="material-symbols-outlined">menu_book</span>
+<h3 class="font-title-lg text-title-lg">Panduan Komunitas</h3>
+</div>
+<ol class="list-decimal pl-5 font-body-base text-body-base text-on-surface flex flex-col gap-sm">
+<li>Hormati Perjalanan Masing-masing</li>
+<li>Jaga Kerahasiaan Bersama</li>
+<li>Hindari Memberi Nasihat Tanpa Diminta</li>
+<li>Berkomunikasi dengan Welas Asih</li>
+</ol>
+</div>
+<a class="font-label-lg text-label-lg text-primary underline hover:opacity-80 transition-opacity self-start" href="#">
+                    Baca Panduan Lengkap
+                </a>
+</div>
+</section>
+<!-- Registration Form Section -->
+<section class="max-w-3xl mx-auto w-full bg-surface-container-lowest rounded-xl p-xl md:p-3xl shadow-soft border-hairline flex flex-col gap-2xl">
+<div class="text-center flex flex-col gap-sm">
+<h2 class="font-headline-lg text-headline-lg text-primary">Mulai Langkahmu</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">Kami menantikan kehadiranmu di komunitas ini.</p>
+</div>
+<form class="flex flex-col gap-xl">
+<!-- Inputs -->
+<div class="flex flex-col gap-lg">
+<div class="flex flex-col gap-xs">
+<label class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider" for="name">Nama panggilan</label>
+<input class="w-full h-12 px-md bg-white border-hairline rounded-lg font-body-base text-body-base text-on-surface input-focus-border transition-colors" id="name" name="name" type="text" value="Nadia"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider" for="email">Email</label>
+<input class="w-full h-12 px-md bg-white border-hairline rounded-lg font-body-base text-body-base text-on-surface input-focus-border transition-colors" id="email" name="email" placeholder="contoh@email.com" type="email"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider" for="story">Ceritakan sedikit tentang perjalananmu</label>
+<textarea class="w-full p-md bg-white border-hairline rounded-lg font-body-base text-body-base text-on-surface input-focus-border transition-colors resize-none" id="story" name="story" rows="4"></textarea>
+</div>
+</div>
+<!-- Acceptance Checkboxes -->
+<div class="flex flex-col gap-md pt-md border-t border-outline-variant/30">
+<label class="flex items-start gap-md cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-champagne-taupe text-primary focus:ring-primary focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface group-hover:text-primary transition-colors">
+                            Saya membaca &amp; menyetujui Panduan Komunitas
+                        </span>
+</label>
+<label class="flex items-start gap-md cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-champagne-taupe text-primary focus:ring-primary focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface group-hover:text-primary transition-colors">
+                            Saya memahami ini ruang peer-support, bukan layanan profesional
+                        </span>
+</label>
+</div>
+<!-- Submit Button (Disabled State) -->
+<div class="pt-md">
+<button class="w-full h-12 flex items-center justify-center rounded-lg font-label-lg text-label-lg bg-surface-variant text-on-surface-variant/50 cursor-not-allowed border border-outline-variant/30 transition-all" disabled="" type="button">
+                        Kirim Pendaftaran
+                    </button>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant mt-sm">Harap setujui persyaratan di atas untuk melanjutkan.</p>
+</div>
+</form>
+<!-- Hidden Success State Preview (Mental Reference as requested) -->
+<!-- Removing 'hidden' class to show in output, but normally hidden -->
+<div class="hidden mt-lg p-lg bg-[#F2E9E5] border border-champagne-taupe rounded-lg flex items-center gap-md">
+<span class="material-symbols-outlined text-success-botanical">mark_email_read</span>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary">Selamat datang</span>
+<span class="font-body-base text-body-base text-on-surface">Cek email untuk langkah berikutnya.</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-low w-full py-2xl mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center gap-lg px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto">
+<div class="font-headline-md text-headline-md text-primary">
+                ITS FAISHA™
+            </div>
+<ul class="flex flex-wrap justify-center gap-md md:gap-lg font-body-base text-body-base text-on-surface-variant/80">
+<li><a class="hover:text-primary transition-colors duration-300" href="#">FAQ</a></li>
+<li><a class="hover:text-primary transition-colors duration-300" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors duration-300" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary transition-colors duration-300" href="#">Shipping &amp; Returns</a></li>
+</ul>
+<div class="font-body-base text-body-base text-on-surface-variant/80 text-center md:text-right text-sm">
+                © 2024 ITS FAISHA™. All rights reserved.<br/>Crafted for Restorative Wellness.
+            </div>
+</div>
+</footer>
+</body></html>

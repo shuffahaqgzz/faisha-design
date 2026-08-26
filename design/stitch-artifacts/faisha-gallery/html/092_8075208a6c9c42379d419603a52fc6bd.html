@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin - Detail Hasil Assessment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#483200",
+                      "surface-dim": "#dfd9d4",
+                      "error-container": "#ffdad6",
+                      "secondary": "#6f5a4d",
+                      "primary-fixed-dim": "#dbbfca",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#5d4200",
+                      "on-tertiary-container": "#ecb43f",
+                      "surface-container-highest": "#e8e1dc",
+                      "surface-variant": "#e8e1dc",
+                      "primary-container": "#5b4750",
+                      "secondary-container": "#f6dac9",
+                      "surface-container-low": "#f9f2ed",
+                      "on-surface": "#1e1b18",
+                      "tertiary-fixed-dim": "#f7bd48",
+                      "surface-container-lowest": "#ffffff",
+                      "background": "#fff8f3",
+                      "tertiary-fixed": "#ffdea6",
+                      "primary": "#433139",
+                      "inverse-surface": "#33302d",
+                      "surface-container-high": "#eee7e2",
+                      "secondary-fixed-dim": "#dcc1b1",
+                      "on-error": "#ffffff",
+                      "on-primary-fixed": "#27171f",
+                      "secondary-fixed": "#f9ddcc",
+                      "on-secondary-fixed": "#27180e",
+                      "inverse-on-surface": "#f6efea",
+                      "outline": "#7f7478",
+                      "data-surface": "#FFFFFF",
+                      "tertiary-container": "#654700",
+                      "text-espresso": "#291714",
+                      "surface-container": "#f3ede8",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed-variant": "#55414a",
+                      "on-primary-container": "#d1b6c1",
+                      "surface-tint": "#6e5962",
+                      "on-surface-variant": "#4d4448",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed": "#f8dbe6",
+                      "surface-bright": "#fff8f3",
+                      "error": "#ba1a1a",
+                      "inverse-primary": "#dbbfca",
+                      "surface": "#fff8f3",
+                      "on-secondary-fixed-variant": "#564336",
+                      "on-background": "#1e1b18",
+                      "on-secondary-container": "#735e51",
+                      "outline-variant": "#d0c3c7",
+                      "on-primary": "#ffffff",
+                      "border-subtle": "#BDA494",
+                      "on-tertiary-fixed": "#271900",
+                      "amber-honey": "#B8860B"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "unit": "4px",
+                      "gutter": "16px",
+                      "margin-desktop": "32px",
+                      "container-padding": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "body-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-base": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "title-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "title-lg": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "18px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-base": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.06em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "14px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "22px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body { background-color: #FAF3EE; } /* Warm Ivory fallback */
+        .card-shadow { box-shadow: 0 8px 24px rgba(91, 71, 80, 0.08); }
+        .glass-panel { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        .data-card { background-color: white; border: 1px solid #BDA494; border-radius: 0.125rem; }
+    </style>
+</head>
+<body class="bg-surface font-body-base text-on-surface antialiased min-h-screen">
+<!-- TopNavBar -->
+<nav aria-label="Top Navigation" class="fixed top-0 w-full z-50 flex justify-between items-center px-container-padding h-16 bg-primary dark:bg-primary shadow-sm">
+<div class="flex items-center gap-4">
+<span class="font-headline-md text-headline-md font-bold text-on-primary">ITS FAISHA Admin</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2">
+<span class="text-on-primary text-body-sm hidden md:block">Admin: Rani - Support Lead</span>
+<div aria-label="Rani Support Lead Profile" class="w-8 h-8 rounded-full bg-primary-container border border-on-primary overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-sm" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+</div>
+</div>
+</nav>
+<!-- SideNavBar -->
+<aside aria-label="Side Navigation" class="fixed left-0 top-0 h-full flex flex-col py-margin-desktop bg-surface-bright dark:bg-surface-bright border-r border-outline-variant docked h-screen left-0 w-[260px] pt-24 hidden md:flex z-40">
+<nav class="flex flex-col gap-1 px-4 flex-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-all duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                Dashboard
+            </a>
+<a aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded text-primary font-bold border-l-4 border-primary bg-surface-container-high transition-all duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="assessment" style="font-variation-settings: 'FILL' 1;">assessment</span>
+                Hasil Assessment
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-all duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+                Pesanan
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-all duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+                Produk
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-all duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+                Anggota
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-all duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Pengaturan
+            </a>
+</nav>
+<div class="px-4 mt-auto">
+<div class="border-t border-outline-variant pt-4 flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-all duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+                    Support
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-all duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                    Sign Out
+                </a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="pt-24 md:pl-[260px] min-h-screen flex flex-col pb-16">
+<div class="px-container-padding max-w-[1440px] mx-auto w-full flex-1">
+<!-- Page Header Anchor -->
+<header class="mb-gutter md:mb-margin-desktop flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 mb-2 text-on-surface-variant font-body-sm text-body-sm">
+<a class="hover:text-primary underline" href="#">Hasil Assessment</a>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span>FAI-RES-8841</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-1">Hasil FAI-RES-8841</h1>
+<p class="font-body-base text-body-base text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                        Diambil 8 Mar 2026
+                    </p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center px-3 py-1 bg-primary text-on-primary font-label-caps text-label-caps rounded">
+<span class="material-symbols-outlined text-[16px] mr-1">psychology</span>
+                        THE NURTURER
+                    </span>
+<span class="inline-flex items-center px-3 py-1 bg-amber-honey/10 text-amber-honey border border-amber-honey/20 font-label-caps text-label-caps rounded">
+<span class="material-symbols-outlined text-[16px] mr-1">warning</span>
+                        Konten fallback dipakai untuk 1 rekomendasi
+                    </span>
+</div>
+</header>
+<!-- Complaint Banner -->
+<section class="mb-gutter md:mb-margin-desktop data-card !bg-amber-honey/5 !border-amber-honey/30 p-4 md:p-6 flex flex-col md:flex-row items-start md:items-center gap-4 justify-between">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-honey mt-0.5" style="font-variation-settings: 'FILL' 1;">flag</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Ditandai: pengguna melaporkan hasil tidak sesuai - 10 Mar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Review required by support team.</p>
+</div>
+</div>
+<div class="w-full md:w-auto flex items-center gap-3">
+<input aria-label="Internal Note Input" class="form-input w-full md:w-64 border-border-subtle focus:border-primary focus:ring-1 focus:ring-primary rounded px-3 py-2 font-body-sm text-body-sm bg-white" placeholder="Tambah catatan internal..." type="text"/>
+<button class="shrink-0 bg-primary hover:bg-primary/90 text-on-primary px-4 py-2 rounded font-label-caps text-label-caps transition-colors shadow-sm">
+                        Tandai Selesai
+                    </button>
+</div>
+</section>
+<!-- Data Grid / Bento Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter md:gap-container-padding mb-gutter md:mb-margin-desktop">
+<!-- Card: Ringkasan -->
+<div class="md:col-span-4 data-card p-6 flex flex-col">
+<h2 class="font-title-md text-title-md text-primary mb-4 border-b border-border-subtle pb-2 flex items-center gap-2">
+<span class="material-symbols-outlined">description</span>
+                        Ringkasan
+                    </h2>
+<ul class="space-y-4 flex-1">
+<li>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">Archetype</p>
+<p class="font-body-base text-body-base text-on-surface font-semibold">THE NURTURER</p>
+</li>
+<li>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">Profil Aroma</p>
+<p class="font-body-base text-body-base text-on-surface">Warm Amber</p>
+</li>
+<li>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">Ritual</p>
+<p class="font-body-base text-body-base text-on-surface">Ritual Malam 15 Menit</p>
+</li>
+</ul>
+</div>
+<!-- Card: Status Akun -->
+<div class="md:col-span-4 data-card p-6 flex flex-col">
+<h2 class="font-title-md text-title-md text-primary mb-4 border-b border-border-subtle pb-2 flex items-center gap-2">
+<span class="material-symbols-outlined">manage_accounts</span>
+                        Status Akun
+                    </h2>
+<ul class="space-y-4 flex-1">
+<li class="flex justify-between items-center">
+<p class="font-label-caps text-label-caps text-on-surface-variant">Email</p>
+<p class="font-body-base text-body-base text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-green-700 text-sm">check_circle</span>
+                                Terverifikasi
+                            </p>
+</li>
+<li class="flex justify-between items-center">
+<p class="font-label-caps text-label-caps text-on-surface-variant">Hasil</p>
+<p class="font-body-base text-body-base text-on-surface">Tersimpan</p>
+</li>
+<li class="flex justify-between items-center">
+<p class="font-label-caps text-label-caps text-on-surface-variant">Tautan Dibagikan</p>
+<p class="font-body-base text-body-base text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">share</span>
+                                Ya
+                            </p>
+</li>
+</ul>
+</div>
+<!-- Card: Riwayat Akses -->
+<div class="md:col-span-4 data-card p-6 flex flex-col">
+<h2 class="font-title-md text-title-md text-primary mb-4 border-b border-border-subtle pb-2 flex items-center gap-2">
+<span class="material-symbols-outlined">history</span>
+                        Riwayat Akses
+                    </h2>
+<div class="relative pl-4 flex-1">
+<!-- Timeline Line -->
+<div class="absolute left-1.5 top-2 bottom-0 w-px bg-border-subtle"></div>
+<div class="mb-4 relative">
+<div class="absolute -left-[19px] top-1 w-3 h-3 rounded-full bg-primary border-2 border-white"></div>
+<p class="font-label-caps text-label-caps text-primary">8 Mar 2026</p>
+<p class="font-body-sm text-body-sm text-on-surface">Hasil dibuat</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[19px] top-1 w-3 h-3 rounded-full bg-outline-variant border-2 border-white"></div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">9 Mar 2026</p>
+<p class="font-body-sm text-body-sm text-on-surface">Dilihat oleh pengguna</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Secure Panel (Locked) -->
+<section class="data-card relative overflow-hidden h-[300px] flex items-center justify-center">
+<!-- Blurred background simulation -->
+<div aria-hidden="true" class="absolute inset-0 flex flex-col p-6 filter blur-md opacity-40 select-none">
+<div class="w-1/2 h-4 bg-outline-variant mb-4 rounded"></div>
+<div class="w-3/4 h-4 bg-outline-variant mb-2 rounded"></div>
+<div class="w-full h-4 bg-outline-variant mb-2 rounded"></div>
+<div class="w-2/3 h-4 bg-outline-variant mb-6 rounded"></div>
+<div class="w-1/3 h-4 bg-outline-variant mb-4 rounded"></div>
+</div>
+<!-- Lock Overlay -->
+<div class="z-10 flex flex-col items-center text-center max-w-sm px-6 py-8 glass-panel rounded-lg shadow-sm border border-border-subtle">
+<span class="material-symbols-outlined text-4xl text-primary mb-3" style="font-variation-settings: 'FILL' 1;">lock</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Jawaban mentah pertanyaan - akses dibatasi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Informasi sensitif pengguna memerlukan otorisasi tingkat lanjut untuk dilihat.</p>
+<button class="bg-transparent border border-primary text-primary hover:bg-primary hover:text-on-primary px-6 py-2 rounded font-label-caps text-label-caps transition-colors">
+                        Minta akses via persetujuan Owner
+                    </button>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-4 px-container-padding flex justify-between items-center ml-[260px] w-[calc(100%-260px)] bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant fixed bottom-0 z-40">
+<div class="text-on-surface-variant dark:text-on-surface-variant font-body-sm text-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+            Setiap akses tercatat dengan aktor &amp; waktu. All access is logged for audit purposes. © 2024 ITS FAISHA.
+        </div>
+<div class="flex gap-4">
+<a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-primary transition-opacity font-body-sm text-body-sm" href="#">Security Policy</a>
+<a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-primary transition-opacity font-body-sm text-body-sm" href="#">Audit Logs</a>
+<a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-primary transition-opacity font-body-sm text-body-sm" href="#">Support</a>
+</div>
+</footer>
+</body></html>

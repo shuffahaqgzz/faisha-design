@@ -1,0 +1,8 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-094 ADMIN/ORDERDETAIL; Page "Admin — Detail Pesanan & Unlock"; route /admin/orders/[id].
+Chrome: admin console sidebar/topbar + akun Rani - Support Lead; no storefront navbar/footer.
+Sections: admin filters/table or detail, operational status, audited action.
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render halaman dalam keadaan aktif dan terisi untuk customer Nadia Prameswari. Tampilkan affordance interaktif yang mengindikasikan kesiapan transisi ke state lain: paid, pending, unlock-success, unlock-failure, refund.
+Registry Rule: Manual recovery requires actor, reason and timestamp.
+Governance: mask email without asterisks; no raw answers; audited actor/reason/timestamp.

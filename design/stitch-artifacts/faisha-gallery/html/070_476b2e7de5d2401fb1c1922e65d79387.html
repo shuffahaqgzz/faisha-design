@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gabungkan Akun - ITS FAISHA(TM)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#443327",
+                        "on-primary-fixed": "#27171f",
+                        "primary": "#433139",
+                        "inverse-surface": "#402b28",
+                        "on-primary-container": "#d1b6c1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#291714",
+                        "tertiary-fixed": "#f9ddcc",
+                        "inverse-primary": "#dbbfca",
+                        "secondary-container": "#ffd1da",
+                        "tertiary-container": "#5c493c",
+                        "secondary": "#78555d",
+                        "error-container": "#ffdad6",
+                        "surface": "#fff8f7",
+                        "on-secondary-container": "#7b575f",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "surface-container": "#F7F1EE",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#291714",
+                        "surface-dim": "#f5d2cd",
+                        "inverse-on-surface": "#ffedea",
+                        "surface-variant": "#fedbd6",
+                        "secondary-fixed": "#ffd9e0",
+                        "outline-variant": "#d0c3c7",
+                        "on-tertiary-container": "#d3b9a8",
+                        "primary-fixed": "#f8dbe6",
+                        "surface-bright": "#fff8f7",
+                        "on-secondary-fixed": "#2d131b",
+                        "error-earthy": "#9E3B3B",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#fedbd6",
+                        "on-tertiary-fixed": "#27180e",
+                        "warning-honey": "#B8860B",
+                        "primary-container": "#5b4750",
+                        "on-error": "#ffffff",
+                        "warm-ivory": "#FAF3EE",
+                        "info-slate": "#4A6984",
+                        "surface-container-high": "#ffe2de",
+                        "surface-container-low": "#fff0ee",
+                        "background": "#fff8f7",
+                        "on-primary": "#ffffff",
+                        "outline": "#7f7478",
+                        "surface-tint": "#F2E9E5",
+                        "success-botanical": "#3D6852",
+                        "on-primary-fixed-variant": "#55414a",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-surface-variant": "#4d4448"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "margin-desktop": "40px",
+                        "2xl": "48px",
+                        "xs": "4px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "margin-mobile": "16px",
+                        "sm": "8px",
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "3xl": "64px",
+                        "section-mobile": "56px",
+                        "section-desktop": "100px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-shadow {
+            box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04);
+        }
+        .hairline-border {
+            border: 1px solid #BDA494; /* Champagne Taupe */
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface min-h-screen flex flex-col items-center justify-center p-margin-mobile md:p-margin-desktop antialiased">
+<!-- Top Brand Wordmark -->
+<header class="mb-xl text-center">
+<h1 class="font-label-caps text-label-caps text-primary tracking-widest uppercase">ITS FAISHA(TM)</h1>
+</header>
+<!-- Center Card -->
+<main class="w-full max-w-[480px] bg-surface-container-lowest rounded-xl soft-shadow p-lg md:p-2xl flex flex-col items-center text-center">
+<!-- Illustration -->
+<div class="w-32 h-32 mb-lg rounded-full overflow-hidden flex items-center justify-center bg-surface-tint">
+<img alt="Two overlapping minimal circles symbolizing the merging of two accounts, rendered in soft watercolor plum and taupe tones on a warm ivory background." class="w-full h-full object-cover mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYVYEemLYh-44OOV08AYEiZkZa1X7upBCWZwNR6ARfV-_cXF8I7acMbLQNiwjmXPN3yCT84TXnXMFIaz14BmXTeHBnDJ1Qx6iserlPID0dAC_VYo6Uwr-aHERMfL_kqCL7cr5B0Nrti2HgvDF4IP-QDPr0jBoweNdLWdbw_z7uf5PZ8KnuUwTjeXuVIeBQeO3gfqgT4n45AKrLDSCDiojTELeV9IhbPfIZocQOlNGoZCYsj-0ycOaQYHrY1t21KCE0kVQAcueNyyc"/>
+</div>
+<!-- Header Content -->
+<h2 class="font-headline-lg text-headline-lg text-primary mb-md">Kami Menemukan Dua Akun</h2>
+<p class="font-body-base text-body-base text-on-surface-variant mb-xl px-sm">
+            Email <span class="font-body-bold text-primary">nadia@email.com</span> terdaftar dengan dua metode: kata sandi dan Google. Gabungkan agar hasil assessment, pesanan, dan ritualmu menyatu.
+        </p>
+<!-- Account Recap -->
+<div class="w-full flex flex-col gap-sm mb-xl">
+<!-- Akun A -->
+<div class="hairline-border rounded-lg p-md flex items-start text-left bg-surface-container-lowest">
+<span class="material-symbols-outlined text-outline mr-sm mt-xs" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+<div>
+<h3 class="font-title-md text-title-md text-primary mb-xs">Akun Kata Sandi</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Dibuat 12 Jan 2026 • 1 hasil assessment</p>
+</div>
+</div>
+<!-- Akun B -->
+<div class="hairline-border rounded-lg p-md flex items-start text-left bg-surface-container-lowest">
+<span class="material-symbols-outlined text-outline mr-sm mt-xs" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+<div>
+<h3 class="font-title-md text-title-md text-primary mb-xs">Akun Google</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Dibuat 3 Mar 2026 • 2 pesanan</p>
+</div>
+</div>
+</div>
+<!-- Verification Section -->
+<div class="w-full text-left mb-xl">
+<label class="block font-title-md text-title-md text-primary mb-sm" for="verification-code">Verifikasi kepemilikan dulu</label>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-md">Masukkan 6 digit kode yang kami kirimkan ke email Anda.</p>
+<div class="flex justify-between gap-sm mb-sm">
+<input aria-label="Digit 1" autofocus="" class="w-12 h-12 text-center text-title-lg font-title-lg bg-surface-container-lowest hairline-border rounded-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors text-primary" maxlength="1" type="text"/>
+<input aria-label="Digit 2" class="w-12 h-12 text-center text-title-lg font-title-lg bg-surface-container-lowest hairline-border rounded-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors text-primary" maxlength="1" type="text"/>
+<input aria-label="Digit 3" class="w-12 h-12 text-center text-title-lg font-title-lg bg-surface-container-lowest hairline-border rounded-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors text-primary" maxlength="1" type="text"/>
+<input aria-label="Digit 4" class="w-12 h-12 text-center text-title-lg font-title-lg bg-surface-container-lowest hairline-border rounded-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors text-primary" maxlength="1" type="text"/>
+<input aria-label="Digit 5" class="w-12 h-12 text-center text-title-lg font-title-lg bg-surface-container-lowest hairline-border rounded-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors text-primary" maxlength="1" type="text"/>
+<input aria-label="Digit 6" class="w-12 h-12 text-center text-title-lg font-title-lg bg-surface-container-lowest hairline-border rounded-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors text-primary" maxlength="1" type="text"/>
+</div>
+<button class="font-label-sm text-label-sm text-primary underline hover:text-primary-container transition-colors" type="button">Kirim ulang kode</button>
+</div>
+<!-- Primary CTA -->
+<button class="w-full bg-primary text-warm-ivory font-body-bold text-body-bold h-12 rounded flex items-center justify-center hover:bg-primary-container transition-colors mb-md" type="button">
+            Gabungkan Akun
+        </button>
+<!-- Safety Note -->
+<div class="flex items-center gap-xs text-on-surface-variant justify-center mb-xl">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<p class="font-label-sm text-label-sm">Penggabungan hanya setelah verifikasi kepemilikan - tidak ada data yang hilang.</p>
+</div>
+<!-- Support Link -->
+<a class="font-label-sm text-label-sm text-primary underline hover:text-primary-container transition-colors" href="#">Bukan akunmu? Hubungi dukungan</a>
+</main>
+<!-- Footer Links -->
+<footer class="mt-xl flex gap-lg text-center font-label-sm text-label-sm text-tertiary">
+<a class="hover:text-primary transition-colors" href="#">Privasi</a>
+<a class="hover:text-primary transition-colors" href="#">Syarat</a>
+<a class="hover:text-primary transition-colors" href="#">Bantuan</a>
+</footer>
+<script>
+        // Simple script to auto-advance focus on input fields
+        const inputs = document.querySelectorAll('input[type="text"]');
+        inputs.forEach((input, index) => {
+            input.addEventListener('input', () => {
+                if (input.value.length === 1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            });
+            input.addEventListener('keydown', (e) => {
+                if (e.key === 'Backspace' && input.value === '' && index > 0) {
+                    inputs[index - 1].focus();
+                }
+            });
+        });
+    </script>
+</body></html>

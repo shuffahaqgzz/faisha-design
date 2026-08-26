@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lanjutkan Assessment - ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "success-botanical": "#3D6852",
+                        "surface-container": "#F7F1EE",
+                        "primary": "#433139",
+                        "on-secondary": "#ffffff",
+                        "background": "#fff8f7",
+                        "on-tertiary-container": "#d3b9a8",
+                        "primary-fixed": "#f8dbe6",
+                        "surface-bright": "#fff8f7",
+                        "on-background": "#291714",
+                        "on-primary-fixed": "#27171f",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#ffe2de",
+                        "on-primary-fixed-variant": "#55414a",
+                        "tertiary": "#443327",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-tertiary-fixed": "#27180e",
+                        "on-secondary-fixed": "#2d131b",
+                        "secondary": "#78555d",
+                        "surface-tint": "#F2E9E5",
+                        "on-secondary-container": "#7b575f",
+                        "error": "#ba1a1a",
+                        "on-surface": "#291714",
+                        "secondary-fixed": "#ffd9e0",
+                        "inverse-primary": "#dbbfca",
+                        "warm-ivory": "#FAF3EE",
+                        "secondary-container": "#ffd1da",
+                        "surface": "#fff8f7",
+                        "inverse-on-surface": "#ffedea",
+                        "surface-variant": "#fedbd6",
+                        "outline": "#7f7478",
+                        "warning-honey": "#B8860B",
+                        "tertiary-fixed": "#f9ddcc",
+                        "info-slate": "#4A6984",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#5c493c",
+                        "on-surface-variant": "#4d4448",
+                        "on-primary-container": "#d1b6c1",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "error-earthy": "#9E3B3B",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "surface-container-highest": "#fedbd6",
+                        "primary-container": "#5b4750",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#f5d2cd",
+                        "inverse-surface": "#402b28",
+                        "surface-container-low": "#fff0ee",
+                        "outline-variant": "#d0c3c7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "2xl": "48px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "margin-desktop": "40px",
+                        "3xl": "64px",
+                        "section-desktop": "100px",
+                        "section-mobile": "56px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #FAF3EE; /* warm-ivory */
+            color: #291714; /* on-surface */
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col items-center">
+<!-- Global Progress Bar -->
+<div class="w-full h-1 bg-surface-variant fixed top-0 left-0 z-50">
+<div class="h-full bg-primary" style="width: 57%;"></div>
+</div>
+<!-- Top Navigation / Header -->
+<header class="w-full bg-surface/85 backdrop-blur-md dark:bg-surface-dim/85 border-b border-outline-variant/30 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-[1200px] mx-auto z-40">
+<div class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight">
+            ITS FAISHA™
+        </div>
+<a class="text-on-surface-variant hover:text-primary font-label-caps text-label-caps transition-colors duration-200" href="#">
+            Keluar tanpa kehilangan jawaban
+        </a>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-[720px] px-margin-mobile md:px-margin-desktop py-section-mobile md:py-section-desktop flex flex-col items-center justify-center space-y-xl">
+<!-- Main Card: Resume Found -->
+<article class="w-full bg-white rounded-xl shadow-sm border border-outline-variant/20 p-8 md:p-12 flex flex-col items-center text-center space-y-lg relative overflow-hidden">
+<!-- Illustration -->
+<div class="w-32 h-32 mb-sm">
+<img alt="Illustration of a restorative ritual" class="w-full h-full object-contain opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEBR7BvebjKcWZ7ZzHVMoQJahgGx9ESZnxVK5Ubu7HHaQbSsVtfAhkVpDA7Wc7k0XcWEIZ8AlhMbjW9oCKdthzO7OFXocC6BQJi-9uUdCroSDVM6N8alKO5hcku1xXA13vYtDC9JqGK_nzK7oTQBbo0_Wz7nQ4x3LuCdHYFks7tWHvcgEezzTaeXmlnf_w9vCWGIe9ynk4mPahkI7DoEpG0ryyobqUGieTC-x2i7vCnCCxZeO9_-2v53pFGmED1oCDJVnay7FnmLQ"/>
+</div>
+<!-- Header -->
+<div class="space-y-sm">
+<h1 class="font-headline-lg text-headline-lg text-primary">Selamat Datang Kembali</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mx-auto">
+                    Kami menemukan assessment yang belum selesai. Jawabanmu sampai Pertanyaan 4 dari 7 masih tersimpan.
+                </p>
+</div>
+<!-- Session Recap & Progress -->
+<div class="w-full max-w-sm bg-surface-tint rounded-lg p-md border border-outline-variant/30 space-y-md">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<span>Terakhir dijawab: 2 hari lalu</span>
+<span class="font-semibold text-primary">Pertanyaan 4 (Energi)</span>
+</div>
+<div class="space-y-xs">
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-1000 ease-in-out" style="width: 57%;"></div>
+</div>
+<div class="text-right font-label-sm text-label-sm text-on-surface-variant">4 / 7 Selesai</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="w-full flex flex-col items-center space-y-md pt-md">
+<button class="w-full md:w-auto min-w-[280px] bg-primary text-on-primary font-body-bold text-body-bold h-[48px] px-lg rounded transition-opacity duration-300 hover:opacity-90 active:scale-[0.98]">
+                    Lanjutkan dari Pertanyaan 4
+                </button>
+<div class="text-center space-y-1">
+<a class="inline-block font-body-base text-body-base text-secondary hover:text-primary underline decoration-secondary/30 underline-offset-4 transition-colors" href="#">
+                        Mulai dari awal
+                    </a>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+                        *Menjawab ulang akan mengganti jawaban sebelumnya
+                    </p>
+</div>
+</div>
+</article>
+<!-- Edge Cases / Secondary Information -->
+<section class="w-full max-w-md mx-auto space-y-sm opacity-60 hover:opacity-100 transition-opacity duration-300">
+<!-- Simulated states for design review context -->
+<div class="bg-surface-container rounded p-sm text-center border border-dashed border-outline-variant/40">
+<span class="font-label-caps text-label-caps text-outline block mb-1">State: Expired</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Sesi lama (lebih dari 30 hari) sudah tidak berlaku - mulai baru untuk hasil yang akurat.</p>
+</div>
+<div class="bg-surface-container rounded p-sm text-center border border-dashed border-outline-variant/40">
+<span class="font-label-caps text-label-caps text-outline block mb-1">State: No Session</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Belum ada assessment tersimpan - mulai dari Pertanyaan 1.</p>
+</div>
+</section>
+</main>
+</body></html>

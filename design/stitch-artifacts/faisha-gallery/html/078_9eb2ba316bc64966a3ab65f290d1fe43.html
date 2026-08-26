@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wishlist-ku - ITS FAISHA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "warm-ivory": "#FAF3EE",
+                        "inverse-primary": "#dbbfca",
+                        "on-tertiary-container": "#d3b9a8",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#ffe2de",
+                        "surface-container": "#ffe9e6",
+                        "primary-fixed": "#f8dbe6",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#7b575f",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#6e5962",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "primary": "#433139",
+                        "outline": "#7f7478",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "warning-honey": "#B8860B",
+                        "on-primary-fixed": "#27171f",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#f9ddcc",
+                        "secondary": "#78555d",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "surface-dim": "#f5d2cd",
+                        "success-botanical": "#3D6852",
+                        "inverse-surface": "#402b28",
+                        "tertiary-container": "#5c493c",
+                        "secondary-fixed": "#ffd9e0",
+                        "surface-bright": "#fff8f7",
+                        "surface-container-highest": "#fedbd6",
+                        "on-background": "#291714",
+                        "on-primary-container": "#d1b6c1",
+                        "surface-container-low": "#fff0ee",
+                        "on-tertiary-fixed": "#27180e",
+                        "on-secondary-fixed": "#2d131b",
+                        "info-slate": "#4A6984",
+                        "outline-variant": "#d0c3c7",
+                        "inverse-on-surface": "#ffedea",
+                        "on-primary-fixed-variant": "#55414a",
+                        "surface": "#fff8f7",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#4d4448",
+                        "surface-variant": "#fedbd6",
+                        "secondary-container": "#ffd1da",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "on-surface": "#291714",
+                        "error-earthy": "#9E3B3B",
+                        "primary-container": "#5b4750",
+                        "tertiary": "#443327",
+                        "background": "#fff8f7",
+                        "primary-fixed-dim": "#dbbfca",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "2xl": "48px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "section-mobile": "56px",
+                        "xs": "4px",
+                        "section-desktop": "100px",
+                        "unit": "4px",
+                        "lg": "24px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px",
+                        "3xl": "64px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { background-color: #FAF3EE; } /* warm-ivory fallback */
+        .glass-card { background: rgba(255, 255, 255, 0.4); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.2); }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-background font-body-base antialiased flex overflow-hidden h-screen">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col h-full py-xl space-y-md docked h-screen left-0 w-64 border-r border-on-tertiary-container/20 dark:border-outline-variant bg-warm-ivory dark:bg-surface-container flex-shrink-0 z-20">
+<div class="px-lg mb-xl">
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-on-primary-container">ITS FAISHA</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-1">Soulful Sanctuary</p>
+</div>
+<nav class="flex-1 overflow-y-auto">
+<ul class="space-y-sm">
+<li>
+<a class="flex items-center gap-md text-on-surface-variant dark:text-on-surface-variant/70 pl-4 py-2 hover:text-primary dark:hover:text-inverse-primary transition-colors hover:bg-surface-container-high/50 dark:hover:bg-surface-container-highest/20 font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">home</span>
+<span>Beranda</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md text-on-surface-variant dark:text-on-surface-variant/70 pl-4 py-2 hover:text-primary dark:hover:text-inverse-primary transition-colors hover:bg-surface-container-high/50 dark:hover:bg-surface-container-highest/20 font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">analytics</span>
+<span>Hasil Saya</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md text-on-surface-variant dark:text-on-surface-variant/70 pl-4 py-2 hover:text-primary dark:hover:text-inverse-primary transition-colors hover:bg-surface-container-high/50 dark:hover:bg-surface-container-highest/20 font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">self_care</span>
+<span>Ritual Saya</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md text-on-surface-variant dark:text-on-surface-variant/70 pl-4 py-2 hover:text-primary dark:hover:text-inverse-primary transition-colors hover:bg-surface-container-high/50 dark:hover:bg-surface-container-highest/20 font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">edit_note</span>
+<span>Jurnal</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md text-on-surface-variant dark:text-on-surface-variant/70 pl-4 py-2 hover:text-primary dark:hover:text-inverse-primary transition-colors hover:bg-surface-container-high/50 dark:hover:bg-surface-container-highest/20 font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+<span>Pesanan</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md text-primary dark:text-inverse-primary font-bold border-l-4 border-primary dark:border-inverse-primary pl-4 py-2 transition-all font-label-caps text-label-caps bg-surface-container-high/20" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>Daftar Keinginan</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md text-on-surface-variant dark:text-on-surface-variant/70 pl-4 py-2 hover:text-primary dark:hover:text-inverse-primary transition-colors hover:bg-surface-container-high/50 dark:hover:bg-surface-container-highest/20 font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">military_tech</span>
+<span>Hadiah</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md text-on-surface-variant dark:text-on-surface-variant/70 pl-4 py-2 hover:text-primary dark:hover:text-inverse-primary transition-colors hover:bg-surface-container-high/50 dark:hover:bg-surface-container-highest/20 font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+<span>Pengaturan</span>
+</a>
+</li>
+</ul>
+</nav>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col h-screen overflow-hidden relative w-full">
+<!-- TopNavBar -->
+<header class="flex justify-end items-center h-16 px-margin-desktop w-full docked full-width top-0 sticky bg-warm-ivory/85 dark:bg-surface-container/85 backdrop-blur-md z-30">
+<div class="flex items-center gap-lg">
+<button class="text-primary dark:text-inverse-primary hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-primary dark:text-inverse-primary hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">spa</span>
+</button>
+<div class="flex items-center gap-sm pl-md border-l border-on-tertiary-container/30 ml-sm cursor-pointer hover:opacity-80 transition-opacity">
+<img class="w-8 h-8 rounded-full object-cover bg-tertiary-fixed-dim" data-alt="A small circular profile avatar for a user named Nadia, clean minimalist style, soft warm colors, high quality digital portrait in a premium wellness app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrZ1b5i1hn_HNXNVaz7QA9bH6B3I8WF3Mrat5T8SxqLW8Xh-NTGXX2OsoBqEbAVpxRiZPpoRlkdcPmRYHLSKNd_-WR-OhC7go5pXRD2KNM_e6GdMrFnPITqhbPyTU5dYhol_5aZPyrbrhmr6ecHgP59ZKOkBNNUHoc95hts53x0q0HU38fAocQvhEtaLy8Rljq3-DCEvM77f5tpbyQPYx9-Oh7TlDNgXlNMBnFJ3DfCY1AY0cJcdU619batzy_9dkxz5faCRAyEFE"/>
+<span class="font-label-lg text-label-lg text-primary dark:text-inverse-primary">Nadia</span>
+</div>
+</div>
+</header>
+<!-- Canvas -->
+<main class="flex-1 overflow-y-auto px-margin-mobile md:px-margin-desktop py-xl pb-section-desktop">
+<div class="max-w-[1200px] mx-auto w-full">
+<header class="mb-2xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-xs">Wishlist-ku</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">4 produk</p>
+</header>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-lg mb-2xl">
+<!-- Card 1 -->
+<article class="flex flex-col group h-full">
+<div class="relative w-full pt-[100%] rounded-xl overflow-hidden mb-md bg-surface-container-high/30">
+<img alt="Cashmere Embrace Candle" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AEtjO1UWNouW6VhpN-ptWhevyp9BBVFt9xICdaoCd0xslbvyuiENdytRbFAfBajb0oJnTHTK-MmnuLpNDPe8o5baiMngK9HJrgHOl9_U_bpSGyLTs8y_239wws7Cnnp_ItRjtSuxgjXvsR6wNWV4bJVniDYaT5WPWyA9_DrWWvmamREzKzuKUtfPdtd7nOjXg2yB0B6ESFC8KktUbaCQPpXIyPR3CpTv1XZrXKL821Tfpr5Wh2kowMUd3kHMsO8"/>
+<button class="absolute top-sm right-sm w-10 h-10 rounded-full bg-warm-ivory/80 backdrop-blur flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="flex-1 flex flex-col">
+<p class="font-label-sm text-label-sm text-on-surface-variant/70 mb-xs uppercase tracking-widest">Disimpan 5 Mar</p>
+<h3 class="font-title-md text-title-md text-primary mb-xs leading-snug">Cashmere Embrace Candle</h3>
+<p class="font-body-lg text-body-lg text-on-surface mb-md">Rp 219.000</p>
+<div class="mt-auto pt-sm">
+<button class="w-full h-12 bg-primary text-on-primary font-label-lg text-label-lg rounded transition-colors hover:bg-primary-container">
+                                    Tambah ke Keranjang
+                                </button>
+</div>
+</div>
+</article>
+<!-- Card 2: Out of Stock -->
+<article class="flex flex-col group h-full opacity-80">
+<div class="relative w-full pt-[100%] rounded-xl overflow-hidden mb-md bg-surface-container-high/30 grayscale-[20%]">
+<img alt="Amber Glow Diffuser" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AEtjO1WNjd5S2rHUI7wUs_mLBU7eGfIUyTLkiPtVord4mzimymQNeYzTwLh8RCEcOdPuWgVd1IjeumhGyrHPMl5DMLLp__A85HSDAjh6QSoxtJuNTvvyUmmw2eo-ZTUBI8EMcSJtikFpj_FM5OZbesfw6bGAesI2VqofNmH1Em2rZbL4rQQSI4NmmKCGlbb3wsj95sWAgQ4MZCs8aYvEsyFnMkt7wWl1frQlSnj3yhZ22k5Bj10YbMto94CQ7Ms"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+<div class="absolute top-sm left-sm bg-surface-variant text-on-surface-variant font-label-sm text-label-sm px-3 py-1 rounded-full uppercase tracking-wider backdrop-blur-md bg-opacity-80">
+                                Stok Habis
+                            </div>
+<button class="absolute top-sm right-sm w-10 h-10 rounded-full bg-warm-ivory/80 backdrop-blur flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="flex-1 flex flex-col">
+<p class="font-label-sm text-label-sm text-on-surface-variant/70 mb-xs uppercase tracking-widest">Disimpan 5 Mar</p>
+<h3 class="font-title-md text-title-md text-primary mb-xs leading-snug">Amber Glow Diffuser</h3>
+<p class="font-body-lg text-body-lg text-on-surface mb-md">Rp 259.000</p>
+<div class="mt-auto pt-sm">
+<label class="flex items-center justify-between p-3 border border-[#BDA494] rounded cursor-pointer hover:bg-surface-container-high/30 transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Kabari saat tersedia</span>
+<div class="relative">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-outline-variant rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-success-botanical"></div>
+</div>
+</label>
+</div>
+</div>
+</article>
+<!-- Card 3: Price Drop -->
+<article class="flex flex-col group h-full">
+<div class="relative w-full pt-[100%] rounded-xl overflow-hidden mb-md bg-surface-container-high/30">
+<img alt="Vanilla Comfort Spray" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AEtjO1XgMJ-4lpRpzKqIaqUXxdcfMeVcsdfkl3-9i2mkSEwvoy0FdH62N2X8s-h4gRzJCGsfoe1IdWFPOcfnCQWn1ZWY5il0GB8y_E8ro1rT7YZnFX37Ov0gw3qokd8p8RH9DRQ9kFC3hZKbLgFdnErWpPRrSdty3yOzKNhevszwRi0Rk9CgZF5e-QSSiNQlMVR6dvIDlFJABdvlTeHyacDV4gwYnt8wNDVgkcZwsVP2ZvqgVW_WijetCmbT9w"/>
+<div class="absolute top-sm left-sm bg-[#F2E9E5] text-primary font-label-sm text-label-sm px-3 py-1 rounded-full uppercase tracking-wider shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">arrow_downward</span> Harga turun!
+                            </div>
+<button class="absolute top-sm right-sm w-10 h-10 rounded-full bg-warm-ivory/80 backdrop-blur flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="flex-1 flex flex-col">
+<p class="font-label-sm text-label-sm text-on-surface-variant/70 mb-xs uppercase tracking-widest">Disimpan 5 Mar</p>
+<h3 class="font-title-md text-title-md text-primary mb-xs leading-snug">Vanilla Comfort Spray</h3>
+<p class="font-body-lg text-body-lg text-on-surface mb-md flex items-center gap-sm">
+                                Rp 139.000
+                                <span class="text-on-surface-variant/60 line-through text-sm">Rp 149.000</span>
+</p>
+<div class="mt-auto pt-sm">
+<button class="w-full h-12 bg-primary text-on-primary font-label-lg text-label-lg rounded transition-colors hover:bg-primary-container">
+                                    Tambah ke Keranjang
+                                </button>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="flex flex-col group h-full">
+<div class="relative w-full pt-[100%] rounded-xl overflow-hidden mb-md bg-surface-container-high/30">
+<img alt="Evening Reflection Journal" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AEtjO1V-qpV3p8hFPNWfDyeAPxCiFRVImFpwEXFJ76jul6Qzy_RqHyffHoP_hws8PaGN0bhkPRot4fMrA-IMxT7mFFZGPjEpDyNHNVer1hBq2Xk5FGfuUlq0YxZVjG9o8yQckjm9aJ8ph92Mn_cw2cuk0cQ3Zdv58RDPbzwZO-kgRnF_sYCoPWIhijl2Mg91WIFCtHwL-XyqSpRXyBC8AmLlLPyxZegXT4ZTb-zu3XzkpJ9TvUGYtegGrwTz6A"/>
+<button class="absolute top-sm right-sm w-10 h-10 rounded-full bg-warm-ivory/80 backdrop-blur flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="flex-1 flex flex-col">
+<p class="font-label-sm text-label-sm text-on-surface-variant/70 mb-xs uppercase tracking-widest">Disimpan 5 Mar</p>
+<h3 class="font-title-md text-title-md text-primary mb-xs leading-snug">Evening Reflection Journal</h3>
+<p class="font-body-lg text-body-lg text-on-surface mb-md">Rp 159.000</p>
+<div class="mt-auto pt-sm">
+<button class="w-full h-12 border-[1.5px] border-[#BDA494] text-primary font-label-lg text-label-lg rounded transition-colors hover:bg-surface-container-high/30">
+                                    Tambah ke Keranjang
+                                </button>
+</div>
+</div>
+</article>
+</div>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant/60 mt-xl">
+<span class="material-symbols-outlined text-[14px] align-middle mr-1">info</span> Notifikasi harga &amp; stok hanya jika kamu aktifkan
+                </p>
+<!-- Empty State Example (Ghosted) -->
+<div class="mt-section-desktop border-t border-on-tertiary-container/20 pt-section-desktop opacity-50 pb-3xl">
+<div class="text-center max-w-md mx-auto">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant/50 mb-md block">heart_broken</span>
+<h3 class="font-title-md text-title-md text-on-surface-variant mb-sm">Wishlist kosong - simpan produk yang kamu suka</h3>
+<p class="font-body-base text-body-base text-on-surface-variant/70 mb-lg">Temukan ritual baru untuk melengkapi keseharianmu.</p>
+<button class="px-8 h-12 border-[1.5px] border-[#BDA494] text-primary font-label-lg text-label-lg rounded transition-colors">
+                            Jelajahi Produk
+                        </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

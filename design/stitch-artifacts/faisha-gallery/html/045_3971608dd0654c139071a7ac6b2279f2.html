@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cara Kerja &amp; Privasi Assessment - ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#fff0ee",
+                        "on-secondary-container": "#7b575f",
+                        "surface-container-high": "#ffe2de",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "on-secondary-fixed": "#2d131b",
+                        "info-slate": "#4A6984",
+                        "secondary": "#78555d",
+                        "warning-honey": "#B8860B",
+                        "tertiary": "#443327",
+                        "on-surface": "#291714",
+                        "success-botanical": "#3D6852",
+                        "surface-container": "#ffe9e6",
+                        "surface-tint": "#6e5962",
+                        "on-tertiary-container": "#d3b9a8",
+                        "outline": "#7f7478",
+                        "on-surface-variant": "#4d4448",
+                        "inverse-on-surface": "#ffedea",
+                        "inverse-surface": "#402b28",
+                        "error-earthy": "#9E3B3B",
+                        "outline-variant": "#d0c3c7",
+                        "on-primary-container": "#d1b6c1",
+                        "primary-fixed-dim": "#dbbfca",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#dbbfca",
+                        "surface-container-lowest": "#ffffff",
+                        "warm-ivory": "#FAF3EE",
+                        "secondary-container": "#ffd1da",
+                        "primary-container": "#5b4750",
+                        "surface-dim": "#f5d2cd",
+                        "tertiary-container": "#5c493c",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#fedbd6",
+                        "surface": "#fff8f7",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#27180e",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "on-primary-fixed-variant": "#55414a",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#ffd9e0",
+                        "primary": "#433139",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#fedbd6",
+                        "on-primary-fixed": "#27171f",
+                        "surface-bright": "#fff8f7",
+                        "on-error": "#ffffff",
+                        "on-background": "#291714",
+                        "background": "#fff8f7",
+                        "tertiary-fixed": "#f9ddcc",
+                        "primary-fixed": "#f8dbe6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "3xl": "64px",
+                        "sm": "8px",
+                        "section-desktop": "100px",
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "section-mobile": "56px",
+                        "margin-desktop": "40px",
+                        "2xl": "48px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }]
+                    },
+                    "boxShadow": {
+                        "soft": "0 4px 20px rgba(91, 71, 80, 0.04)"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .champagne-border { border-color: #BDA494; }
+        .bg-warm-ivory { background-color: #FAF3EE; }
+        .text-deep-plum { color: #5B4750; }
+        .bg-deep-plum { background-color: #5B4750; }
+        
+        .accordion-content {
+            transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        .accordion-content.expanded {
+            max-height: 500px; /* arbitrary large value */
+            opacity: 1;
+        }
+        .accordion-icon {
+            transition: transform 0.3s ease;
+        }
+        .accordion-button[aria-expanded="true"] .accordion-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface antialiased font-body-base min-h-screen flex flex-col">
+<!-- TopNavBar (Shared Component) -->
+<nav class="sticky top-0 w-full z-50 bg-warm-ivory/85 backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center px-margin-desktop max-w-[1200px] mx-auto h-20 transition-all duration-300">
+<a class="font-headline-md text-headline-md tracking-tight text-primary cursor-pointer hover:opacity-70 transition-opacity duration-300" href="/">
+            ITS FAISHA™
+        </a>
+<div class="hidden md:flex space-x-lg items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps cursor-pointer hover:opacity-70 transition-opacity duration-300" href="/">Beranda</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps cursor-pointer hover:opacity-70 transition-opacity duration-300" href="/journey">Journey</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps cursor-pointer hover:opacity-70 transition-opacity duration-300" href="/ritual">Ritual</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps cursor-pointer hover:opacity-70 transition-opacity duration-300" href="/shop">Shop</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps cursor-pointer hover:opacity-70 transition-opacity duration-300" href="/journal">Journal</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps cursor-pointer hover:opacity-70 transition-opacity duration-300" href="/tentang">Tentang</a>
+<!-- FAQ is conceptually closest to How it Works / Privacy -->
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-caps text-label-caps cursor-pointer hover:opacity-70 transition-opacity duration-300" href="/faq">FAQ</a>
+</div>
+<div class="flex items-center space-x-md text-primary">
+<button aria-label="Search" class="hover:opacity-70 transition-opacity duration-300 cursor-pointer">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button aria-label="Shopping Bag" class="hover:opacity-70 transition-opacity duration-300 cursor-pointer">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+<button aria-label="Profile" class="hover:opacity-70 transition-opacity duration-300 cursor-pointer">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</nav>
+<main class="flex-grow max-w-[1200px] mx-auto w-full px-margin-mobile md:px-margin-desktop py-section-mobile md:py-section-desktop">
+<!-- Hero Section -->
+<section class="mb-section-desktop text-center max-w-3xl mx-auto">
+<div class="mb-lg h-64 md:h-96 w-full rounded-lg overflow-hidden relative" data-alt="A serene and elegant editorial flat lay composition featuring a soft ivory background. In the foreground, an amber glass candle labeled 'AURORA' sits next to a small dish with essential oil and an amethyst crystal. Beside it, a beautifully textured linen-bound journal is tied with a dusty plum silk ribbon, accompanied by a gold pen and a rustic ceramic mug of tea. In the blurred background, a vase filled with dried botanicals like eucalyptus and lunaria adds organic warmth, resting on a natural oak table beside a woven basket. The lighting is soft, natural, and diffused, creating a calm, soulful, and premium restorative vibe with deep plum accents and champagne taupe highlights." style="background-image: url('https://lh3.googleusercontent.com/aida/AEtjO1W2uvmiMBcoJd3OBajBPMtPTrfOf95cFJbOeSGNjqQnfyEduZ9XxYAE3PCyyolibZUnMnuGzuU_z2RbiOOwaGgWpzbMUIHjUraYdH9jpTcIfNANJckpmaptVXpw1d58ZkKSNJTFuZSqKTF0YwGnWwoColgMvOK4k127llrE44Vxf20AEmvKqYf9Z0V3vDsg-UD6eaXzRBOSC33d94ZcPkHVTeK_tbwWePwnHVnR0LnQAJonXOiNobagzQ'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-warm-ivory/20"></div>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-plum mb-md">Cara Kerja Assessment</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Transparan dari awal: apa yang kami tanyakan, kenapa, dan bagaimana datamu diperlakukan.</p>
+</section>
+<!-- Section 1: Prosesnya -->
+<section class="mb-section-desktop">
+<h2 class="font-headline-lg text-headline-lg text-deep-plum mb-xl border-b border-outline-variant/30 pb-sm">Prosesnya</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg">
+<!-- Step 1 -->
+<div class="bg-surface-container-low p-lg rounded border border-transparent hover:border-outline-variant transition-colors shadow-soft">
+<span class="font-label-caps text-label-caps text-tertiary tracking-wider block mb-sm">LANGKAH 01</span>
+<h3 class="font-title-md text-title-md text-deep-plum mb-xs">Jawab 7 pertanyaan</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Satu per layar, sekitar 5 menit.</p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-low p-lg rounded border border-transparent hover:border-outline-variant transition-colors shadow-soft relative overflow-hidden group">
+<div class="absolute inset-0 opacity-10 transition-opacity group-hover:opacity-20" data-alt="A conceptual abstract illustration of a multi-layered pyramid in deep plum, dusty rose, and champagne taupe tones against a warm ivory background, representing levels of consciousness and personal mapping in a minimal, modern, and soulful aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida/AEtjO1V2_KkgkW-65EYZz85WmzCIOqjvicI43Eveh4K4Yusf4N7-w322UMHuX7Bw_-AZVkHLCDo1R7v7GuRNeIUu5oOBJtVqy0idaIx1CWEsMp8-ILqCR5oR9I-XN0bKLAvYTPgIqq9fpCE9HfH0Io7prV-WKKg4NdTIFho9IICIV4CcXXK1NLnUsD_hY_4vqADAXOvKVB_rU1BBa1rDtbCpbt_h-ZaPZiwW5KHVifVIAIuIBfdRRimBj41vAqA'); background-size: cover; background-position: center;"></div>
+<div class="relative z-10">
+<span class="font-label-caps text-label-caps text-tertiary tracking-wider block mb-sm">LANGKAH 02</span>
+<h3 class="font-title-md text-title-md text-deep-plum mb-xs">Kami memetakan jawabanmu</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Ke 7 lapisan: Identitas, Emosi, Pola Pikir, Energi, Perilaku, Kebutuhan, Visi.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-low p-lg rounded border border-transparent hover:border-outline-variant transition-colors shadow-soft">
+<span class="font-label-caps text-label-caps text-tertiary tracking-wider block mb-sm">LANGKAH 03</span>
+<h3 class="font-title-md text-title-md text-deep-plum mb-xs">Hasil singkat muncul langsung</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Gratis, tanpa daftar.</p>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface-container-low p-lg rounded border border-transparent hover:border-outline-variant transition-colors shadow-soft">
+<span class="font-label-caps text-label-caps text-tertiary tracking-wider block mb-sm">LANGKAH 04</span>
+<h3 class="font-title-md text-title-md text-deep-plum mb-xs">Simpan hasil</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Untuk membuka analisis lengkap &amp; rekomendasi personal.</p>
+</div>
+</div>
+</section>
+<!-- Section 2 & 3: Privasi & Data + FAQ (Accordions) -->
+<section class="mb-section-desktop max-w-3xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-deep-plum mb-xl border-b border-outline-variant/30 pb-sm">Privasi &amp; FAQ</h2>
+<div class="space-y-sm">
+<!-- Expanded Accordion -->
+<div class="border-b champagne-border pb-sm">
+<button aria-expanded="true" class="accordion-button w-full flex justify-between items-center py-md text-left focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-title-lg text-title-lg text-deep-plum">Privasi &amp; Data</span>
+<span class="material-symbols-outlined accordion-icon text-deep-plum">expand_more</span>
+</button>
+<div class="accordion-content expanded mt-sm mb-md px-sm">
+<ul class="list-disc pl-lg space-y-sm font-body-base text-body-base text-on-surface-variant marker:text-deep-plum">
+<li>Jawabanmu dipakai hanya untuk membuat profil aroma.</li>
+<li>Tidak dijual ke pihak ketiga.</li>
+<li>Kamu bisa menghapus hasil kapan saja.</li>
+<li>Hasil singkat tetap milikmu walau tidak mendaftar.</li>
+</ul>
+</div>
+</div>
+<!-- Collapsed Accordion 1 -->
+<div class="border-b champagne-border pb-sm">
+<button aria-expanded="false" class="accordion-button w-full flex justify-between items-center py-md text-left focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-title-lg text-title-lg text-deep-plum">Apa bedanya hasil singkat dan lengkap?</span>
+<span class="material-symbols-outlined accordion-icon text-deep-plum">expand_more</span>
+</button>
+<div class="accordion-content mt-sm mb-md px-sm">
+<p class="font-body-base text-body-base text-on-surface-variant">Hasil singkat memberikan gambaran umum profil Anda, sementara hasil lengkap menyertakan rekomendasi ritual spesifik dan detail mendalam mengenai ketujuh lapisan profil Anda.</p>
+</div>
+</div>
+<!-- Collapsed Accordion 2 -->
+<div class="border-b champagne-border pb-sm">
+<button aria-expanded="false" class="accordion-button w-full flex justify-between items-center py-md text-left focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-title-lg text-title-lg text-deep-plum">Apakah ini diagnosis psikologis?</span>
+<span class="material-symbols-outlined accordion-icon text-deep-plum">expand_more</span>
+</button>
+<div class="accordion-content mt-sm mb-md px-sm">
+<p class="font-body-base text-body-base text-on-surface-variant">Bukan, ini adalah alat refleksi diri melalui aroma.</p>
+</div>
+</div>
+<!-- Collapsed Accordion 3 -->
+<div class="border-b champagne-border pb-sm">
+<button aria-expanded="false" class="accordion-button w-full flex justify-between items-center py-md text-left focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-title-lg text-title-lg text-deep-plum">Bisakah mengulang assessment?</span>
+<span class="material-symbols-outlined accordion-icon text-deep-plum">expand_more</span>
+</button>
+<div class="accordion-content mt-sm mb-md px-sm">
+<p class="font-body-base text-body-base text-on-surface-variant">Tentu. Anda dapat mengulang assessment kapan saja seiring berjalannya waktu dan perubahan perjalanan pribadi Anda.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom CTA -->
+<section class="text-center py-xl">
+<button class="bg-deep-plum text-warm-ivory font-label-lg text-label-lg px-2xl py-md rounded hover:bg-tertiary transition-colors duration-300 min-h-[48px] shadow-soft">
+                Mengerti - Mulai Assessment
+            </button>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-low w-full py-section-desktop px-margin-desktop border-t border-outline-variant/50 grid grid-cols-1 md:grid-cols-4 gap-xl max-w-[1200px] mx-auto transition-all ease-in-out">
+<div class="md:col-span-1">
+<span class="font-headline-lg text-headline-lg text-primary block mb-sm">ITS FAISHA™</span>
+<p class="font-body-base text-body-base text-on-surface text-sm opacity-70">© 2024 ITS FAISHA™. All rights reserved. Crafted for restorative living.</p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-lg justify-start md:justify-end">
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-200" href="/privacy">Privacy Policy</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-200" href="/terms">Terms of Service</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-200" href="/shipping">Shipping &amp; Returns</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-200" href="/contact">Contact Us</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-200" href="/newsletter">Newsletter</a>
+</div>
+</footer>
+<script>
+        function toggleAccordion(button) {
+            const content = button.nextElementSibling;
+            const isExpanded = button.getAttribute('aria-expanded') === 'true';
+            
+            if (isExpanded) {
+                button.setAttribute('aria-expanded', 'false');
+                content.classList.remove('expanded');
+            } else {
+                button.setAttribute('aria-expanded', 'true');
+                content.classList.add('expanded');
+            }
+        }
+    </script>
+</body></html>

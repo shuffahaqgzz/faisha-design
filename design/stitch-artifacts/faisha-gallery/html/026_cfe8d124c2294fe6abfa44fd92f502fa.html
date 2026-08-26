@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Soul Ritual - ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#5c493c",
+                      "inverse-surface": "#402b28",
+                      "outline-variant": "#d0c3c7",
+                      "on-error": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed-dim": "#dbbfca",
+                      "warning-honey": "#B8860B",
+                      "on-primary-fixed": "#27171f",
+                      "on-secondary-fixed-variant": "#5e3e45",
+                      "info-slate": "#4A6984",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed-variant": "#55414a",
+                      "secondary-container": "#ffd1da",
+                      "outline": "#7f7478",
+                      "secondary-fixed-dim": "#e8bbc4",
+                      "surface-bright": "#fff8f7",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed": "#f9ddcc",
+                      "on-surface": "#291714",
+                      "success-botanical": "#3D6852",
+                      "surface-container": "#ffe9e6",
+                      "surface-container-low": "#fff0ee",
+                      "secondary-fixed": "#ffd9e0",
+                      "on-tertiary-fixed": "#27180e",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#fedbd6",
+                      "secondary": "#78555d",
+                      "surface-dim": "#f5d2cd",
+                      "on-tertiary-fixed-variant": "#564336",
+                      "surface-tint": "#6e5962",
+                      "on-secondary-container": "#7b575f",
+                      "surface-container-high": "#ffe2de",
+                      "background": "#fff8f7",
+                      "tertiary-fixed-dim": "#dcc1b1",
+                      "on-primary-container": "#d1b6c1",
+                      "on-secondary-fixed": "#2d131b",
+                      "surface-container-highest": "#fedbd6",
+                      "on-tertiary-container": "#d3b9a8",
+                      "warm-ivory": "#FAF3EE",
+                      "primary": "#433139",
+                      "error-earthy": "#9E3B3B",
+                      "primary-container": "#5b4750",
+                      "error-container": "#ffdad6",
+                      "tertiary": "#443327",
+                      "surface": "#fff8f7",
+                      "primary-fixed": "#f8dbe6",
+                      "inverse-primary": "#dbbfca",
+                      "on-background": "#291714",
+                      "inverse-on-surface": "#ffedea",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "on-surface-variant": "#4d4448"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "32px",
+                      "xs": "4px",
+                      "2xl": "48px",
+                      "section-desktop": "100px",
+                      "sm": "8px",
+                      "margin-desktop": "40px",
+                      "unit": "4px",
+                      "section-mobile": "56px",
+                      "md": "16px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "3xl": "64px",
+                      "lg": "24px"
+              },
+              "fontFamily": {
+                      "title-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-bold": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "title-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "body-base": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ]
+              },
+              "fontSize": {
+                      "title-lg": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.06em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-bold": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "38px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-base": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #FAF3EE;
+        }
+        .editorial-shadow {
+            box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04);
+        }
+        .hairline-border {
+            border-color: #BDA494;
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface antialiased flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-warm-ivory/85 backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center px-margin-desktop h-20 max-w-[1200px] mx-auto left-0 right-0">
+<nav class="hidden md:flex gap-lg font-label-caps text-label-caps tracking-widest">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 duration-300 cursor-pointer" href="#">Beranda</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 duration-300 cursor-pointer" href="#">Journey</a>
+<a class="text-primary border-b-2 border-primary pb-1 transition-all duration-300 cursor-pointer" href="#">Ritual</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 duration-300 cursor-pointer" href="#">Shop</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 duration-300 cursor-pointer" href="#">Journal</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 duration-300 cursor-pointer" href="#">Tentang</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 duration-300 cursor-pointer" href="#">FAQ</a>
+</nav>
+<div class="font-display-lg text-display-lg italic text-primary">
+            FAISHA™
+        </div>
+<div class="flex items-center">
+<button class="text-primary hover:opacity-70 transition-opacity duration-300 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</header>
+<main class="flex-grow pt-[80px]">
+<!-- Hero Section -->
+<section class="relative w-full h-[60vh] md:h-[80vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover opacity-90" src="https://lh3.googleusercontent.com/aida/AEtjO1XRK0D85bA8xdDuAN2_FabEZieVF3Vob9SaB39-w48K63-kHoJTl1gotgaT5ehjc9c5plw7n56mMsTAP_gTTRmzRqZRUSisDxSDQ6ZTGBc96kUGXAM8_6htrLmugsL1vfD-NXWQXdnH4QSesApeoCEqqDlzwcfBKtg5obiHRmvFeZYTQZ4gwBV2g7JcsVmvsqlBzq6Q--Bq1Otr-ws-Wk8pPj0TJWPIqK7pbD35l4z6kjw96hyZhw0IwR4"/>
+<div class="absolute inset-0 bg-warm-ivory/30 mix-blend-overlay"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-3xl mx-auto flex flex-col items-center gap-md bg-warm-ivory/80 backdrop-blur-sm p-xl rounded-lg editorial-shadow">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary">Soul Ritual</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Ruang untuk jiwamu — momen hening untuk kembali pada dirimu.</p>
+</div>
+</section>
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop pb-section-desktop">
+<!-- Pilih Momenmu -->
+<section class="py-section-mobile md:py-section-desktop flex flex-col items-center text-center gap-xl">
+<h2 class="font-headline-md text-headline-md text-primary">Pilih Momenmu</h2>
+<div class="flex flex-wrap justify-center gap-md w-full">
+<button class="px-lg py-md rounded-full bg-surface-container-low border hairline-border hover:border-primary-container transition-colors font-body-base text-body-base text-on-surface-variant">Pagi yang Hening</button>
+<button class="px-lg py-md rounded-full bg-surface-container-low border hairline-border hover:border-primary-container transition-colors font-body-base text-body-base text-on-surface-variant">Jeda Siang</button>
+<button class="px-lg py-md rounded-full bg-[#F2E9E5] border border-primary-container font-body-bold text-body-bold text-primary-container">Malam Refleksi</button>
+<button class="px-lg py-md rounded-full bg-surface-container-low border hairline-border hover:border-primary-container transition-colors font-body-base text-body-base text-on-surface-variant">Saat Merasa Berat</button>
+</div>
+</section>
+<!-- Prompt untuk Momen Ini -->
+<section class="pb-section-mobile md:pb-section-desktop">
+<div class="flex flex-col gap-xl">
+<div class="text-center">
+<h2 class="font-headline-md text-headline-md text-primary mb-sm">Prompt untuk Momen Ini</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">Renungkan dan catat pikiranmu.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-xl rounded-lg editorial-shadow border hairline-border flex flex-col justify-between h-full group hover:-translate-y-1 transition-transform duration-300">
+<p class="font-headline-md text-headline-md text-primary mb-2xl italic leading-snug">"Apa yang ingin kamu maafkan dari dirimu hari ini?"</p>
+<div class="flex justify-between items-center mt-auto border-t hairline-border pt-md">
+<button class="font-label-caps text-label-caps text-primary tracking-widest uppercase hover:opacity-70 transition-opacity flex items-center gap-xs">
+                                    Simpan Prompt
+                                </button>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="bookmark_border">bookmark_border</span>
+</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-xl rounded-lg editorial-shadow border hairline-border flex flex-col justify-between h-full group hover:-translate-y-1 transition-transform duration-300">
+<p class="font-headline-md text-headline-md text-primary mb-2xl italic leading-snug">"Hal kecil apa yang membuatmu tersenyum minggu ini?"</p>
+<div class="flex justify-between items-center mt-auto border-t hairline-border pt-md">
+<button class="font-label-caps text-label-caps text-primary tracking-widest uppercase hover:opacity-70 transition-opacity flex items-center gap-xs">
+                                    Simpan Prompt
+                                </button>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="bookmark_border">bookmark_border</span>
+</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-xl rounded-lg editorial-shadow border hairline-border flex flex-col justify-between h-full group hover:-translate-y-1 transition-transform duration-300">
+<p class="font-headline-md text-headline-md text-primary mb-2xl italic leading-snug">"Apa yang sedang kamu butuhkan, tapi jarang kamu beri pada dirimu sendiri?"</p>
+<div class="flex justify-between items-center mt-auto border-t hairline-border pt-md">
+<button class="font-label-caps text-label-caps text-primary tracking-widest uppercase hover:opacity-70 transition-opacity flex items-center gap-xs">
+                                    Simpan Prompt
+                                </button>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="bookmark_border">bookmark_border</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Note Band -->
+<section class="py-xl mb-section-desktop border-y hairline-border text-center">
+<p class="font-body-lg text-body-lg text-primary-container italic max-w-2xl mx-auto">
+                    Konten ritual ini bermakna dengan atau tanpa produk — mulailah dari yang kamu punya.
+                </p>
+</section>
+<!-- Teman untuk Momenmu -->
+<section class="pb-section-desktop">
+<div class="flex justify-between items-end mb-xl border-b hairline-border pb-md">
+<h2 class="font-headline-lg text-headline-lg text-primary">Teman untuk Momenmu</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-md md:gap-lg">
+<!-- Product 1 -->
+<div class="group flex flex-col gap-sm">
+<div class="aspect-square bg-surface-container-low rounded-md overflow-hidden relative mb-sm">
+<img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist, top-down product shot of a high-quality scented candle in a dark glass jar on a light ivory surface. Soft, diffused natural light creates gentle shadows. The aesthetic is clean, calming, and premium, fitting a restorative wellness brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZswDSadGhQ0QOLllSyyJpmVN4NviJlgY6U32PtKCOC5BZBNyOIstirUNBzaa7ZD66axvKPbXu2QVS_naQZxgcQPWEeXbsfxj-SLKAAlPbxLA0k4LHFeO1RLql8pAE8R6Ktj1E1nP6IS-pr1TVYUSbvUsXqrtPLzY7_yED8sAQ_M0QazkSG5-aUP1y0p_gcVNkj0A-9sPSXnpIVTd0jUpUR8LddKCiU7DRg17I_Xqid8N90Q7aWB6MQ4QiyxuKZ6GIvVpzh_X-0Do"/>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Inner Peace Candle</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Rp 199.000</p>
+<button class="mt-sm w-full h-[48px] bg-primary-container text-warm-ivory font-label-lg text-label-lg rounded-sm hover:opacity-90 transition-opacity flex justify-center items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span> Tambah
+                        </button>
+</div>
+<!-- Product 2 -->
+<div class="group flex flex-col gap-sm">
+<div class="aspect-square bg-surface-container-low rounded-md overflow-hidden relative mb-sm">
+<img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A beautiful, minimalist journal with a textured cover resting on a warm ivory desk. A sleek pen sits beside it. The lighting is soft and airy, evoking a sense of quiet reflection and premium craftsmanship in a light-mode setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyTG9JygUGd6y8rJKVkw5Wb2qdZcCcHQACo152Yodngvfwrr1BjRMUWhV0irp73A05oqJTea7af0xsIBwE-Zq9YKa_iDTFlYiDeBolf_bDKJUvGzzFdYkKQ0C92Ie19NjB9b6ClR7R-FOi27Ek1scFdMadeO9ISz63HIxpNg3a9f-RyQ5NRkrWfD7EYh0y8arGh3MHGaXiHhppTkuUONXoh4FkXVrYgxgDbZC7kPQViXAxYbiTLO9n3jvjNU3Bage78xcJOPbd5OI"/>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Soul Journal with prompts</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Rp 179.000</p>
+<button class="mt-sm w-full h-[48px] bg-primary-container text-warm-ivory font-label-lg text-label-lg rounded-sm hover:opacity-90 transition-opacity flex justify-center items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span> Tambah
+                        </button>
+</div>
+<!-- Product 3 -->
+<div class="group flex flex-col gap-sm">
+<div class="aspect-square bg-surface-container-low rounded-md overflow-hidden relative mb-sm">
+<img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A serene composition of loose leaf chamomile tea displayed in a small ceramic bowl alongside a delicate glass teacup filled with pale golden tea. Set against a soft ivory background with warm, natural sunlight casting subtle shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU0EiRTKodRNeM1TFdux5kayCuQLRos10pH1fVsAaUrDKFhtbe_oOuWCYkoEUSRASoIUL4_O8jvCqxGawPnD-GZaW8bh83Ls36kZYoBAen4iVyllobS3hTa2LjQBH9ssx6XJWtAPQR9-YgNjdWuq9DptQ2ckILv8jtFlylOUb306FSIUzHWRGOzIeJqUUxaWU-AL2mq_RMe3uJL9JcyeZ-Sc_rBTTShSoSBzMOlRs5x0h0FM2juBAbx-EbT2mGgjkctenmzOkrh1E"/>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Chamomile Comfort Tea</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Rp 109.000</p>
+<button class="mt-sm w-full h-[48px] bg-primary-container text-warm-ivory font-label-lg text-label-lg rounded-sm hover:opacity-90 transition-opacity flex justify-center items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span> Tambah
+                        </button>
+</div>
+<!-- Product 4 -->
+<div class="group flex flex-col gap-sm">
+<div class="aspect-square bg-surface-container-low rounded-md overflow-hidden relative mb-sm">
+<img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, minimalist aromatherapy roll-on bottle made of frosted glass resting on a clean, light beige surface. Small, subtle botanical elements are scattered softly in the background. The lighting is crisp, calm, and high-end." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcfv_5vSg7V-3lthXmmMJ_4p_y69n5Er47ycfJwSRIjrM2FIVtbXie-lKTjTTJoL_l6vi4GPXcAzZoqxIToWhZWimOFb2a6LD6BSDrD8jxKqnHcD5QbtdbXYVIsKtMN-wIiBZe0RY_ev0LhOsjEI4tB1OX3O_eas6AMJpy9HV2AdZGk0lwgOaZiYkE7OH9NReQreoC1Tcw8Wfgut3hn7O_0yJgreEtsD8xzrdZigf-lichPNi1bFb1FHHX6p6zSaPwzrzreFXYp9o"/>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Aromatherapy Roll-On Calm</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Rp 129.000</p>
+<button class="mt-sm w-full h-[48px] bg-primary-container text-warm-ivory font-label-lg text-label-lg rounded-sm hover:opacity-90 transition-opacity flex justify-center items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span> Tambah
+                        </button>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-warm-ivory w-full py-2xl border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-start gap-lg px-margin-desktop max-w-[1200px] mx-auto">
+<div class="flex flex-col gap-md">
+<div class="font-display-lg text-display-lg text-primary">FAISHA™</div>
+<p class="font-body-base text-body-base text-on-surface-variant">© 2024 FAISHA™. Semua Hak Dilindungi.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-lg font-body-base text-body-base">
+<a class="text-on-surface-variant hover:text-primary underline underline-offset-4 transition-all duration-200" href="#">Kebijakan Privasi</a>
+<a class="text-on-surface-variant hover:text-primary underline underline-offset-4 transition-all duration-200" href="#">Syarat &amp; Ketentuan</a>
+<a class="text-on-surface-variant hover:text-primary underline underline-offset-4 transition-all duration-200" href="#">Pengiriman</a>
+<a class="text-on-surface-variant hover:text-primary underline underline-offset-4 transition-all duration-200" href="#">Kontak</a>
+</div>
+</footer>
+</body></html>

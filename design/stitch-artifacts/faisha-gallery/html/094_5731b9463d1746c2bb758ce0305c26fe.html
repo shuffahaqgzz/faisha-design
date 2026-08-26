@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Detail Pesanan - ITS FAISHA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#fff8f7",
+                      "primary-fixed-dim": "#dbbfca",
+                      "surface-tint": "#6e5962",
+                      "success-botanical": "#3D6852",
+                      "outline-variant": "#d0c3c7",
+                      "error-container": "#ffdad6",
+                      "secondary-container": "#ffd1da",
+                      "on-background": "#291714",
+                      "surface-dim": "#f5d2cd",
+                      "surface-container": "#ffe9e6",
+                      "on-tertiary-fixed": "#27180e",
+                      "surface-variant": "#fedbd6",
+                      "on-primary-fixed-variant": "#55414a",
+                      "on-tertiary-fixed-variant": "#564336",
+                      "secondary-fixed": "#ffd9e0",
+                      "outline": "#7f7478",
+                      "primary-container": "#5b4750",
+                      "surface-container-high": "#ffe2de",
+                      "primary-fixed": "#f8dbe6",
+                      "on-tertiary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "background": "#fff8f7",
+                      "primary": "#433139",
+                      "on-secondary-fixed": "#2d131b",
+                      "secondary": "#78555d",
+                      "on-tertiary-container": "#d3b9a8",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-low": "#fff0ee",
+                      "warning-honey": "#B8860B",
+                      "tertiary": "#443327",
+                      "on-error": "#ffffff",
+                      "inverse-surface": "#402b28",
+                      "info-slate": "#4A6984",
+                      "surface-container-highest": "#fedbd6",
+                      "secondary-fixed-dim": "#e8bbc4",
+                      "inverse-on-surface": "#ffedea",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed": "#f9ddcc",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-fixed-variant": "#5e3e45",
+                      "inverse-primary": "#dbbfca",
+                      "on-surface": "#291714",
+                      "tertiary-fixed-dim": "#dcc1b1",
+                      "on-surface-variant": "#4d4448",
+                      "on-primary-fixed": "#27171f",
+                      "surface": "#fff8f7",
+                      "error-earthy": "#9E3B3B",
+                      "tertiary-container": "#5c493c",
+                      "on-primary-container": "#d1b6c1",
+                      "on-secondary-container": "#7b575f",
+                      "on-primary": "#ffffff",
+                      "warm-ivory": "#FAF3EE"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "section-desktop": "100px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "margin-desktop": "40px",
+                      "2xl": "48px",
+                      "unit": "4px",
+                      "section-mobile": "56px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "gutter": "24px",
+                      "xl": "32px",
+                      "3xl": "64px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "label-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "body-bold": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "body-base": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "title-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "title-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ]
+              },
+              "fontSize": {
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "38px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-bold": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-base": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.06em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "title-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-lg": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+          body {
+              background-color: theme('colors.warm-ivory');
+              color: theme('colors.primary');
+          }
+          .glass-panel {
+              background-color: theme('colors.surface-bright');
+              border: 1px solid theme('colors.outline-variant');
+          }
+      </style>
+</head>
+<body class="font-body-base antialiased min-h-screen flex flex-col md:flex-row">
+<!-- Side Nav -->
+<nav class="bg-surface-bright dark:bg-surface-dim fixed left-0 top-0 h-screen w-64 border-r border-outline-variant dark:border-outline flex flex-col h-full py-lg px-md hidden md:flex z-40">
+<div class="mb-xl">
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim">ITS FAISHA</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Admin Dashboard</p>
+</div>
+<ul class="space-y-sm flex-1">
+<li>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">dashboard</span>
+                    Dashboard
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">assessment</span>
+                    Hasil Assessment
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-md p-sm rounded-lg text-primary dark:text-primary-fixed-dim font-bold border-r-2 border-primary dark:border-primary-fixed-dim bg-surface-container-low font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+                    Pesanan
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">inventory_2</span>
+                    Produk
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">group</span>
+                    Anggota
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors duration-200 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+                    Pengaturan
+                </a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="flex-1 md:ml-64 flex flex-col min-h-screen">
+<!-- Top App Bar -->
+<header class="bg-surface-bright/85 dark:bg-surface-dim/85 backdrop-blur-md sticky top-0 z-50 w-full border-b border-outline-variant dark:border-outline flex justify-between items-center h-16 px-lg transition-all duration-300">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary hover:text-primary-fixed-dim cursor-pointer hidden md:block">menu</span>
+<span class="font-title-md text-title-md text-primary dark:text-primary-fixed-dim">ITS FAISHA Admin</span>
+</div>
+<div class="flex items-center gap-lg">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border border-outline-variant rounded-full text-label-sm focus:outline-none focus:border-primary w-64" placeholder="Search orders..." type="text"/>
+</div>
+<div class="flex items-center gap-sm">
+<img alt="Support Lead Rani" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKp0tcDnP_cS5ZKP15ojgvBznM2Qv23Q4F9xLIbsL-ZQ57uwLdb1VL8dBcFew6XS3Y2zi3RG7GySrKvAf0NvaSBC1x568tkaq4G5r1giDFq7oxL3OxLXS3ZtpQd4oRX0ES4A0gOfjGXzJ2zYq21qF-1k60LEmAA-inaDWYDxn685v_z1Z_pdZFSM3QCEt8uO_qiu42Xz5Gl9DKncdvW5oQYXN5vk8jbe-AlNmaGMmF78duPEj51C1Y4vhRQvcXT9Fcfn9cFiy_onI"/>
+<span class="font-label-lg text-label-lg text-primary hidden sm:inline">Rani</span>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<main class="flex-1 p-margin-mobile md:p-margin-desktop max-w-[1200px] w-full mx-auto">
+<!-- Header Section -->
+<div class="mb-xl">
+<div class="flex items-center gap-sm mb-sm text-on-surface-variant">
+<a class="font-label-sm hover:text-primary transition-colors" href="#">Pesanan</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="font-label-sm">Detail</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-md">
+<h2 class="font-headline-lg text-headline-lg text-primary">Pesanan FAI-2026-030841</h2>
+<div class="flex gap-sm">
+<span class="px-3 py-1 bg-success-botanical text-white font-label-caps text-label-caps rounded-full flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                            Lunas
+                        </span>
+<span class="px-3 py-1 bg-surface-container border border-outline-variant text-primary font-label-caps text-label-caps rounded-full flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+                            Dalam Pengiriman
+                        </span>
+</div>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg">
+<!-- Left Column: Details -->
+<div class="lg:col-span-7 space-y-lg">
+<!-- Items Card -->
+<div class="glass-panel p-lg rounded-xl">
+<h3 class="font-title-lg text-title-lg mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined">shopping_cart</span>
+                            Item Pesanan
+                        </h3>
+<div class="space-y-md">
+<!-- Item 1 -->
+<div class="flex items-center gap-md pb-md border-b border-outline-variant">
+<img alt="Calm Morning Candle" class="w-16 h-16 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwR7hL2kZZrefSt0BP1ZHq-Itfg2cpq4fXvl99m5SD4tkSAxtdDoS3ijQDMy5Le-Yz5OcvqEhYZAxDEwNjS0qUnfYjgL_wdzC_g9dh53xxHSmJ4urTcRNAAPELqpT6RQsoGEP8dGCp1kEt6jQ0XeOjrph-3XQmHu2xzk40KU1y_ze_ZIEPeQrbuYW6CljiSRp2n17okuF-MfMl2FK04GF2UOBZhiAKIIGszpyttWHrDaV6Ib77RodpZKMjoGpZ7KD1Z0LGTvS3Als"/>
+<div class="flex-1">
+<p class="font-body-bold text-body-bold">Calm Morning Candle 200g</p>
+<p class="font-label-sm text-on-surface-variant">2x</p>
+</div>
+<div class="text-right">
+<p class="font-body-bold">Rp 378.000</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center gap-md pb-md border-b border-outline-variant">
+<img alt="Lavender Dream Pillow Mist" class="w-16 h-16 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlaKbTOt2sj9H_u02gayvu8H5j8kX6QRwgNVJotYCx5x3kH8qHSlBwZlMetsujqZFtmnO0XvOtB4Gzng_jPkt630STw1yOqYeaCE_OoGP-UEaRGutigjKVoNC6fXpbjpKBtSmYUUxNZaVVUa2dR9jliCOSP5tTNvrqIcHArGL1AVZ9t4vUfoNNYFhpNK1Pz1lF6gUdRxuc_vc0yZW59AkzQezBVqt4usvEEC5NFSzA1I9OQZbxD-YMNw6oDmf4ujvCfh6vzmnzniM"/>
+<div class="flex-1">
+<p class="font-body-bold text-body-bold">Lavender Dream Pillow Mist</p>
+<p class="font-label-sm text-on-surface-variant">1x</p>
+</div>
+<div class="text-right">
+<p class="font-body-bold">Rp 149.000</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center gap-md">
+<img alt="Gratitude Journal" class="w-16 h-16 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC67clAdKxDBaq2OL7puZj2XMeEi96Zy2-knZVkbAXznqfP_VROSzS9DKPF_Hl5I_UitSAfWB8x_4ouItbqVhgK6ad3XFY-fLLa53cF7_kIDw7BJ0nbZnHRq_V3CUiGDnqLOq7v8EDH76vOfYnHARMbKQEZx_9Cmvo9jqOQqatFLSbIReuv4LswTqtntJOEyOBxrRFaO2HM3LPlyJYxW3FSTXzhskobxijkhtMv1o9jpnFam0B3zv5djEWh9xASapJzuuPPckhMaqY"/>
+<div class="flex-1">
+<p class="font-body-bold text-body-bold">Gratitude Journal</p>
+<p class="font-label-sm text-on-surface-variant">1x</p>
+</div>
+<div class="text-right">
+<p class="font-body-bold">Rp 149.000</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Shipping & Payment Row -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Shipping -->
+<div class="glass-panel p-lg rounded-xl">
+<h3 class="font-title-md text-title-md mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined">local_shipping</span>
+                                Pengiriman
+                            </h3>
+<div class="space-y-sm text-body-base">
+<p><span class="text-on-surface-variant">Kurir:</span> JNE</p>
+<p><span class="text-on-surface-variant">Resi:</span> <span class="font-label-lg text-primary">882910034551</span></p>
+<div class="pt-sm mt-sm border-t border-outline-variant">
+<p class="font-body-bold">Nadia Prameswari</p>
+<p class="text-on-surface-variant mt-xs">Jl. Kemang Timur No. 24,<br/>Jakarta Selatan 12560</p>
+</div>
+</div>
+</div>
+<!-- Payment -->
+<div class="glass-panel p-lg rounded-xl">
+<h3 class="font-title-md text-title-md mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined">payments</span>
+                                Pembayaran
+                            </h3>
+<div class="space-y-sm text-body-base">
+<p><span class="text-on-surface-variant">Metode:</span> BCA Virtual Account</p>
+<p><span class="text-on-surface-variant">Total:</span> <span class="font-headline-md text-primary">Rp 685.600</span></p>
+<div class="pt-sm mt-sm border-t border-outline-variant text-sm text-success-botanical flex items-start gap-xs">
+<span class="material-symbols-outlined text-[16px] mt-[2px]">check_circle</span>
+<span>Terbayar pada 8 Mar 2026, 14:45 WIB.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Actions -->
+<div class="lg:col-span-5 space-y-lg">
+<!-- Actions Card -->
+<div class="glass-panel p-lg rounded-xl bg-surface-container-low">
+<h3 class="font-title-lg text-title-lg mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined">admin_panel_settings</span>
+                            Tindakan
+                        </h3>
+<div class="p-md bg-surface-bright border border-outline-variant rounded-lg mb-lg">
+<h4 class="font-title-md mb-xs">Manual Recovery: Unlock Konten Ritual</h4>
+<div class="flex items-center gap-sm mb-md">
+<span class="px-2 py-1 bg-warning-honey/20 text-warning-honey font-label-caps text-label-caps rounded flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+                                    Belum terbuka
+                                </span>
+</div>
+<form class="space-y-md">
+<div>
+<label class="block font-label-sm text-on-surface-variant mb-xs">Alasan</label>
+<select class="w-full bg-white border border-outline-variant rounded p-2 text-body-base focus:border-primary focus:ring-1 focus:ring-primary h-12">
+<option selected="">Pembayaran sudah terkonfirmasi manual</option>
+<option>Kesalahan sistem</option>
+<option>Permintaan khusus pelanggan</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-on-surface-variant mb-xs">Catatan internal</label>
+<textarea class="w-full bg-white border border-outline-variant rounded p-2 text-body-base focus:border-primary focus:ring-1 focus:ring-primary" rows="2"></textarea>
+</div>
+<div>
+<label class="block font-label-sm text-on-surface-variant mb-xs">Admin</label>
+<input class="w-full bg-surface-container border border-outline-variant rounded p-2 text-body-base text-on-surface-variant cursor-not-allowed h-12" disabled="" type="text" value="Rani"/>
+</div>
+<button class="w-full h-12 bg-primary text-warm-ivory font-label-lg rounded hover:bg-primary-container transition-colors flex items-center justify-center gap-sm" type="button">
+<span class="material-symbols-outlined">key</span>
+                                    Jalankan Unlock
+                                </button>
+</form>
+</div>
+<div class="p-md border border-outline-variant border-dashed rounded-lg">
+<h4 class="font-title-md mb-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary">currency_exchange</span>
+                                Refund
+                            </h4>
+<p class="text-label-sm text-on-surface-variant mb-sm">Proses pengembalian dana jika pesanan dibatalkan.</p>
+<button class="w-full h-10 border-[1.5px] border-outline-variant text-primary font-label-lg rounded hover:bg-surface-bright transition-colors">
+                                Proses Refund
+                            </button>
+</div>
+</div>
+<!-- Audit Log -->
+<div class="glass-panel p-lg rounded-xl">
+<h3 class="font-title-md text-title-md mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined">history</span>
+                            Audit Log
+                        </h3>
+<div class="relative pl-6 border-l border-outline-variant space-y-md">
+<div class="relative">
+<span class="absolute -left-[31px] top-1 w-3 h-3 bg-primary rounded-full ring-4 ring-surface-bright"></span>
+<p class="font-body-bold">Konten di-unlock oleh Rani</p>
+<p class="text-label-sm text-on-surface-variant">11 Mar 14:02 (Alasan: Konfirmasi manual)</p>
+</div>
+<div class="relative">
+<span class="absolute -left-[31px] top-1 w-3 h-3 bg-outline-variant rounded-full ring-4 ring-surface-bright"></span>
+<p class="font-body-bold">Pesanan dikirim (JNE)</p>
+<p class="text-label-sm text-on-surface-variant">10 Mar 09:15</p>
+</div>
+<div class="relative">
+<span class="absolute -left-[31px] top-1 w-3 h-3 bg-success-botanical rounded-full ring-4 ring-surface-bright"></span>
+<p class="font-body-bold">Pembayaran diterima (Lunas)</p>
+<p class="text-label-sm text-on-surface-variant">08 Mar 14:45</p>
+</div>
+<div class="relative">
+<span class="absolute -left-[31px] top-1 w-3 h-3 bg-outline-variant rounded-full ring-4 ring-surface-bright"></span>
+<p class="font-body-bold">Pesanan dibuat oleh Sistem</p>
+<p class="text-label-sm text-on-surface-variant">08 Mar 14:32</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Success Toast (Example State) -->
+<div class="fixed bottom-lg right-lg max-w-sm w-full bg-surface-bright border border-outline-variant shadow-lg rounded-lg p-md flex items-start gap-md z-50 transform transition-transform duration-300 translate-y-0" id="toast">
+<div class="text-success-botanical mt-1">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<h4 class="font-body-bold text-primary">Berhasil</h4>
+<p class="text-label-sm text-on-surface-variant">Konten terbuka - tercatat 11 Mar 14:02 oleh Rani</p>
+</div>
+<button class="ml-auto text-on-surface-variant hover:text-primary" onclick="document.getElementById('toast').style.display='none'">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Bottom Nav (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface-bright border-t border-outline-variant z-40">
+<ul class="flex justify-around items-center h-16">
+<li>
+<a class="flex flex-col items-center p-sm text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center p-sm text-primary font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center p-sm text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center p-sm text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">settings</span>
+</a>
+</li>
+</ul>
+</nav>
+</body></html>

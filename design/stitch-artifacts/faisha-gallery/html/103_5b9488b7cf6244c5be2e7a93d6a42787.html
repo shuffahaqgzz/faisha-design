@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ITS FAISHA(TM) - Offline &amp; Maintenance States Design System</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#5b4750",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#dbbfca",
+                        "inverse-primary": "#dbbfca",
+                        "surface": "#fff8f7",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#2d131b",
+                        "warm-ivory": "#FAF3EE",
+                        "on-surface": "#291714",
+                        "inverse-on-surface": "#ffedea",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#ffd9e0",
+                        "error": "#ba1a1a",
+                        "info-slate": "#4A6984",
+                        "on-surface-variant": "#4d4448",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-tertiary-container": "#d3b9a8",
+                        "on-primary-fixed": "#27171f",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#ffd1da",
+                        "surface-variant": "#fedbd6",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "surface-tint": "#F2E9E5",
+                        "surface-container": "#ffe9e6",
+                        "tertiary-container": "#5c493c",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "inverse-surface": "#402b28",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "surface-container-highest": "#fedbd6",
+                        "secondary": "#78555d",
+                        "error-earthy": "#9E3B3B",
+                        "surface-bright": "#fff8f7",
+                        "surface-container-high": "#ffe2de",
+                        "outline": "#7f7478",
+                        "success-botanical": "#3D6852",
+                        "on-secondary-container": "#7b575f",
+                        "on-primary-container": "#d1b6c1",
+                        "primary": "#433139",
+                        "surface-container-low": "#fff0ee",
+                        "tertiary": "#443327",
+                        "on-background": "#291714",
+                        "background": "#fff8f7",
+                        "outline-variant": "#d0c3c7",
+                        "surface-dim": "#f5d2cd",
+                        "tertiary-fixed": "#f9ddcc",
+                        "primary-fixed": "#f8dbe6",
+                        "on-primary": "#ffffff",
+                        "warning-honey": "#B8860B",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#27180e",
+                        "on-primary-fixed-variant": "#55414a",
+                        "champagne-taupe": "#BDA494",
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-desktop": "100px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "3xl": "64px",
+                        "section-mobile": "56px",
+                        "2xl": "48px",
+                        "unit": "4px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "margin-desktop": "40px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.warm-ivory'); }
+        .hairline-border { border: 1px solid theme('colors.champagne-taupe'); }
+        .subtle-shadow { box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04); }
+        .focus-border:focus-within { border-color: theme('colors.primary'); }
+        .glass-header { background-color: rgba(250, 243, 238, 0.85); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="text-on-surface flex flex-col min-h-screen font-body-base">
+<!-- TopNavBar -->
+<header class="glass-header w-full top-0 sticky z-50 border-b border-outline-variant/30 flex justify-between items-center px-margin-desktop max-w-[1200px] mx-auto h-16">
+<div class="text-title-lg font-display-lg text-primary tracking-tight">ITS FAISHA(TM)</div>
+<nav class="hidden md:flex gap-lg items-center">
+<a class="text-on-surface-variant font-label-caps hover:text-primary transition-colors duration-300" href="#">Guidelines</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-caps" href="#">Patterns</a>
+<a class="text-on-surface-variant font-label-caps hover:text-primary transition-colors duration-300" href="#">Resources</a>
+</nav>
+<button class="font-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300">Feedback</button>
+</header>
+<div class="flex flex-1 max-w-[1200px] mx-auto w-full px-margin-desktop gap-gutter py-xl">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col w-64 flex-shrink-0 bg-surface-container-low p-md gap-sm rounded-xl hairline-border h-fit sticky top-24">
+<div class="mb-md px-sm">
+<h2 class="text-title-md font-title-md text-primary">Core Foundations</h2>
+<p class="text-label-sm text-on-surface-variant mt-xs">Design Tokens v1.0</p>
+</div>
+<nav class="flex flex-col gap-xs flex-1">
+<a class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-variant/50 rounded-lg transition-all text-label-lg font-label-lg group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]" data-icon="architecture">architecture</span> Foundations
+                </a>
+<a class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-variant/50 rounded-lg transition-all text-label-lg font-label-lg group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]" data-icon="title">title</span> Typography
+                </a>
+<a class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-variant/50 rounded-lg transition-all text-label-lg font-label-lg group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]" data-icon="palette">palette</span> Color Palette
+                </a>
+<a class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-variant/50 rounded-lg transition-all text-label-lg font-label-lg group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]" data-icon="auto_awesome">auto_awesome</span> Iconography
+                </a>
+<a class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-variant/50 rounded-lg transition-all text-label-lg font-label-lg group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]" data-icon="grid_view">grid_view</span> Grid System
+                </a>
+<a class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-variant/50 rounded-lg transition-all text-label-lg font-label-lg group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]" data-icon="layers">layers</span> Elevation
+                </a>
+<div class="h-px bg-outline-variant/30 my-sm"></div>
+<a class="flex items-center gap-sm px-sm py-xs text-primary font-bold bg-surface-tint rounded-lg transition-all text-label-lg font-label-lg" href="#">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="wifi_off">wifi_off</span> Offline &amp; Maint.
+                </a>
+</nav>
+<div class="mt-xl flex flex-col gap-xs">
+<a class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-variant/50 rounded-lg transition-all text-label-lg font-label-lg group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]" data-icon="menu_book">menu_book</span> Documentation
+                </a>
+<a class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-variant/50 rounded-lg transition-all text-label-lg font-label-lg group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]" data-icon="history">history</span> Changelog
+                </a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col gap-2xl">
+<div class="mb-md">
+<h1 class="text-headline-lg font-headline-lg text-primary mb-xs">Offline &amp; Maintenance States</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Panduan visual dan interaksi ketika koneksi terputus atau sistem sedang dalam perawatan.</p>
+</div>
+<!-- Bento Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-gutter">
+<!-- 1. Offline Variant -->
+<div class="bg-surface rounded-xl hairline-border subtle-shadow overflow-hidden flex flex-col h-full">
+<div class="h-48 w-full bg-surface-tint flex items-center justify-center relative border-b border-champagne-taupe/30 p-md">
+<!-- STITCH_SVG_START:ANIMATION_260 class="absolute inset-0 w-full h-full opacity-60" --><div class="absolute inset-0 w-full h-full opacity-60" id="animated-svg-ANIMATION_260" style="display:block;"><svg viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle cx="100" cy="100" fill="#5B4750" opacity="0.1" r="40">
+<animate attributename="r" dur="4s" repeatcount="indefinite" values="40;45;40"></animate>
+</circle>
+<path d="M70 120 C70 100, 85 90, 100 90 C115 90, 130 100, 130 120" fill="none" opacity="0.6" stroke="#5B4750" stroke-linecap="round" stroke-width="2"></path>
+<path d="M85 135 L115 105 M85 105 L115 135" opacity="0.8" stroke="#BDA494" stroke-linecap="round" stroke-width="3"></path>
+<path d="M50 140 Q100 130 150 140" fill="none" opacity="0.3" stroke="#5B4750" stroke-dasharray="4 2" stroke-width="1"></path>
+</svg></div><!-- STITCH_SVG_END:ANIMATION_260 -->
+</div>
+<div class="p-lg flex flex-col items-center text-center flex-1">
+<div class="bg-surface-tint px-sm py-xs rounded-full mb-md hairline-border">
+<span class="text-label-sm font-label-sm text-primary">Menampilkan data tersimpan</span>
+</div>
+<h3 class="text-title-lg font-title-lg text-primary mb-xs">Kamu sedang offline</h3>
+<p class="text-body-base font-body-base text-on-surface-variant mb-xl">Data yang tampil mungkin bukan yang terbaru</p>
+<button class="mt-auto bg-primary text-warm-ivory px-lg py-sm rounded-lg text-label-lg font-label-lg hover:bg-tertiary transition-colors min-h-[48px]">
+                            Coba Lagi
+                        </button>
+</div>
+</div>
+<!-- 2. Maintenance Variant -->
+<div class="bg-surface rounded-xl hairline-border subtle-shadow overflow-hidden flex flex-col h-full">
+<div class="h-48 w-full bg-[#f4eaea] flex items-center justify-center relative border-b border-champagne-taupe/30 p-md">
+<!-- STITCH_SVG_START:ANIMATION_261 class="absolute inset-0 w-full h-full opacity-60" --><div class="absolute inset-0 w-full h-full opacity-60" id="animated-svg-ANIMATION_261" style="display:block;"><svg viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<path d="M100 140 C115 140, 125 130, 125 115 C125 90, 100 60, 100 60 C100 60, 75 90, 75 115 C75 130, 85 140, 100 140Z" fill="#5B4750" opacity="0.15">
+<animate attributename="opacity" dur="3s" repeatcount="indefinite" values="0.15;0.25;0.15"></animate>
+</path>
+<rect fill="#BDA494" height="30" opacity="0.6" rx="2" width="10" x="95" y="140"></rect>
+<path d="M100 100 Q105 85 100 70 Q95 85 100 100" fill="#5B4750">
+<animatetransform additive="sum" attributename="transform" dur="2s" origin="100 100" repeatcount="indefinite" type="scale" values="1 1; 1.1 1.2; 1 1"></animatetransform>
+</path>
+</svg></div><!-- STITCH_SVG_END:ANIMATION_261 -->
+</div>
+<div class="p-lg flex flex-col items-center text-center flex-1">
+<h3 class="text-title-lg font-title-lg text-primary mb-xs">Kami sedang merawat sanctuary ini</h3>
+<p class="text-body-base font-body-base text-on-surface-variant mb-md">Kembali sekitar pukul 06:00 WIB</p>
+<a class="text-primary underline text-label-lg font-label-lg mb-lg hover:text-tertiary" href="#">Lihat Status Layanan</a>
+<div class="w-full mt-auto">
+<div class="flex items-center gap-sm bg-warm-ivory rounded-lg px-md h-[48px] hairline-border focus-border transition-colors">
+<span class="material-symbols-outlined text-outline text-[20px]" data-icon="mail">mail</span>
+<input class="bg-transparent border-none outline-none w-full text-body-base font-body-base placeholder:text-outline-variant focus:ring-0 p-0 text-on-surface" placeholder="Terima kabar via email" type="email"/>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. Stale Cache Variant -->
+<div class="bg-surface rounded-xl hairline-border subtle-shadow overflow-hidden flex flex-col">
+<div class="bg-[#fefce8] border-b border-[#fef08a] px-md py-sm flex items-center gap-sm justify-center">
+<span class="material-symbols-outlined text-warning-honey text-[18px]" data-icon="update">update</span>
+<span class="text-label-sm font-label-sm text-warning-honey">Konten diperbarui 2 jam lalu - muat ulang untuk versi terbaru</span>
+</div>
+<div class="p-lg flex flex-col items-center text-center justify-center flex-1 min-h-[160px]">
+<button class="flex items-center gap-sm border-[1.5px] border-champagne-taupe text-on-surface px-lg py-sm rounded-lg text-label-lg font-label-lg hover:bg-surface-tint transition-colors min-h-[48px]">
+<span class="material-symbols-outlined text-[20px]" data-icon="refresh">refresh</span>
+                            Muat Ulang
+                        </button>
+</div>
+</div>
+<!-- 4. Reconnecting Variant -->
+<div class="bg-surface rounded-xl hairline-border subtle-shadow overflow-hidden flex flex-col p-lg justify-center items-center gap-md min-h-[200px]">
+<div class="flex items-center gap-md bg-surface-tint px-lg py-sm rounded-full hairline-border">
+<svg class="animate-spin h-5 w-5 text-primary" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+<path class="opacity-75" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" fill="currentColor"></path>
+</svg>
+<span class="text-body-bold font-body-bold text-primary">Menyambungkan kembali...</span>
+</div>
+<div class="flex items-center gap-sm mt-sm">
+<span class="material-symbols-outlined text-success-botanical text-[18px]" data-icon="check_circle">check_circle</span>
+<span class="text-label-sm font-label-sm text-success-botanical">Tersambung kembali</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Right Side Panel -->
+<aside class="hidden xl:block w-72 flex-shrink-0">
+<div class="bg-surface-tint p-lg rounded-xl hairline-border subtle-shadow sticky top-24">
+<h3 class="text-headline-md font-headline-md text-primary mb-md">Aturan Desain</h3>
+<div class="space-y-md text-body-base font-body-base text-on-surface-variant">
+<ul class="list-disc pl-md space-y-sm marker:text-champagne-taupe">
+<li><strong>Kejelasan Kesegaran Data:</strong> Selalu beritahu pengguna kapan terakhir sinkronisasi terjadi.</li>
+<li><strong>Aksi Recovery Selalu Tersedia:</strong> Sediakan tombol 'Coba Lagi' atau 'Muat Ulang' yang jelas.</li>
+<li><strong>Maintenance Diumumkan Proaktif:</strong> Jika terjadwal, berikan waktu estimasi penyelesaian.</li>
+<li><strong>Integritas Data:</strong> Tidak pernah menampilkan data basi sebagai data baru.</li>
+</ul>
+</div>
+</div>
+</aside>
+</div>
+<!-- Footer -->
+<footer class="bg-surface w-full mt-section-desktop border-t border-outline-variant/30 py-xl px-margin-desktop">
+<div class="max-w-[1200px] mx-auto flex flex-col items-center">
+<div class="font-display-lg text-headline-md text-primary mb-md">ITS FAISHA(TM)</div>
+<div class="flex gap-lg mb-lg">
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-sm font-label-sm" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-sm font-label-sm" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-sm font-label-sm" href="#">Accessibility</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-sm font-label-sm" href="#">Contact Support</a>
+</div>
+<div class="text-on-surface-variant text-label-sm font-label-sm">© 2024 ITS FAISHA. All rights reserved.</div>
+</div>
+</footer>
+</body></html>

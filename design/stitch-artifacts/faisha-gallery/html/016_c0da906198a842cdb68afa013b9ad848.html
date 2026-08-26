@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Privacy, Consent &amp; Preferences | ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#fedbd6",
+                        "on-secondary-fixed": "#2d131b",
+                        "surface": "#fff8f7",
+                        "outline": "#7f7478",
+                        "tertiary-fixed": "#f9ddcc",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#F2E9E5",
+                        "surface-container-lowest": "#ffffff",
+                        "warning-honey": "#B8860B",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#f5d2cd",
+                        "on-primary-container": "#d1b6c1",
+                        "secondary-fixed": "#ffd9e0",
+                        "info-slate": "#4A6984",
+                        "tertiary": "#443327",
+                        "warm-ivory": "#FAF3EE",
+                        "inverse-on-surface": "#ffedea",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#291714",
+                        "surface-container": "#ffe9e6",
+                        "background": "#fff8f7",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "primary-container": "#5b4750",
+                        "on-secondary-container": "#7b575f",
+                        "on-background": "#291714",
+                        "inverse-primary": "#dbbfca",
+                        "surface-bright": "#fff8f7",
+                        "success-botanical": "#3D6852",
+                        "secondary": "#78555d",
+                        "on-tertiary-fixed": "#27180e",
+                        "surface-container-high": "#ffe2de",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-surface-variant": "#4d4448",
+                        "secondary-container": "#ffd1da",
+                        "primary-fixed-dim": "#dbbfca",
+                        "tertiary-container": "#5c493c",
+                        "surface-container-highest": "#fedbd6",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "on-tertiary-container": "#d3b9a8",
+                        "primary": "#433139",
+                        "inverse-surface": "#402b28",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#55414a",
+                        "surface-container-low": "#fff0ee",
+                        "primary-fixed": "#f8dbe6",
+                        "error-earthy": "#9E3B3B",
+                        "outline-variant": "#d0c3c7",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "on-primary-fixed": "#27171f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "2xl": "48px",
+                        "margin-mobile": "16px",
+                        "unit": "4px",
+                        "xs": "4px",
+                        "3xl": "64px",
+                        "section-desktop": "100px",
+                        "md": "16px",
+                        "gutter": "24px",
+                        "section-mobile": "56px",
+                        "margin-desktop": "40px",
+                        "sm": "8px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        [data-weight="fill"] {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Custom Toggle Styles */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #5b4750;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #5b4750;
+        }
+        .toggle-checkbox:disabled + .toggle-label {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-warm-ivory/85 backdrop-blur-md dark:bg-surface/85 border-b border-outline-variant/30">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-[1200px] mx-auto">
+<div class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-primary-fixed uppercase">
+                ITS FAISHA™
+            </div>
+<nav class="hidden md:flex space-x-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity duration-300 ease-in-out" href="#">Rituals</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity duration-300 ease-in-out" href="#">Scents</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity duration-300 ease-in-out" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity duration-300 ease-in-out" href="#">The Sanctuary</a>
+</nav>
+<div class="flex items-center space-x-md text-primary dark:text-primary-fixed">
+<button aria-label="shopping_bag" class="hover:opacity-80 transition-opacity duration-300 ease-in-out">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button aria-label="person" class="hover:opacity-80 transition-opacity duration-300 ease-in-out">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-[140px] px-margin-desktop max-w-[1200px] mx-auto w-full pb-section-desktop">
+<!-- Page Header -->
+<div class="mb-xl text-center md:text-left">
+<h1 class="font-headline-lg text-headline-lg text-primary mb-sm">Privasi, Consent &amp; Preferensi</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Your digital sanctuary should feel safe. We prioritize your restorative experience over invasive tracking. Manage your data on your terms.</p>
+</div>
+<!-- Notification Alert (Hidden by default) -->
+<div class="hidden mb-lg bg-success-botanical text-white px-lg py-md rounded-lg flex items-center shadow-[0_4px_20px_rgba(91,71,80,0.04)] transition-all duration-300" id="save-alert">
+<span class="material-symbols-outlined mr-sm">check_circle</span>
+<span class="font-body-base text-body-base">Your preferences have been successfully updated.</span>
+</div>
+<!-- Tab Navigation -->
+<div class="border-b border-outline-variant/30 flex space-x-gutter mb-2xl overflow-x-auto no-scrollbar scroll-smooth" role="tablist">
+<button aria-selected="true" class="tab-btn active pb-sm font-label-caps text-label-caps tracking-widest uppercase border-b-2 border-primary text-primary transition-colors whitespace-nowrap" data-target="panel-privacy" role="tab">Privacy Policy</button>
+<button aria-selected="false" class="tab-btn pb-sm font-label-caps text-label-caps tracking-widest uppercase border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" data-target="panel-cookie" role="tab">Cookie Preferences</button>
+<button aria-selected="false" class="tab-btn pb-sm font-label-caps text-label-caps tracking-widest uppercase border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" data-target="panel-marketing" role="tab">Marketing Consent</button>
+<button aria-selected="false" class="tab-btn pb-sm font-label-caps text-label-caps tracking-widest uppercase border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" data-target="panel-rights" role="tab">Data Rights</button>
+</div>
+<!-- Panels Container -->
+<div class="relative">
+<!-- Section 1: Privacy Policy -->
+<section class="tab-panel active block animate-fade-in" id="panel-privacy" role="tabpanel">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-xl">
+<!-- TOC Sidebar -->
+<aside class="hidden md:block md:col-span-3">
+<div class="sticky top-[140px]">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-md uppercase tracking-widest">Contents</h3>
+<nav class="flex flex-col space-y-sm font-body-base text-body-base text-outline">
+<a class="hover:text-primary transition-colors" href="#info-collect">Information We Collect</a>
+<a class="hover:text-primary transition-colors" href="#how-we-use">How We Use Data</a>
+<a class="hover:text-primary transition-colors" href="#data-sharing">Data Sharing &amp; Transfers</a>
+<a class="hover:text-primary transition-colors" href="#security">Security Measures</a>
+</nav>
+</div>
+</aside>
+<!-- Main Policy Text -->
+<article class="md:col-span-9 max-w-[800px]">
+<div class="mb-lg border-b border-outline-variant/20 pb-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Version 2.1 — Effective Date: October 24, 2024</span>
+</div>
+<div class="prose max-w-none text-on-surface space-y-md">
+<p class="font-body-base text-body-base leading-relaxed">At ITS FAISHA™, we view privacy as an extension of the sanctuary we aim to build. We are committed to transparency, minimalistic data collection, and providing you absolute control over your digital footprint within our ecosystem.</p>
+<h2 class="font-headline-md text-[20px] text-primary pt-md" id="info-collect">1. Information We Collect</h2>
+<p class="font-body-base text-body-base leading-relaxed">We only collect data that is strictly necessary to fulfill your orders, provide customer support, and, only if you explicitly choose, to personalize your restorative rituals. This includes standard transactional data (name, shipping address, payment tokens) and technical logs required for security.</p>
+<h2 class="font-headline-md text-[20px] text-primary pt-md" id="how-we-use">2. How We Use Data</h2>
+<p class="font-body-base text-body-base leading-relaxed">Your data is utilized solely to enhance your experience. We do not sell your personal information to third-party data brokers. Analytics data is anonymized and aggregated to help us refine our journal content and scent formulations.</p>
+<h2 class="font-headline-md text-[20px] text-primary pt-md" id="data-sharing">3. Data Sharing &amp; Transfers</h2>
+<p class="font-body-base text-body-base leading-relaxed">We share necessary information only with vetted partners (e.g., trusted shipping couriers, secure payment gateways) bound by strict confidentiality agreements. All data remains within secure, localized servers where legally mandated.</p>
+</div>
+</article>
+</div>
+</section>
+<!-- Section 2: Cookie Preferences -->
+<section class="tab-panel hidden animate-fade-in" id="panel-cookie" role="tabpanel">
+<div class="max-w-[800px]">
+<div class="mb-lg">
+<h2 class="font-headline-md text-headline-md text-primary mb-xs">Cookie &amp; Tracking Preferences</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">We believe in explicit consent. Review and adjust how we process your on-site behavior below. No non-essential trackers are active without your permission.</p>
+</div>
+<div class="space-y-md">
+<!-- Essential Card -->
+<div class="bg-surface-container-low p-lg rounded-xl border border-outline-variant/30 flex justify-between items-start gap-md">
+<div>
+<h3 class="font-body-bold text-body-bold text-primary mb-xs flex items-center">
+                                    Essential Cookies <span class="ml-sm font-label-sm text-label-sm bg-outline-variant/20 px-2 py-0.5 rounded-full text-on-surface-variant">Required</span>
+</h3>
+<p class="font-body-base text-body-base text-outline text-sm">Crucial for basic site functionality, such as keeping your shopping bag secure and maintaining your session. These cannot be disabled.</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in mt-1 opacity-60">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-[#BDA494] appearance-none cursor-not-allowed right-0 border-primary-container" disabled="" id="toggle-essential" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary-container cursor-not-allowed" for="toggle-essential"></label>
+</div>
+</div>
+<!-- Analytics Card -->
+<div class="bg-warm-ivory hover:bg-surface-container-low p-lg rounded-xl border border-outline-variant/30 flex justify-between items-start gap-md transition-colors">
+<div>
+<h3 class="font-body-bold text-body-bold text-primary mb-xs">Performance &amp; Analytics</h3>
+<p class="font-body-base text-body-base text-outline text-sm">Help us understand how the sanctuary is navigated. This data is aggregated and anonymous, helping us improve site speed and design.</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in mt-1">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-[#BDA494] appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out" id="toggle-analytics" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-outline-variant/50 cursor-pointer transition-colors duration-200 ease-in-out" for="toggle-analytics"></label>
+</div>
+</div>
+<!-- Marketing Card -->
+<div class="bg-warm-ivory hover:bg-surface-container-low p-lg rounded-xl border border-outline-variant/30 flex justify-between items-start gap-md transition-colors">
+<div>
+<h3 class="font-body-bold text-body-bold text-primary mb-xs">Marketing &amp; Retargeting</h3>
+<p class="font-body-base text-body-base text-outline text-sm">Allows us to show you relevant ritual recommendations on other platforms based on your journey here.</p>
+</div>
+<div class="flex items-center space-x-sm mt-1">
+<button class="font-label-caps text-label-caps px-4 py-2 border border-outline-variant/50 rounded hover:bg-outline-variant/20 transition-colors text-on-surface-variant">REJECT</button>
+<div class="relative inline-block w-12 mx-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-[#BDA494] appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out" id="toggle-marketing" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-outline-variant/50 cursor-pointer transition-colors duration-200 ease-in-out" for="toggle-marketing"></label>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-lg pt-lg border-t border-outline-variant/20">
+<button class="bg-primary-container text-warm-ivory font-label-caps text-label-caps px-xl py-4 rounded-full min-h-[48px] hover:bg-primary transition-colors tracking-widest shadow-[0_4px_20px_rgba(91,71,80,0.04)]" onclick="savePreferences()">
+                            SAVE COOKIE PREFERENCES
+                        </button>
+</div>
+</div>
+</section>
+<!-- Section 3: Marketing Consent -->
+<section class="tab-panel hidden animate-fade-in" id="panel-marketing" role="tabpanel">
+<div class="max-w-[800px]">
+<div class="mb-lg">
+<h2 class="font-headline-md text-headline-md text-primary mb-xs">Communication Preferences</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">Choose how you wish to hear from us. We promise intentional, unhurried communication.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md mb-lg">
+<label class="cursor-pointer border border-outline-variant/30 p-md rounded-xl hover:bg-surface-container-low transition-colors flex items-start space-x-md group">
+<input class="form-checkbox mt-1 h-5 w-5 text-primary-container border-[#BDA494] rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<div>
+<span class="block font-body-bold text-body-bold text-primary group-hover:text-primary-container transition-colors">Journal Updates (Email)</span>
+<span class="block font-body-base text-sm text-outline mt-1">Curated essays on restorative practices, sent bi-weekly.</span>
+</div>
+</label>
+<label class="cursor-pointer border border-outline-variant/30 p-md rounded-xl hover:bg-surface-container-low transition-colors flex items-start space-x-md group">
+<input class="form-checkbox mt-1 h-5 w-5 text-primary-container border-[#BDA494] rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<div>
+<span class="block font-body-bold text-body-bold text-primary group-hover:text-primary-container transition-colors">WhatsApp Concierge</span>
+<span class="block font-body-base text-sm text-outline mt-1">Direct support and rare scent drop notifications.</span>
+</div>
+</label>
+<label class="cursor-pointer border border-outline-variant/30 p-md rounded-xl hover:bg-surface-container-low transition-colors flex items-start space-x-md group">
+<input class="form-checkbox mt-1 h-5 w-5 text-primary-container border-[#BDA494] rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<div>
+<span class="block font-body-bold text-body-bold text-primary group-hover:text-primary-container transition-colors">Product Recommendations</span>
+<span class="block font-body-base text-sm text-outline mt-1">Personalized ritual suggestions based on your past selections.</span>
+</div>
+</label>
+</div>
+<button class="bg-primary-container text-warm-ivory font-label-caps text-label-caps px-xl py-4 rounded-full min-h-[48px] hover:bg-primary transition-colors tracking-widest shadow-[0_4px_20px_rgba(91,71,80,0.04)]" onclick="savePreferences()">
+                        SAVE COMMUNICATION PREFERENCES
+                    </button>
+</div>
+</section>
+<!-- Section 4: Data Rights -->
+<section class="tab-panel hidden animate-fade-in" id="panel-rights" role="tabpanel">
+<div class="max-w-[800px]">
+<div class="mb-lg">
+<h2 class="font-headline-md text-headline-md text-primary mb-xs">Your Data Rights</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">You maintain sovereignty over your personal information. Execute your rights easily below.</p>
+</div>
+<div class="space-y-sm mb-xl">
+<div class="border border-outline-variant/30 p-lg rounded-xl bg-warm-ivory flex flex-col sm:flex-row sm:justify-between sm:items-center gap-md">
+<div>
+<h3 class="font-body-bold text-body-bold text-primary">Access &amp; Export</h3>
+<p class="font-body-base text-sm text-outline">Download a comprehensive archive of the data associated with your account.</p>
+</div>
+<button class="font-label-caps text-label-caps border-1.5 border-[#BDA494] text-tertiary px-lg py-3 rounded-full hover:bg-surface-container-low transition-colors whitespace-nowrap min-h-[48px]">
+                                REQUEST ARCHIVE
+                            </button>
+</div>
+<div class="border border-outline-variant/30 p-lg rounded-xl bg-warm-ivory flex flex-col sm:flex-row sm:justify-between sm:items-center gap-md">
+<div>
+<h3 class="font-body-bold text-body-bold text-error-earthy">Right to be Forgotten</h3>
+<p class="font-body-base text-sm text-outline">Permanently delete your account and all associated personal data from our servers.</p>
+</div>
+<button class="font-label-caps text-label-caps border border-error-earthy text-error-earthy px-lg py-3 rounded-full hover:bg-error-container hover:text-on-error-container transition-colors whitespace-nowrap min-h-[48px]">
+                                INITIATE DELETION
+                            </button>
+</div>
+</div>
+<p class="font-body-base text-body-base text-outline flex items-center">
+<span class="material-symbols-outlined mr-sm text-lg">info</span>
+                        For complex requests, you can manage advanced settings in your <a class="text-primary underline hover:text-primary-container ml-1" href="#">Account Privacy Portal</a>.
+                    </p>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-[1200px] mx-auto">
+<div class="md:col-span-1 mb-md md:mb-0">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed uppercase tracking-widest block mb-sm">ITS FAISHA™</span>
+<p class="font-body-base text-body-base text-on-surface-variant text-sm">© 2024 ITS FAISHA™. Crafted for Restorative Rituals.</p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-x-gutter gap-y-sm justify-start md:justify-end items-center font-body-base text-body-base">
+<a class="text-primary underline hover:text-secondary transition-colors transition-all duration-200" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary hover:text-secondary transition-colors transition-all duration-200" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary hover:text-secondary transition-colors transition-all duration-200" href="#">Shipping &amp; Returns</a>
+<a class="text-on-surface-variant hover:text-primary hover:text-secondary transition-colors transition-all duration-200" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+<!-- Interactive Logic -->
+<script>
+        // Simple Tab Switching Logic
+        const tabs = document.querySelectorAll('.tab-btn');
+        const panels = document.querySelectorAll('.tab-panel');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active classes
+                tabs.forEach(t => {
+                    t.classList.remove('border-primary', 'text-primary');
+                    t.classList.add('border-transparent', 'text-on-surface-variant');
+                    t.setAttribute('aria-selected', 'false');
+                });
+                panels.forEach(p => p.classList.add('hidden'));
+
+                // Add active class to clicked tab
+                tab.classList.remove('border-transparent', 'text-on-surface-variant');
+                tab.classList.add('border-primary', 'text-primary');
+                tab.setAttribute('aria-selected', 'true');
+
+                // Show target panel
+                const targetId = tab.getAttribute('data-target');
+                document.getElementById(targetId).classList.remove('hidden');
+            });
+        });
+
+        // Save Preferences Alert Logic
+        function savePreferences() {
+            const alertBox = document.getElementById('save-alert');
+            alertBox.classList.remove('hidden');
+            alertBox.classList.add('animate-fade-in-down');
+            
+            // Hide after 3 seconds
+            setTimeout(() => {
+                alertBox.classList.add('hidden');
+                alertBox.classList.remove('animate-fade-in-down');
+            }, 3000);
+        }
+
+        // Add custom checkbox logic for "Toggle Checkbox" styling
+        document.querySelectorAll('.toggle-checkbox').forEach(toggle => {
+            toggle.addEventListener('change', function() {
+                if(this.checked) {
+                    this.style.transform = 'translateX(100%)';
+                } else {
+                    this.style.transform = 'translateX(0)';
+                }
+            });
+            // Init state
+            if(toggle.checked && !toggle.disabled) {
+                toggle.style.transform = 'translateX(100%)';
+            }
+        });
+    </script>
+<style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-down {
+            animation: fadeInDown 0.3s ease-out forwards;
+        }
+        /* Hide scrollbar for tabs */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</body></html>

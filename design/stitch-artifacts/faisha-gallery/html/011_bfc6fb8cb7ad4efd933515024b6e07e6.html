@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beautiful Soul Community - ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed": "#27171f",
+                      "secondary-fixed-dim": "#e8bbc4",
+                      "surface-dim": "#f5d2cd",
+                      "secondary-fixed": "#ffd9e0",
+                      "inverse-surface": "#402b28",
+                      "on-background": "#291714",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed": "#2d131b",
+                      "surface-tint": "#6e5962",
+                      "primary": "#433139",
+                      "tertiary-container": "#5c493c",
+                      "tertiary": "#443327",
+                      "warning-honey": "#B8860B",
+                      "surface-container-high": "#ffe2de",
+                      "primary-fixed": "#f8dbe6",
+                      "surface-variant": "#fedbd6",
+                      "surface": "#fff8f7",
+                      "on-error": "#ffffff",
+                      "surface-container-highest": "#fedbd6",
+                      "on-tertiary-fixed-variant": "#564336",
+                      "on-primary-fixed-variant": "#55414a",
+                      "error": "#ba1a1a",
+                      "on-secondary-fixed-variant": "#5e3e45",
+                      "background": "#fff8f7",
+                      "on-tertiary-fixed": "#27180e",
+                      "error-earthy": "#9E3B3B",
+                      "on-secondary-container": "#7b575f",
+                      "on-tertiary": "#ffffff",
+                      "surface-container": "#F7F1EE",
+                      "warm-ivory": "#FAF3EE",
+                      "outline-variant": "#d0c3c7",
+                      "inverse-on-surface": "#ffedea",
+                      "surface-bright": "#fff8f7",
+                      "secondary": "#78555d",
+                      "surface-container-low": "#fff0ee",
+                      "success-botanical": "#3D6852",
+                      "inverse-primary": "#dbbfca",
+                      "tertiary-fixed-dim": "#dcc1b1",
+                      "info-slate": "#4A6984",
+                      "on-surface-variant": "#4d4448",
+                      "on-primary-container": "#d1b6c1",
+                      "on-secondary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface": "#291714",
+                      "secondary-container": "#ffd1da",
+                      "on-tertiary-container": "#d3b9a8",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#f9ddcc",
+                      "outline": "#7f7478",
+                      "primary-fixed-dim": "#dbbfca",
+                      "on-error-container": "#93000a",
+                      "primary-container": "#5b4750"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "3xl": "64px",
+                      "section-desktop": "100px",
+                      "margin-desktop": "40px",
+                      "md": "16px",
+                      "gutter": "24px",
+                      "xl": "32px",
+                      "2xl": "48px",
+                      "section-mobile": "56px",
+                      "xs": "4px",
+                      "unit": "4px",
+                      "sm": "8px",
+                      "margin-mobile": "16px",
+                      "lg": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "label-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "title-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "title-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-base": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-bold": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-lg": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.06em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "title-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "38px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-base": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-bold": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .custom-shadow { box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04); }
+        .hairline-border { border: 1px solid #BDA494; }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-background font-body-base antialiased min-h-screen flex flex-col pt-20">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-md dark:bg-surface-container/85 border-b border-outline-variant/30 transition-all duration-200">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-[1200px] mx-auto">
+<!-- Navigation Links (Left) -->
+<div class="hidden md:flex gap-gutter items-center h-full">
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 h-full flex items-center" href="/rituals">Rituals</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 h-full flex items-center" href="/journal">Journal</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-primary border-b-2 border-primary pb-1 h-full flex items-center mt-1" href="/community">Community</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 h-full flex items-center" href="/about">About</a>
+</div>
+<!-- Brand Logo (Center) -->
+<div class="flex-shrink-0 cursor-pointer transition-all duration-200 hover:opacity-70 transition-opacity">
+<a class="font-display-lg text-headline-md tracking-tight text-primary dark:text-primary-fixed" href="/">ITS FAISHA™</a>
+</div>
+<!-- Trailing Icons (Right) -->
+<div class="flex gap-md items-center text-primary dark:text-primary-fixed">
+<button class="cursor-pointer transition-all duration-200 hover:opacity-70 transition-opacity p-sm rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+<button class="cursor-pointer transition-all duration-200 hover:opacity-70 transition-opacity p-sm rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<button class="cursor-pointer transition-all duration-200 hover:opacity-70 transition-opacity p-sm rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+</div>
+<!-- Mobile Menu Toggle (Right, only visible on small screens) -->
+<div class="md:hidden flex items-center text-primary">
+<button class="cursor-pointer p-sm rounded-full">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Welcome Back Banner (Subtle state for returning members - simulated) -->
+<div class="bg-surface-container py-sm text-center border-b hairline-border">
+<p class="font-label-lg text-label-lg text-on-surface-variant">Welcome back to your sanctuary. <a class="text-primary underline hover:opacity-70 transition-opacity" href="/community/home">Go to Community Home</a></p>
+</div>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="bg-[#F2E9E5] py-section-desktop px-margin-desktop md:py-[120px]">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 md:col-start-2 flex flex-col gap-lg z-10">
+<h1 class="font-display-lg text-[40px] leading-[48px] tracking-tight text-primary">Beautiful Soul Community</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">A space for connection, reflection, and shared growth. Join a collective dedicated to restorative rituals and mindful living.</p>
+</div>
+<div class="md:col-span-6 mt-lg md:mt-0 relative">
+<div class="aspect-[4/3] rounded-2xl overflow-hidden custom-shadow hairline-border relative">
+<img class="object-cover w-full h-full absolute inset-0" data-alt="A warm, lifestyle photograph of diverse women sitting in a circle in a sunlit, minimalist room, sharing tea and engaging in a mindful ritual. The aesthetic is restorative, featuring soft natural light, warm ivory and soft taupe tones, embodying a sense of deep connection and serene community." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLIEK_kwdqDq5BXZZbltt4DRPd_MoOCL3eN0MOTn_7XpaycTdcDQo8k5ASlk6ILzyIyVDWJorf3Ld6OnfQAJBVR1XSI4DtY1mR85RPtw2Yc84Hs54e_NbJuNW05CYwvQJkNmJhELAKB-UFxhsc7pm2oUtB6kxS6fdbMjD0syMXlzwFn_H0t7zPyz-l0SMh-wPSRaa8JJ7QhAxlFrOBN_ChcsmX6cOxfX8-oAKdsdLdWbGfBOw96upCVpY8kHHScAmy1ugl93-65gY"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Sacred Philosophy Section -->
+<section class="bg-warm-ivory py-section-desktop px-margin-desktop text-center">
+<div class="max-w-[800px] mx-auto flex flex-col gap-xl">
+<h2 class="font-headline-md text-[24px] text-primary">Our Sacred Philosophy</h2>
+<div class="font-body-base text-body-base text-on-surface-variant flex flex-col gap-md">
+<p>We believe that true restoration is rarely found in isolation. The Beautiful Soul Community is built on the foundation of sisterhood, mutual support, and the quiet power of shared rituals.</p>
+<p>Here, vulnerability is welcomed as strength. We gather to hold space for one another, to witness each other's journeys, and to cultivate a deeper sense of self through collective reflection.</p>
+</div>
+</div>
+</section>
+<!-- Community Features (Bento Grid) -->
+<section class="bg-surface-container py-section-desktop px-margin-desktop">
+<div class="max-w-[1200px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Feature 1 -->
+<div class="bg-warm-ivory hairline-border rounded-[16px] p-xl custom-shadow flex flex-col gap-lg hover:shadow-md transition-shadow duration-300 group">
+<div class="w-12 h-12 rounded-full bg-[#F2E9E5] flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-warm-ivory transition-colors duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">local_florist</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-primary mb-sm">Events &amp; Deep Talks</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Engage in intimate workshops and live sessions guided by restorative practitioners.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="bg-warm-ivory hairline-border rounded-[16px] p-xl custom-shadow flex flex-col gap-lg hover:shadow-md transition-shadow duration-300 group">
+<div class="w-12 h-12 rounded-full bg-[#F2E9E5] flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-warm-ivory transition-colors duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">spa</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-primary mb-sm">Shared Rituals</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Participate in group mindfulness exercises and guided restorative practices together.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="bg-warm-ivory hairline-border rounded-[16px] p-xl custom-shadow flex flex-col gap-lg hover:shadow-md transition-shadow duration-300 group">
+<div class="w-12 h-12 rounded-full bg-[#F2E9E5] flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-warm-ivory transition-colors duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">auto_stories</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-primary mb-sm">Stories &amp; Inspiration</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Read member reflections and share your own journey in a private, supportive space.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Events Section -->
+<section class="bg-warm-ivory py-section-desktop px-margin-desktop">
+<div class="max-w-[1200px] mx-auto">
+<div class="flex justify-between items-end mb-2xl">
+<h2 class="font-headline-lg text-headline-lg text-primary">Upcoming Gatherings</h2>
+<a class="font-label-lg text-label-lg text-primary border-b border-primary hover:opacity-70 transition-opacity pb-1" href="/events">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Event Card 1 -->
+<div class="group flex flex-col md:flex-row gap-lg bg-surface-container rounded-xl overflow-hidden hairline-border custom-shadow p-md">
+<div class="w-full md:w-48 h-48 rounded-lg overflow-hidden relative flex-shrink-0">
+<img class="object-cover w-full h-full absolute inset-0 group-hover:scale-105 transition-transform duration-500" data-alt="A tranquil still life photograph of burning palo santo, scattered dried lavender, and a ceramic bowl of water resting on textured linen fabric. The lighting is moody and warm, creating a restorative, grounding atmosphere suitable for a mindfulness workshop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoi8hVTnZO-UXZQ17w56J2cURurtZQlfeFhnC5j4mNq9zjgce5B8bqChCLHgGsHbnTfjoM_9guXR9PSxVHzd0DEQDMfhT8BOKTHE4WyYbxZEQQ0FW2l1yVd8Lvy35z3PDeEK_k-xeGO-cB3WZuqVJvSoVSn3Ge7HCAj2Rmg6-wIfI1MRlm-NF3aj4yS0I7l-8s5AfzN-lzOXnM_S4ZytBr6NalG6sHiK3pFg-HnY_ygdzGHq58uzAXQVzWG-EG8cuKJRiiiSG3Bh0"/>
+</div>
+<div class="flex flex-col justify-between py-sm flex-grow">
+<div>
+<span class="inline-block px-sm py-xs bg-[#F2E9E5] text-primary font-label-sm text-label-sm rounded-full mb-md">Oct 12 • Virtual</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-xs">Grounding Rituals for Autumn</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Hosted by Faisha</p>
+</div>
+<div class="mt-lg">
+<button class="h-12 px-lg bg-warm-ivory text-primary border border-[#BDA494] font-label-lg text-label-lg rounded hover:bg-[#F2E9E5] transition-colors w-fit">Register</button>
+</div>
+</div>
+</div>
+<!-- Event Card 2 -->
+<div class="group flex flex-col md:flex-row gap-lg bg-surface-container rounded-xl overflow-hidden hairline-border custom-shadow p-md">
+<div class="w-full md:w-48 h-48 rounded-lg overflow-hidden relative flex-shrink-0">
+<img class="object-cover w-full h-full absolute inset-0 group-hover:scale-105 transition-transform duration-500" data-alt="A soft, inviting photograph of an open journal with textured handmade paper, a minimalist brass pen resting beside it, and a steaming cup of herbal tea. The scene is bathed in morning light, evoking a sense of calm reflection and intentionality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWlc--72EHnqGypQdxqzunD0BBknSX0ibxQDb8hhl_O9XpxuLmWNljXxjiHqvmwKIUFUfTObF1lXQlVYHZdZul67WjN7e5IfDWfOBVo6GbXmLYA2J7VgvRYPuIDfq8KSScnuK2VdNu5tB26rDJC7KYgAxkiS8QRBbsZLDOuUtLC0pDGaSm3Ue5g8xvt1u_Neb7JjS7Cye645eLqwYnPfzXLbApfbhRS7LuLQ3cGe6ocPfneAOa9ZHOLb5tg5UTIpaa7E6Rh_XRqHA"/>
+</div>
+<div class="flex flex-col justify-between py-sm flex-grow">
+<div>
+<span class="inline-block px-sm py-xs bg-[#F2E9E5] text-primary font-label-sm text-label-sm rounded-full mb-md">Oct 19 • Virtual</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-xs">Intentional Journaling Circle</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Hosted by Elena R.</p>
+</div>
+<div class="mt-lg">
+<button class="h-12 px-lg bg-warm-ivory text-primary border border-[#BDA494] font-label-lg text-label-lg rounded hover:bg-[#F2E9E5] transition-colors w-fit">Register</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Membership CTA Section -->
+<section class="bg-[#5B4750] py-[120px] px-margin-desktop text-center relative overflow-hidden">
+<div class="max-w-[800px] mx-auto relative z-10 flex flex-col items-center gap-xl">
+<h2 class="font-headline-lg text-[32px] text-warm-ivory">Join the Beautiful Soul Community</h2>
+<p class="font-body-lg text-body-lg text-[#E8BBC4] max-w-lg mx-auto">Step into a sanctuary crafted for the unhurried soul. Begin your journey of shared restoration today.</p>
+<button class="mt-md h-12 px-2xl bg-warm-ivory text-[#5B4750] font-label-lg text-label-lg rounded hover:bg-opacity-90 transition-opacity">Join Now</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-desktop mt-section-desktop bg-surface-container-low dark:bg-surface-dim bg-warm-ivory border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-[1200px] mx-auto">
+<!-- Brand Column -->
+<div class="flex flex-col gap-lg md:col-span-1">
+<a class="font-display-lg text-headline-lg text-primary dark:text-primary-fixed" href="/">ITS FAISHA™</a>
+<p class="font-body-base text-body-base text-on-surface-variant mt-auto">© 2024 ITS FAISHA™. Crafted for the unhurried soul.</p>
+</div>
+<!-- Links Column 1 -->
+<div class="flex flex-col gap-md md:col-span-1 md:col-start-3">
+<h4 class="font-label-caps text-label-caps uppercase tracking-widest text-primary mb-sm">Explore</h4>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300" href="/rituals">Rituals</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300" href="/journal">Journal</a>
+<a class="font-body-base text-body-base text-primary font-bold hover:text-primary transition-colors duration-300" href="/community">Community</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300" href="/about">About</a>
+</div>
+<!-- Links Column 2 -->
+<div class="flex flex-col gap-md md:col-span-1">
+<h4 class="font-label-caps text-label-caps uppercase tracking-widest text-primary mb-sm">Connect</h4>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300" href="/newsletter">Newsletter</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300" href="/privacy-policy">Privacy Policy</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300" href="/terms-of-service">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>

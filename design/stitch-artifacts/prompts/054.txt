@@ -1,0 +1,8 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-054 ASSESS/PROCESSING; Page "Memproses Hasil"; route /analysis/processing.
+Chrome: assessment minimal, logo top-left + progress stepper + CTA header; no navbar/footer.
+Sections: assessment intro/question/status, guidance, primary/recovery action.
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render halaman dalam keadaan aktif dan terisi untuk customer Nadia Prameswari. Tampilkan affordance interaktif yang mengindikasikan kesiapan transisi ke state lain: processing, ready-early, timeout, retry.
+Registry Rule: 2–5 second expected transition; skippable when ready.
+Governance: reflective, non-diagnostic language; deterministic result; preserve answers.

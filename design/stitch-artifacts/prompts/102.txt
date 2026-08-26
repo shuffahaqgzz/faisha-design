@@ -1,0 +1,8 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-102 SYSTEM/NOTFOUND; Page "404 & Route Recovery"; route /404.
+Chrome: library grid + design-system documentation header; no storefront navbar/footer.
+Sections: labeled system variants, freshness/status copy, recovery actions.
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render grid library Design System yang menampilkan semua variasi state berdampingan dalam card berlabel: not-found, expired-link, unauthorized-route.
+Registry Rule: No dead end.
+Governance: no dead ends; explain status and provide an accessible recovery path.

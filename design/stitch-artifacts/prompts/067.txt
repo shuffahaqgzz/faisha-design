@@ -1,0 +1,9 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-067 AUTH/FORGOT; Page "Lupa Kata Sandi"; route /forgot-password.
+Chrome: auth minimal, logo ITS FAISHA(TM) centered; no navbar/footer. Layout: centered max-w-md card.
+Sections: email input form, send-link CTA, support and back-to-login actions.
+Single State: Form input email lupa kata sandi (sebelum submit).
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render halaman dalam keadaan aktif dan terisi untuk customer Nadia Prameswari. Tampilkan affordance interaktif yang mengindikasikan kesiapan transisi ke state lain: default, unknown-email-safe, submitted.
+Registry Rule: Avoid account enumeration.
+Governance: privacy-safe auth, accessible recovery, no account enumeration.

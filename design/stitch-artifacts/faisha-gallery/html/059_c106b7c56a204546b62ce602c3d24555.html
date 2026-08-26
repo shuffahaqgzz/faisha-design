@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Personal Scent Profile - ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "info-slate": "#4A6984",
+                            "on-secondary-fixed": "#2d131b",
+                            "surface-container-lowest": "#ffffff",
+                            "on-tertiary": "#ffffff",
+                            "surface-bright": "#fff8f7",
+                            "on-secondary-container": "#7b575f",
+                            "warning-honey": "#B8860B",
+                            "surface-tint": "#6e5962",
+                            "secondary-fixed-dim": "#e8bbc4",
+                            "inverse-primary": "#dbbfca",
+                            "warm-ivory": "#FAF3EE",
+                            "surface": "#fff8f7",
+                            "on-tertiary-fixed": "#27180e",
+                            "surface-container-high": "#ffe2de",
+                            "inverse-on-surface": "#ffedea",
+                            "background": "#fff8f7",
+                            "tertiary-fixed": "#f9ddcc",
+                            "primary": "#433139",
+                            "tertiary": "#443327",
+                            "on-error": "#ffffff",
+                            "secondary": "#78555d",
+                            "outline": "#7f7478",
+                            "on-surface-variant": "#4d4448",
+                            "surface-container": "#F7F1EE",
+                            "surface-container-low": "#fff0ee",
+                            "secondary-container": "#ffd1da",
+                            "on-primary-fixed": "#27171f",
+                            "on-primary": "#ffffff",
+                            "inverse-surface": "#402b28",
+                            "on-secondary": "#ffffff",
+                            "on-primary-container": "#d1b6c1",
+                            "primary-container": "#5b4750",
+                            "success-botanical": "#3D6852",
+                            "error": "#ba1a1a",
+                            "surface-container-highest": "#fedbd6",
+                            "on-secondary-fixed-variant": "#5e3e45",
+                            "on-surface": "#291714",
+                            "on-tertiary-container": "#d3b9a8",
+                            "surface-variant": "#fedbd6",
+                            "on-background": "#291714",
+                            "error-earthy": "#9E3B3B",
+                            "tertiary-container": "#5c493c",
+                            "outline-variant": "#d0c3c7",
+                            "error-container": "#ffdad6",
+                            "primary-fixed-dim": "#dbbfca",
+                            "surface-dim": "#f5d2cd",
+                            "tertiary-fixed-dim": "#dcc1b1",
+                            "on-tertiary-fixed-variant": "#564336",
+                            "primary-fixed": "#f8dbe6",
+                            "on-error-container": "#93000a",
+                            "secondary-fixed": "#ffd9e0",
+                            "on-primary-fixed-variant": "#55414a"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "md": "16px",
+                            "lg": "24px",
+                            "margin-desktop": "40px",
+                            "2xl": "48px",
+                            "margin-mobile": "16px",
+                            "section-desktop": "100px",
+                            "xs": "4px",
+                            "xl": "32px",
+                            "unit": "4px",
+                            "section-mobile": "56px",
+                            "sm": "8px",
+                            "gutter": "24px",
+                            "3xl": "64px"
+                    },
+                    "fontFamily": {
+                            "body-lg": ["Plus Jakarta Sans"],
+                            "title-lg": ["Plus Jakarta Sans"],
+                            "label-sm": ["Plus Jakarta Sans"],
+                            "headline-lg": ["Playfair Display"],
+                            "label-lg": ["Plus Jakarta Sans"],
+                            "display-lg": ["Playfair Display"],
+                            "body-base": ["Plus Jakarta Sans"],
+                            "body-bold": ["Plus Jakarta Sans"],
+                            "label-caps": ["Plus Jakarta Sans"],
+                            "title-md": ["Plus Jakarta Sans"],
+                            "headline-md": ["Playfair Display"],
+                            "display-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                            "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400"}],
+                            "title-lg": ["22px", {"lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600"}],
+                            "label-sm": ["11px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+                            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                            "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                            "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                            "body-base": ["16px", {"lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400"}],
+                            "body-bold": ["16px", {"lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600"}],
+                            "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700"}],
+                            "title-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                            "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                            "display-lg-mobile": ["38px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.warm-ivory');
+            color: theme('colors.primary');
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background-color: rgba(250, 243, 238, 0.85);
+            backdrop-filter: blur(12px);
+        }
+        .petal-diagram {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            margin: 0 auto;
+        }
+        .petal-blob {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 220px;
+            height: 220px;
+            background-color: theme('colors.primary');
+            opacity: 0.15;
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            animation: morph 8s ease-in-out infinite alternate;
+        }
+        .petal-blob-inner {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 160px;
+            height: 160px;
+            background-color: theme('colors.primary');
+            opacity: 0.25;
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+            animation: morph-reverse 10s ease-in-out infinite alternate;
+        }
+        .petal-axis {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform-origin: 0 0;
+            width: 150px;
+            height: 1px;
+            background-color: rgba(189, 164, 148, 0.3); /* Champagne Taupe */
+        }
+        .petal-label {
+            position: absolute;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            color: theme('colors.primary');
+            text-transform: uppercase;
+        }
+        @keyframes morph {
+            0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+            100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+        }
+        @keyframes morph-reverse {
+            0% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+            100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+        }
+        
+        .side-nav-link {
+            position: relative;
+            padding-left: 16px;
+        }
+        .side-nav-link::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 2px;
+            height: 0;
+            background-color: theme('colors.primary');
+            transition: height 0.3s ease;
+        }
+        .side-nav-link.active::before {
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+<!-- TopNav Bar from JSON -->
+<header class="glass-header docked full-width top-0 sticky border-b border-outline-variant/30 z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-[1200px] mx-auto">
+<div class="flex items-center gap-4">
+<a class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary dark:text-primary-fixed tracking-tight hover:opacity-80 transition-opacity duration-300" href="#">ITS FAISHA™</a>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200 active:scale-95" href="#">Beranda</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200 active:scale-95" href="#">Journey</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200 active:scale-95" href="#">Ritual</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200 active:scale-95" href="#">Shop</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200 active:scale-95" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200 active:scale-95" href="#">Tentang</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200 active:scale-95" href="#">FAQ</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="px-4 py-1.5 rounded-full bg-[#F2E9E5] border border-outline-variant/30 flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary uppercase">Archetype: THE NURTURER</span>
+</div>
+<a class="hidden md:block font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200 active:scale-95" href="#">Keluar tanpa kehilangan jawaban</a>
+</div>
+</div>
+</header>
+<main class="flex-grow w-full max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop py-section-desktop flex flex-col md:flex-row gap-gutter">
+<!-- Sticky Side Anchor Nav -->
+<aside class="w-full md:w-64 flex-shrink-0 hidden md:block relative">
+<div class="sticky top-32">
+<nav class="flex flex-col gap-6">
+<a class="side-nav-link font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Ringkasan</a>
+<a class="side-nav-link font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Archetype</a>
+<a class="side-nav-link active font-label-lg text-label-lg text-primary font-bold" href="#">Scent Profile</a>
+<a class="side-nav-link font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Crystal Trinity</a>
+<a class="side-nav-link font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Ritual</a>
+<a class="side-nav-link font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Produk</a>
+<a class="side-nav-link font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Mengapa</a>
+</nav>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="w-full max-w-[880px] flex flex-col gap-section-mobile md:gap-section-desktop">
+<!-- Section 1: Personal Scent Profile Diagram -->
+<section class="flex flex-col items-center text-center">
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2">Personal Scent Profile</h1>
+<p class="font-body-base text-body-base text-on-surface-variant mb-12 max-w-lg">Berdasarkan jawabanmu, ini adalah peta preferensi aromatik yang paling resonan dengan kondisi spiritualmu saat ini.</p>
+<div class="petal-diagram my-8">
+<div class="petal-blob"></div>
+<div class="petal-blob-inner"></div>
+<!-- Axes -->
+<div class="petal-axis" style="transform: rotate(0deg);"></div>
+<div class="petal-axis" style="transform: rotate(60deg);"></div>
+<div class="petal-axis" style="transform: rotate(120deg);"></div>
+<div class="petal-axis" style="transform: rotate(180deg);"></div>
+<div class="petal-axis" style="transform: rotate(240deg);"></div>
+<div class="petal-axis" style="transform: rotate(300deg);"></div>
+<!-- Labels -->
+<div class="petal-label" style="top: 50%; left: 100%; transform: translate(10px, -50%);">Warmth</div>
+<div class="petal-label" style="top: 100%; left: 75%; transform: translate(-50%, 10px);">Freshness</div>
+<div class="petal-label" style="top: 100%; left: 25%; transform: translate(-50%, 10px);">Sweetness</div>
+<div class="petal-label" style="top: 50%; left: 0%; transform: translate(-100%, -50%); margin-left: -10px;">Earthiness</div>
+<div class="petal-label" style="top: 0%; left: 25%; transform: translate(-50%, -100%); margin-top: -10px;">Floral</div>
+<div class="petal-label" style="top: 0%; left: 75%; transform: translate(-50%, -100%); margin-top: -10px;">Spice</div>
+</div>
+</section>
+<!-- Section 2: Keluarga Aromamu -->
+<section>
+<h2 class="font-headline-md text-headline-md text-primary mb-8 border-b border-outline-variant/30 pb-4">Keluarga Aromamu</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container rounded-xl p-6 border border-[#BDA494]/20 flex flex-col items-center text-center transition-transform hover:-translate-y-1 duration-300">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-4">
+<span class="font-display-lg text-title-lg">1</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Warm Amber</h3>
+<p class="font-body-base text-body-base text-on-surface-variant italic">'Pelukan hangat dalam bentuk aroma'</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container rounded-xl p-6 border border-[#BDA494]/20 flex flex-col items-center text-center transition-transform hover:-translate-y-1 duration-300">
+<div class="w-12 h-12 rounded-full bg-surface text-primary flex items-center justify-center mb-4 border border-outline-variant">
+<span class="font-display-lg text-title-lg">2</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Soft Vanilla</h3>
+<p class="font-body-base text-body-base text-on-surface-variant italic">'Kenyamanan yang familiar'</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container rounded-xl p-6 border border-[#BDA494]/20 flex flex-col items-center text-center transition-transform hover:-translate-y-1 duration-300">
+<div class="w-12 h-12 rounded-full bg-surface text-primary flex items-center justify-center mb-4 border border-outline-variant">
+<span class="font-display-lg text-title-lg">3</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Gentle Woods</h3>
+<p class="font-body-base text-body-base text-on-surface-variant italic">'Pijakan yang menenangkan'</p>
+</div>
+</div>
+</section>
+<!-- Section 3: Notes yang Selaras -->
+<section>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Notes yang Selaras</h2>
+<div class="flex flex-wrap gap-3">
+<span class="px-5 py-2 rounded-full bg-[#F2E9E5] font-label-sm text-label-sm text-primary border border-[#BDA494]/30">AMBER</span>
+<span class="px-5 py-2 rounded-full bg-[#F2E9E5] font-label-sm text-label-sm text-primary border border-[#BDA494]/30">VANILLA</span>
+<span class="px-5 py-2 rounded-full bg-[#F2E9E5] font-label-sm text-label-sm text-primary border border-[#BDA494]/30">SANDALWOOD</span>
+<span class="px-5 py-2 rounded-full bg-[#F2E9E5] font-label-sm text-label-sm text-primary border border-[#BDA494]/30">TONKA</span>
+<span class="px-5 py-2 rounded-full bg-[#F2E9E5] font-label-sm text-label-sm text-primary border border-[#BDA494]/30">MUSK</span>
+<span class="px-5 py-2 rounded-full bg-[#F2E9E5] font-label-sm text-label-sm text-primary border border-[#BDA494]/30">CEDAR</span>
+<span class="px-5 py-2 rounded-full bg-[#F2E9E5] font-label-sm text-label-sm text-primary border border-[#BDA494]/30">CHAMOMILE</span>
+</div>
+</section>
+<!-- Section 4: Notes yang dihindari sementara -->
+<section class="bg-surface-container-high rounded-xl p-8 border border-outline-variant/20">
+<div class="flex items-start gap-4 mb-4">
+<span class="material-symbols-outlined text-outline">info</span>
+<div>
+<h2 class="font-title-lg text-title-lg text-primary mb-1">Notes yang dihindari sementara</h2>
+<p class="font-body-base text-body-base text-on-surface-variant italic">Energimu sedang butuh kelembutan.</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-3 mt-4 ml-10">
+<span class="px-5 py-2 rounded-full bg-surface-container/50 font-label-sm text-label-sm text-outline opacity-60 border border-outline-variant/10">INTENSE CITRUS</span>
+<span class="px-5 py-2 rounded-full bg-surface-container/50 font-label-sm text-label-sm text-outline opacity-60 border border-outline-variant/10">SHARP PEPPERMINT</span>
+</div>
+</section>
+<!-- Footer Area specific to this flow -->
+<div class="mt-12 flex flex-col items-center justify-center text-center border-t border-outline-variant/20 pt-8">
+<button class="font-label-lg text-label-lg text-primary underline underline-offset-4 decoration-[#BDA494] hover:opacity-80 transition-opacity mb-4">
+                    Ubah preferensi manual
+                </button>
+<p class="font-body-base text-body-base text-on-surface-variant/70 text-sm">
+                    Kamu bisa mengulang assessment setelah 30 hari.
+                </p>
+</div>
+</div>
+</main>
+<!-- Footer from JSON -->
+<footer class="bg-surface-container dark:bg-surface-container-high w-full px-margin-mobile md:px-margin-desktop py-2xl mt-section-desktop border-t border-outline-variant/20">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed">
+                ITS FAISHA™
+            </div>
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Shipping Info</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Contact Us</a>
+</nav>
+<div class="font-body-base text-body-base text-on-surface-variant dark:text-on-secondary-fixed-variant text-sm">
+                © 2024 ITS FAISHA™. Crafted for Restorative Rituals.
+            </div>
+</div>
+</footer>
+</body></html>

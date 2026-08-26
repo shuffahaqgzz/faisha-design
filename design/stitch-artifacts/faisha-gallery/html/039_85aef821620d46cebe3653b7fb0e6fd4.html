@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pembayaran Diproses - ITS FAISHA(TM)</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#fff0ee",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#f9ddcc",
+                    "on-background": "#291714",
+                    "inverse-primary": "#dbbfca",
+                    "tertiary": "#443327",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#F2E9E5",
+                    "on-tertiary-container": "#d3b9a8",
+                    "on-secondary-fixed": "#2d131b",
+                    "surface-dim": "#f5d2cd",
+                    "inverse-surface": "#402b28",
+                    "background": "#fff8f7",
+                    "inverse-on-surface": "#ffedea",
+                    "secondary-fixed-dim": "#e8bbc4",
+                    "primary-fixed": "#f8dbe6",
+                    "on-primary-fixed-variant": "#55414a",
+                    "outline-variant": "#d0c3c7",
+                    "on-primary-container": "#d1b6c1",
+                    "outline": "#7f7478",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#fff8f7",
+                    "info-slate": "#4A6984",
+                    "surface-variant": "#fedbd6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#4d4448",
+                    "surface-container": "#F7F1EE",
+                    "on-secondary-container": "#7b575f",
+                    "on-tertiary-fixed-variant": "#564336",
+                    "on-surface": "#291714",
+                    "surface-bright": "#fff8f7",
+                    "warning-honey": "#B8860B",
+                    "warm-ivory": "#FAF3EE",
+                    "surface-container-high": "#ffe2de",
+                    "primary": "#433139",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#27180e",
+                    "secondary": "#78555d",
+                    "secondary-fixed": "#ffd9e0",
+                    "primary-fixed-dim": "#dbbfca",
+                    "on-primary-fixed": "#27171f",
+                    "tertiary-fixed-dim": "#dcc1b1",
+                    "surface-container-highest": "#fedbd6",
+                    "primary-container": "#5b4750",
+                    "tertiary-container": "#5c493c",
+                    "error-earthy": "#9E3B3B",
+                    "secondary-container": "#ffd1da",
+                    "success-botanical": "#3D6852",
+                    "on-secondary-fixed-variant": "#5e3e45",
+                    "champagne-taupe": "#BDA494"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "xs": "4px",
+                    "section-mobile": "56px",
+                    "margin-desktop": "40px",
+                    "xl": "32px",
+                    "gutter": "24px",
+                    "sm": "8px",
+                    "2xl": "48px",
+                    "lg": "24px",
+                    "section-desktop": "100px",
+                    "margin-mobile": "16px",
+                    "unit": "4px",
+                    "3xl": "64px"
+            },
+            "fontFamily": {
+                    "title-md": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Playfair Display"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-base": ["Plus Jakarta Sans"],
+                    "title-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Playfair Display"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "body-bold": ["Plus Jakarta Sans"],
+                    "label-lg": ["Plus Jakarta Sans"],
+                    "label-caps": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "title-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["38px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-base": ["16px", {"lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400"}],
+                    "title-lg": ["22px", {"lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+                    "body-bold": ["16px", {"lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+    </style>
+</head>
+<body class="bg-warm-ivory text-primary min-h-screen flex flex-col font-body-base">
+<!-- Supress TopNavBar per instructions: Transactional layout -->
+<main class="flex-grow flex flex-col items-center justify-center px-margin-mobile md:px-margin-desktop py-section-desktop max-w-[800px] mx-auto w-full text-center">
+<!-- Animated Loader -->
+<div class="w-3xl h-3xl mb-xl relative mx-auto rounded-full overflow-hidden flex items-center justify-center bg-surface-tint border border-champagne-taupe">
+<!-- STITCH_SVG_START:ANIMATION_103 class="absolute inset-0 w-full h-full" --><div class="absolute inset-0 w-full h-full" id="animated-svg-ANIMATION_103" style="display:block;">
+@keyframes candle-flicker {
+  0%, 100% { transform: scale(1) rotate(-1deg); opacity: 0.9; }
+  50% { transform: scale(1.05) rotate(1deg); opacity: 1; }
+  25% { transform: scale(0.98) rotate(0.5deg); opacity: 0.85; }
+  75% { transform: scale(1.02) rotate(-0.5deg); opacity: 0.95; }
+}
+
+.candle-flame {
+  animation: candle-flicker 2s ease-in-out infinite;
+  transform-origin: bottom center;
+  fill: #5B4750;
+}
+
+.processing-spinner {
+  border-top-color: #5B4750;
+  animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+</div><!-- STITCH_SVG_END:ANIMATION_103 -->
+</div>
+<!-- Typography -->
+<h1 class="font-headline-lg text-headline-lg md:font-display-lg md:text-display-lg text-primary mb-sm">Memproses Pembayaranmu</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-2xl">
+            Mohon tunggu sebentar - kami sedang mengonfirmasi pembayaranmu dengan BCA Virtual Account. Jangan tutup halaman ini.
+        </p>
+<!-- Order Recap Card -->
+<div class="bg-surface-container rounded-lg p-xl w-full max-w-md mx-auto mb-xl border border-champagne-taupe/30 text-left">
+<div class="flex justify-between items-center mb-md border-b border-champagne-taupe/20 pb-md">
+<span class="font-label-caps text-label-caps text-on-surface-variant">ORDER ID</span>
+<span class="font-title-md text-title-md text-primary">FAI-2026-030841</span>
+</div>
+<div class="flex justify-between items-center mb-md">
+<span class="font-body-base text-body-base text-on-surface-variant">Total</span>
+<span class="font-title-lg text-title-lg text-primary">Rp 685.600</span>
+</div>
+<div class="flex justify-between items-center mb-md">
+<span class="font-body-base text-body-base text-on-surface-variant">Metode</span>
+<span class="font-body-bold text-body-bold text-primary">BCA Virtual Account</span>
+</div>
+<div class="flex justify-between items-center pt-sm mt-md border-t border-champagne-taupe/20">
+<span class="font-body-base text-body-base text-on-surface-variant">Status</span>
+<span class="font-label-sm text-label-sm px-md py-xs rounded-full border border-champagne-taupe text-champagne-taupe bg-transparent uppercase tracking-wider">
+                    Menunggu Konfirmasi
+                </span>
+</div>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant mb-xl italic">
+            Biasanya selesai dalam 1-2 menit
+        </p>
+<!-- Delayed State Info -->
+<div class="bg-tertiary-fixed/30 border border-tertiary-fixed rounded-lg p-lg max-w-md mx-auto mb-lg text-left hidden" id="delayed-state">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-tertiary-container">info</span>
+<div>
+<p class="font-body-base text-body-base text-tertiary-container mb-xs">
+                        Sudah lebih dari 5 menit? Pembayaranmu tetap aman. Cek status di email atau hubungi dukungan.
+                    </p>
+<a class="font-body-bold text-body-bold text-tertiary-container underline hover:text-primary transition-colors" href="#">
+                        Hubungi Dukungan
+                    </a>
+</div>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-outline-variant uppercase tracking-widest max-w-sm mx-auto opacity-70">
+            Tidak perlu membayar ulang - pesanan ini hanya diproses satu kali.
+        </p>
+</main>
+<!-- Supress Footer per instructions: Transactional layout prioritizes canvas -->
+<footer class="bg-surface-container dark:bg-surface-container-highest w-full py-xl px-margin-desktop bg-surface-container-low dark:bg-surface-dim mt-auto border-t border-champagne-taupe/20 text-center">
+<p class="font-body-base text-body-base text-on-surface-variant">© 2024 ITS FAISHA(TM). All rights reserved.</p>
+</footer>
+<script>
+        // Simulate delayed state after 5 seconds for demonstration purposes
+        setTimeout(() => {
+            document.getElementById('delayed-state').classList.remove('hidden');
+        }, 5000);
+    </script>
+</body></html>

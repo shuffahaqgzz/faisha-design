@@ -1,0 +1,9 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-023 RITUAL/FOCUS; Page "Focus Ritual"; route /rituals/focus.
+Chrome: storefront SPEC-NAV. Sticky header top-0 z-50 bg-[#FAF3EE]/85 backdrop-blur-md border-[#BDA494]/20 h-20 px-8; wordmark left. Center nav hidden md:flex gap-8 uppercase text-xs tracking-widest text-[#5B4750]: Beranda, Shop, Rituals, The Journey, Journal. Right [Profile][Cart], no text CTA. Primary h-12 bg-[#5B4750] text-[#FAF3EE]. Footer bg-[#F7F1EE] text-[#47312E] py-16 px-8, 4 cols Shop/Sanctuary/Bantuan/Legal + brand/copyright.
+Sections: use ritual family layout below.
+Layout: hero banner + routine steps vertical timeline + product carousel. Sticky ritual CTA bottom.
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render halaman dalam keadaan aktif dan terisi untuk customer Nadia Prameswari. Tampilkan affordance interaktif yang mengindikasikan kesiapan transisi ke state lain: default, routine-selected, coming-soon.
+Registry Rule: May remain coming soon until product data final.
+Governance: accessible states, truthful copy, and a clear recovery path.

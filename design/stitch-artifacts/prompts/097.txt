@@ -1,0 +1,8 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-097 STATE/ERROR; Page "Library Error & Recovery"; route system://error.
+Chrome: library grid + design-system documentation header; no storefront navbar/footer.
+Sections: labeled state examples, usage guidance, accessible recovery behavior.
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render grid library Design System yang menampilkan semua variasi state berdampingan dalam card berlabel: inline, page, network, permission, integration.
+Registry Rule: Preserve valid user input.
+Governance: no dark patterns or dead ends; accessible labeled recovery paths.

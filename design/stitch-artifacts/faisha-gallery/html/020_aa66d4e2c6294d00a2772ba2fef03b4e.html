@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ITS FAISHA™ - Shop Filter</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#f9ddcc",
+                        "on-tertiary-container": "#d3b9a8",
+                        "surface-container": "#ffe9e6",
+                        "outline": "#7f7478",
+                        "error": "#ba1a1a",
+                        "background": "#fff8f7",
+                        "primary-container": "#5b4750",
+                        "error-earthy": "#9E3B3B",
+                        "surface-bright": "#fff8f7",
+                        "on-error-container": "#93000a",
+                        "on-background": "#291714",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "inverse-primary": "#dbbfca",
+                        "on-primary": "#ffffff",
+                        "warm-ivory": "#FAF3EE",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-primary-container": "#d1b6c1",
+                        "surface-variant": "#fedbd6",
+                        "inverse-surface": "#402b28",
+                        "surface-container-high": "#ffe2de",
+                        "tertiary": "#443327",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "surface-dim": "#f5d2cd",
+                        "warning-honey": "#B8860B",
+                        "secondary-container": "#ffd1da",
+                        "info-slate": "#4A6984",
+                        "surface-container-highest": "#fedbd6",
+                        "on-surface": "#291714",
+                        "surface": "#fff8f7",
+                        "inverse-on-surface": "#ffedea",
+                        "on-secondary-container": "#7b575f",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffd9e0",
+                        "primary": "#433139",
+                        "on-surface-variant": "#4d4448",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#27171f",
+                        "surface-tint": "#6e5962",
+                        "on-secondary-fixed": "#2d131b",
+                        "outline-variant": "#d0c3c7",
+                        "on-tertiary-fixed": "#27180e",
+                        "tertiary-container": "#5c493c",
+                        "surface-container-low": "#fff0ee",
+                        "primary-fixed": "#f8dbe6",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#55414a",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "secondary": "#78555d",
+                        "surface-container-lowest": "#ffffff",
+                        "success-botanical": "#3D6852"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "3xl": "64px",
+                        "section-desktop": "100px",
+                        "unit": "4px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "section-mobile": "56px",
+                        "sm": "8px",
+                        "margin-desktop": "40px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #FAF3EE; } /* Warm Ivory */
+        /* Custom scrollbar for filter panel */
+        .filter-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .filter-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .filter-scroll::-webkit-scrollbar-thumb {
+            background-color: #d0c3c7;
+            border-radius: 20px;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 16px;
+            width: 16px;
+            border-radius: 50%;
+            background: #5b4750;
+            cursor: pointer;
+            margin-top: -6px;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: #d0c3c7;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-warm-ivory/85 backdrop-blur-md border-b border-outline-variant/30 transition-all duration-300">
+<div class="flex justify-between items-center px-margin-desktop py-md max-w-[1200px] mx-auto">
+<div class="flex items-center gap-xl">
+<a class="font-headline-md text-headline-md tracking-tighter text-primary" href="#">ITS FAISHA™</a>
+<div class="hidden md:flex gap-lg">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Beranda</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Journey</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Ritual</a>
+<a class="font-label-caps text-label-caps text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Shop</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Tentang</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">FAQ</a>
+</div>
+</div>
+<div class="flex items-center gap-md text-primary">
+<button class="cursor-pointer hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-grow pt-[88px] flex overflow-hidden">
+<!-- Filter Panel (Expanded State) -->
+<aside class="w-[320px] h-[calc(100vh-88px)] bg-warm-ivory border-r border-outline-variant/30 flex flex-col shrink-0 sticky top-[88px] z-40 overflow-y-auto filter-scroll shadow-[4px_0_24px_rgba(91,71,80,0.02)]">
+<div class="p-lg flex justify-between items-center border-b border-outline-variant/20 sticky top-0 bg-warm-ivory z-10">
+<h2 class="font-title-lg text-title-lg text-primary">Filter &amp; Urutkan</h2>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-lg flex flex-col gap-xl">
+<!-- Categories -->
+<div>
+<h3 class="font-title-md text-title-md text-primary mb-md">Kategori</h3>
+<div class="flex flex-col gap-sm">
+<label class="flex items-center gap-sm cursor-pointer group">
+<input checked="" class="form-checkbox h-4 w-4 text-primary-container border-outline rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface group-hover:text-primary transition-colors">Lilin Aromaterapi</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="form-checkbox h-4 w-4 text-primary-container border-outline rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface-variant group-hover:text-primary transition-colors">Diffuser</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="form-checkbox h-4 w-4 text-primary-container border-outline rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface-variant group-hover:text-primary transition-colors">Room Spray</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="form-checkbox h-4 w-4 text-primary-container border-outline rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface-variant group-hover:text-primary transition-colors">Pillow Mist</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="form-checkbox h-4 w-4 text-primary-container border-outline rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface-variant group-hover:text-primary transition-colors">Jurnal</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="form-checkbox h-4 w-4 text-primary-container border-outline rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface-variant group-hover:text-primary transition-colors">Ritual Set</span>
+</label>
+</div>
+</div>
+<!-- Rituals -->
+<div class="pt-lg border-t border-outline-variant/20">
+<h3 class="font-title-md text-title-md text-primary mb-md">Ritual</h3>
+<div class="flex flex-wrap gap-sm">
+<button class="px-md py-xs rounded-full border border-primary-container bg-primary-container text-warm-ivory font-label-sm text-label-sm transition-colors">Morning</button>
+<button class="px-md py-xs rounded-full border border-outline-variant text-on-surface-variant hover:border-primary-container hover:text-primary font-label-sm text-label-sm transition-colors bg-transparent">Focus</button>
+<button class="px-md py-xs rounded-full border border-outline-variant text-on-surface-variant hover:border-primary-container hover:text-primary font-label-sm text-label-sm transition-colors bg-transparent">Home</button>
+<button class="px-md py-xs rounded-full border border-outline-variant text-on-surface-variant hover:border-primary-container hover:text-primary font-label-sm text-label-sm transition-colors bg-transparent">Sleep</button>
+<button class="px-md py-xs rounded-full border border-outline-variant text-on-surface-variant hover:border-primary-container hover:text-primary font-label-sm text-label-sm transition-colors bg-transparent">Soul</button>
+</div>
+</div>
+<!-- Price Slider -->
+<div class="pt-lg border-t border-outline-variant/20">
+<h3 class="font-title-md text-title-md text-primary mb-md">Harga</h3>
+<div class="px-xs">
+<input class="w-full" max="1500000" min="50000" type="range" value="1500000"/>
+<div class="flex justify-between mt-sm font-label-sm text-label-sm text-on-surface-variant">
+<span>Rp 50.000</span>
+<span>Rp 1.500.000</span>
+</div>
+</div>
+</div>
+<!-- Availability -->
+<div class="pt-lg border-t border-outline-variant/20 pb-xl">
+<h3 class="font-title-md text-title-md text-primary mb-md">Ketersediaan</h3>
+<div class="flex flex-col gap-sm">
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="form-checkbox h-4 w-4 text-primary-container border-outline rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface-variant group-hover:text-primary transition-colors">Ready Stock</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="form-checkbox h-4 w-4 text-primary-container border-outline rounded focus:ring-primary-container focus:ring-offset-warm-ivory bg-transparent" type="checkbox"/>
+<span class="font-body-base text-body-base text-on-surface-variant group-hover:text-primary transition-colors">Pre-Order</span>
+</label>
+</div>
+</div>
+</div>
+<div class="p-lg border-t border-outline-variant/20 mt-auto bg-warm-ivory sticky bottom-0 z-10">
+<button class="w-full h-[48px] bg-primary-container text-warm-ivory font-label-lg text-label-lg rounded hover:opacity-90 transition-opacity">Terapkan Filter</button>
+</div>
+</aside>
+<!-- Product Grid Area (Dimmed) -->
+<div class="flex-grow relative bg-warm-ivory">
+<!-- Overlay for dimmed effect -->
+<div class="absolute inset-0 bg-warm-ivory/40 z-30 pointer-events-none backdrop-blur-[1px]"></div>
+<div class="max-w-[1080px] mx-auto px-lg py-xl flex flex-col h-full">
+<!-- Top Bar: Filters & Sort -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-md mb-xl relative z-20">
+<div class="flex flex-col gap-sm">
+<span class="font-body-base text-body-base text-on-surface-variant">12 produk ditemukan</span>
+<div class="flex flex-wrap items-center gap-sm">
+<span class="inline-flex items-center gap-xs px-sm py-xs rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-outline-variant/30">
+                                Lilin Aromaterapi
+                                <button class="hover:text-error transition-colors"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-xs px-sm py-xs rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-outline-variant/30">
+                                Morning Ritual
+                                <button class="hover:text-error transition-colors"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline decoration-outline-variant hover:decoration-primary transition-all ml-xs">Reset Semua</button>
+</div>
+</div>
+<!-- Sort Dropdown (Open State) -->
+<div class="relative w-full md:w-auto mt-md md:mt-0">
+<button class="w-full md:w-[200px] h-[48px] px-md flex justify-between items-center bg-white border border-primary-container text-primary font-body-base text-body-base rounded shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<span>Paling Sesuai</span>
+<span class="material-symbols-outlined transition-transform rotate-180">expand_more</span>
+</button>
+<div class="absolute top-full left-0 right-0 mt-xs bg-white border border-outline-variant/30 rounded shadow-[0_4px_20px_rgba(91,71,80,0.08)] py-sm z-50">
+<button class="w-full text-left px-md py-sm font-body-base text-body-base text-primary bg-surface-container-low hover:bg-surface-container transition-colors flex justify-between items-center">
+                                Paling Sesuai
+                                <span class="material-symbols-outlined text-[18px]">check</span>
+</button>
+<button class="w-full text-left px-md py-sm font-body-base text-body-base text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors">Terbaru</button>
+<button class="w-full text-left px-md py-sm font-body-base text-body-base text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors">Harga Terendah</button>
+<button class="w-full text-left px-md py-sm font-body-base text-body-base text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors">Harga Tertinggi</button>
+<button class="w-full text-left px-md py-sm font-body-base text-body-base text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors">Rating</button>
+</div>
+</div>
+</div>
+<!-- Product Grid (2x4 as requested, simulating a subset for the view) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-gutter gap-y-xl overflow-y-auto pb-3xl">
+<!-- Product Card 1 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="relative aspect-[4/5] mb-md overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A minimalist, beautifully styled product shot of a dark plum glass candle jar sitting on a raw oak wooden table. Soft, diffused morning light streams in, highlighting the subtle gold foil label. Beside it sits a small, rustic ceramic dish and a sprig of dried lavender. The mood is calm, restorative, and intimately soulful." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlT1KkntlJukWQZtbdriPQt6YX8IS9UbOe6AXZ9FuCgBZK3qGlE9voljrBCe5c77V8wTe3r5x5SUq1Lgm1mDXeCMx7XLYtvL8ib5sYYzbM1gID0nvcMLy1V-8lFkFq8ui_1GJN3pcL_f8pmFXhQlL9kFPyhDgzbAsQN38XJyx3ug4vqFlkccgsGUfCBhxLANaMpaRJP3_srQ6POc0RZhJIQ6_t4MJ38sY4_MdisOKoQeNjWWmLRqP0ajzY1Z55YnIm7liOvB0tMHc"/>
+<div class="absolute top-sm left-sm px-xs py-[2px] bg-warm-ivory/90 backdrop-blur-sm text-primary font-label-caps text-[10px] uppercase tracking-wider rounded-sm">Best Seller</div>
+</div>
+<h4 class="font-headline-md text-[20px] text-primary mb-xs group-hover:text-secondary transition-colors">Aurora Focus Candle</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mb-sm">Wild Plum &amp; Sandalwood</p>
+<p class="font-label-lg text-label-lg text-primary mt-auto">Rp 350.000</p>
+</div>
+<!-- Product Card 2 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="relative aspect-[4/5] mb-md overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A close-up, highly textured editorial shot of loose chamomile and sage tea leaves scattered gracefully across a weathered, reclaimed wood cutting board. The lighting is warm, golden hour sunlight, creating deep, evocative shadows. The aesthetic feels organic, grounded, and deeply tied to nature and restorative rituals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWS9OoqQ08xLbGKEHEkM3M0R-1MC9vGGCHdR6pqVuwcEGq7JwCrniz8KQj4hED9AKZLQ1iL0MAOEGNbgsXgZ-SZhy7BVtkk4k3V7YbZchdXAibP0IBLQqK4OAj9ItbpVSgeH8YcrhPHZzlnjuj-szRxZGffscQ5Qk3fJL1PqRNHQXQI0Jb6o533pHgYb0ewCDyjf_ZiefF4HGjHSGsEzP6UQr-bqux1Bo_gGN7DnBLMFP6ygyRimDAjpUX0LLsolQpTA--vIvaaPA"/>
+</div>
+<h4 class="font-headline-md text-[20px] text-primary mb-xs group-hover:text-secondary transition-colors">Morning Clarity Blend</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mb-sm">Chamomile &amp; Sage</p>
+<p class="font-label-lg text-label-lg text-primary mt-auto">Rp 120.000</p>
+</div>
+<!-- Product Card 3 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="relative aspect-[4/5] mb-md overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="An ethereal macro photograph showing a single drop of golden essential oil falling into a shallow, matte ceramic bowl filled with oil. Tiny ripples radiate outward. The background is softly blurred, showing hints of dried rose petals and lavender buds on a textured linen cloth. The lighting is bright yet soft, creating a serene, mindful atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQQXvL_6Cr2noFGzUV2ztI0uHwHzNEHEhkP6BzYk2zvvK5oimPxjYUuj1ivY7riZ1MuEn2b5xZGkQsbfG9D_q1ngiskfLIQpnI3D37GJx14y5IOt-Bc90URYW0L6oLjfuWYrk0_p4PgpZKO8T1ivJ79dtiGBo5Xhx6HmRFPO5Bv0GqK-9npK3NeQ7zuQofZ8qfj5tzK7h-RVm_vrr-vtTbq2FDIRttZ3lgjps1wi2cZ4X4HQ-9bVrQLw-HhVwN2IEKqvT-pKHps98"/>
+</div>
+<h4 class="font-headline-md text-[20px] text-primary mb-xs group-hover:text-secondary transition-colors">Soul Ritual Oil</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mb-sm">Rose &amp; Frankincense</p>
+<p class="font-label-lg text-label-lg text-primary mt-auto">Rp 280.000</p>
+</div>
+<!-- Product Card 4 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="relative aspect-[4/5] mb-md overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A tactile, moody still life featuring a smoldering stick of Palo Santo held gently by a hand with delicate gold rings. A wisp of evocative smoke curls upward against a softly blurred background of dried botanicals and a linen cloth. The color palette features warm ivory, deep earthy browns, and muted plum tones, conveying a sense of spiritual grounding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCozjUFpP-k8MO7vBEkUlH02oJNpoFXEA-Xb-ZeZz_J2R3oRTeCBiNvXqAQtnTLccQDPDaszIoTwYIwAPebiihMKzjhsA0qhPDdQIwWFYsNteI9VYhObahupZHX9a2LWKr044ZMci0_R_ougpA7ROyN4r0bPGoZACK1w3NxorY6zbGyV3TfZRKIbiQMPELHRQdQ0LMnv5QSLoE2ONHRmqEpK6OOfjBeSzJNWYGg4IS19qBHgt-QXVWumHrWzw1bL-hXVu6oKZawIQ"/>
+</div>
+<h4 class="font-headline-md text-[20px] text-primary mb-xs group-hover:text-secondary transition-colors">Sacred Space Palo Santo</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mb-sm">Sustainably Sourced</p>
+<p class="font-label-lg text-label-lg text-primary mt-auto">Rp 85.000</p>
+</div>
+<!-- Product Card 5 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="relative aspect-[4/5] mb-md overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A pristine, minimalist shot of a white ceramic essential oil diffuser emitting a gentle plume of mist. It sits on a smooth stone coaster atop a light oak surface. Beside it is a small, rough-hewn amethyst crystal cluster. The background is a clean warm ivory wall. The image exudes calm, purity, and modern wellness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATuUrOFCSmo8SNNqnZQLjWAn1Y771Bpe82a7RhWOvE9Cj5wWNXZyaVjYu9AQDOqKRf5HhIc3-dU1x7bwFKZeWtZOOi70gyeKEZivoHVX-EOFuA1fdpxX05CDFhdkqabLHYJ_m6UfMLeIOxp2IMunL6EQj9k0dc_DokQ9y_EqJCvC9WEkl1KHpl9baRDyYjgI2IvkhMDpUMFriYN2g1rSpvJchtb2Nqy4tufJ7VhgDZ69v6USd6BzYMcQnU_OBFeSljkcxLjNkTqXM"/>
+</div>
+<h4 class="font-headline-md text-[20px] text-primary mb-xs group-hover:text-secondary transition-colors">Ceramic Mist Diffuser</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mb-sm">Matte White</p>
+<p class="font-label-lg text-label-lg text-primary mt-auto">Rp 650.000</p>
+</div>
+<!-- Product Card 6 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="relative aspect-[4/5] mb-md overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="An intimate, top-down view of a beautifully bound journal with a raw, deckled edge paper and a soft linen cover tied loosely with a faded plum silk ribbon. It rests next to a minimalist brass pen and a steaming cup of tea in an artisanal ceramic mug. The setting implies slow, intentional mornings and self-reflection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdw5ymqtXYC1_LvdaobvV0RYDUmteBN5RijfXYfnbBfgz2z2w5IKpQXpAegatecb1kKdc0tLxMkk3DgkJhfT1DNsSkX2QrRWJn65YEKoH7GtlG8faRlH4yoa1XUK1dQqYs4_k38L50z0AmbDsAG2kSE80zjw2iP2wiqFpL7luGQPCedHInEVLqDi3a_rO5noELWLlzoEBGNcUg8YEw5QNT27dy3ZLCe8A04ZDg5TEwNCcr1KQPxKGdtOQ7yzlLuvMjS0EqHhvBKE8"/>
+</div>
+<h4 class="font-headline-md text-[20px] text-primary mb-xs group-hover:text-secondary transition-colors">Guided Intention Journal</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mb-sm">Linen Bound, 120 pages</p>
+<p class="font-label-lg text-label-lg text-primary mt-auto">Rp 220.000</p>
+</div>
+<!-- Product Card 7 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="relative aspect-[4/5] mb-md overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A close-up shot of a dark amber glass bottle of room spray sitting on a softly textured, light linen fabric. Next to it are a few scattered deep burgundy rose petals with tiny, glistening water droplets on them. The lighting is moody and intimate, highlighting the rich, tactile contrast between the glass, linen, and velvet-like petals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAET_haJSlUXKUd0aGGyaQIsU3R5nsPUWTmTTl0SXx1IghO2zV47yWg-yQxw-lchu9eh1chf6Uwv0iozgybW475kVr8JKGEw0QzHSs5e8HtMCHhHIAArx7FijgDG0o15sKHfRtWsL0bZOk2vedHUymZ9Q7AUPb_mC7Rq2S4QzxNWutDy0Tf3t4IDcC5KQMl11siOUJrUeML63StRICAtOYYW3dGgqQmsvhyE6i9LQLNAfqYdnl_6JgtCoW0kzrPvOVLItqG1LJe6_s"/>
+<div class="absolute top-sm left-sm px-xs py-[2px] bg-surface-variant/90 backdrop-blur-sm text-primary font-label-caps text-[10px] uppercase tracking-wider rounded-sm">Pre-Order</div>
+</div>
+<h4 class="font-headline-md text-[20px] text-primary mb-xs group-hover:text-secondary transition-colors">Midnight Rose Mist</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mb-sm">Room &amp; Linen Spray</p>
+<p class="font-label-lg text-label-lg text-primary mt-auto">Rp 180.000</p>
+</div>
+<!-- Product Card 8 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="relative aspect-[4/5] mb-md overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A beautifully curated set of ritual items arranged on a soft, warm ivory surface. The set includes a small incense holder, a bundle of sage, a tiny vial of oil, and a small, raw quartz crystal. Smoke gently rises from the incense, catching the natural light. The composition is balanced, asymmetric, and deeply soothing, perfect for a high-end wellness brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMpqmT_tntLsL2uaV2oMvomMLun9pfhX1DIZnW2fnqpa3h04paPfWvC45Wccx2L5rhdIeTOx50kIQ_R9aeDadzkYBWQ4ym0liDqk0hk8Mrba5BmHPwS7EjdjtG_ZQ5OW8dFPJ9uayotmRJZ_0PHjYbN56mo0UtHmkfeJjSvfOgqupfoeKSk7ZmlfEgyn2-Mp3Mz6-HZdLntwGYzs8Lt7jEK1mUEuK9FTL7sNAzLwbu0sw_BZb5PTGGJDUOMf-4CQ_ovTMt0LH8kCI"/>
+</div>
+<h4 class="font-headline-md text-[20px] text-primary mb-xs group-hover:text-secondary transition-colors">Complete Restorative Set</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mb-sm">Curated Essentials</p>
+<p class="font-label-lg text-label-lg text-primary mt-auto">Rp 850.000</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

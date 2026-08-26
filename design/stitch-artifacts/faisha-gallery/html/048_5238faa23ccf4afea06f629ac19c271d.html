@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beautiful Soul Assessment - Pertanyaan 2 - Emosi | ITS FAISHA™</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#fedbd6",
+                        "surface-tint": "#6e5962",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "surface-bright": "#fff8f7",
+                        "secondary-container": "#ffd1da",
+                        "on-background": "#291714",
+                        "tertiary-container": "#5c493c",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "surface-container-low": "#fff0ee",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-primary-fixed": "#27171f",
+                        "primary-fixed-dim": "#dbbfca",
+                        "primary-container": "#5b4750",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffd9e0",
+                        "on-primary-container": "#d1b6c1",
+                        "surface": "#fff8f7",
+                        "on-tertiary-container": "#d3b9a8",
+                        "surface-container": "#ffe9e6",
+                        "inverse-on-surface": "#ffedea",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#443327",
+                        "outline": "#7f7478",
+                        "on-surface": "#291714",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#402b28",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#f8dbe6",
+                        "background": "#fff8f7",
+                        "primary": "#433139",
+                        "on-secondary-fixed": "#2d131b",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#27180e",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#f9ddcc",
+                        "outline-variant": "#d0c3c7",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "secondary": "#78555d",
+                        "on-primary-fixed-variant": "#55414a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#7b575f",
+                        "info-slate": "#4A6984",
+                        "success-botanical": "#3D6852",
+                        "error-earthy": "#9E3B3B",
+                        "surface-container-high": "#ffe2de",
+                        "warning-honey": "#B8860B",
+                        "surface-variant": "#fedbd6",
+                        "warm-ivory": "#FAF3EE",
+                        "on-surface-variant": "#4d4448",
+                        "inverse-primary": "#dbbfca",
+                        "surface-dim": "#f5d2cd",
+                        "champagne-taupe": "#BDA494",
+                        "deep-soul-plum": "#5B4750",
+                        "espresso": "#291714"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "40px",
+                        "xl": "32px",
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "section-desktop": "100px",
+                        "md": "16px",
+                        "margin-mobile": "16px",
+                        "3xl": "64px",
+                        "2xl": "48px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "section-mobile": "56px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Restorative Animations */
+        @keyframes subtle-fade-in {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: subtle-fade-in 0.8s ease-out forwards;
+        }
+        .stagger-1 { animation-delay: 0.1s; opacity: 0; }
+        .stagger-2 { animation-delay: 0.2s; opacity: 0; }
+        .stagger-3 { animation-delay: 0.3s; opacity: 0; }
+        .stagger-4 { animation-delay: 0.4s; opacity: 0; }
+        
+        /* Card Interactions */
+        .choice-card {
+            transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .choice-card:hover:not(.selected) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(91, 71, 80, 0.04);
+            border-color: #dcc1b1; /* tertiary-fixed-dim as hover state */
+        }
+        .choice-card.selected {
+            border-color: #5B4750; /* deep-soul-plum */
+            background-color: #F2E9E5; /* Subtle tint */
+            transform: scale(0.99);
+        }
+        
+        /* Custom Scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF3EE; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #dcc1b1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #BDA494; 
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-espresso font-body-base min-h-screen flex flex-col antialiased selection:bg-secondary-fixed-dim selection:text-on-background">
+<!-- Top Navigation Header -->
+<header class="fixed top-0 w-full z-50 bg-warm-ivory/90 backdrop-blur-md border-b border-champagne-taupe/30">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop h-20 flex justify-between items-center">
+<a class="font-display-lg-mobile md:font-display-lg text-primary tracking-tighter hover:opacity-80 transition-opacity" href="#">
+                ITS FAISHA™
+            </a>
+<a class="font-label-lg text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2 group" href="#">
+<span class="hidden sm:inline">Keluar tanpa kehilangan jawaban</span>
+<span class="sm:hidden">Keluar</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">logout</span>
+</a>
+</div>
+<!-- Progress Bar Area -->
+<div class="w-full bg-surface-container-low">
+<div class="h-1 bg-champagne-taupe/20 w-full">
+<!-- 2/7 filled = ~28% -->
+<div class="h-full bg-deep-soul-plum rounded-r-full transition-all duration-1000 ease-in-out w-[28.5%]"></div>
+</div>
+<div class="text-center py-2">
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest">Lapisan 2 dari 7: Emosi</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center pt-32 pb-40 px-margin-mobile md:px-margin-desktop">
+<div class="w-full max-w-[720px] mx-auto animate-fade-in">
+<!-- Question Header -->
+<div class="text-center mb-16 space-y-6 stagger-1">
+<span class="font-display-lg text-champagne-taupe/50 block text-8xl md:text-9xl leading-none font-light mb-[-2rem] md:mb-[-3rem] -z-10 relative">02</span>
+<h1 class="font-headline-lg md:font-headline-lg text-primary text-center max-w-2xl mx-auto leading-tight">
+                    Akhir-akhir ini, emosi yang paling sering hadir adalah...
+                </h1>
+<p class="font-body-base text-on-surface-variant italic">
+                    Jujur pada dirimu - tidak ada jawaban yang salah
+                </p>
+</div>
+<!-- Answer Grid (2x2) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 mb-12 stagger-2">
+<!-- Option A -->
+<button aria-pressed="false" class="choice-card w-full text-left bg-white border border-champagne-taupe rounded-xl p-6 flex flex-col items-center gap-4 group cursor-pointer h-full" type="button">
+<div class="w-24 h-24 rounded-full bg-surface-container-low flex items-center justify-center overflow-hidden mb-2">
+<!-- Using crop of the provided image to represent 'Gelisah' -->
+<div class="w-full h-full bg-cover bg-[0_0]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9cXaGqYg7HX1G2ZD0fmOWkERLbIRmNm6e3fS-AJCrT34hnI6sxO8Wt7lIXqWAJSKgFFY8apD7keuhV7vy4vzD6b95-b3W4vvlzug0yb8Qy2AW59jrjIA5NYAL_YuKkKXVteoKpg3f2vBAhCL6s0dxyIK122PBYSDiF9yPVkJdyLcsXaue1itIBGBZYizYpYUb4-7ELMVXJY90HpqBNYBwr_JEtU-OVLija0yquOzeTT42NkAbewSP5x6Z5aQ-szTFS70A7FyKXqQ');"></div>
+</div>
+<span class="font-title-md text-primary text-center">Gelisah - banyak yang menumpuk</span>
+<div class="mt-auto pt-4 w-full flex justify-center">
+<div class="w-6 h-6 rounded-full border border-champagne-taupe group-[.selected]:border-deep-soul-plum group-[.selected]:bg-deep-soul-plum flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[14px] text-white opacity-0 group-[.selected]:opacity-100">check</span>
+</div>
+</div>
+</button>
+<!-- Option B - SELECTED STATE -->
+<button aria-pressed="true" class="choice-card selected w-full text-left bg-white border border-deep-soul-plum bg-[#F2E9E5] rounded-xl p-6 flex flex-col items-center gap-4 group cursor-pointer h-full" type="button">
+<div class="w-24 h-24 rounded-full bg-surface-container-low flex items-center justify-center overflow-hidden mb-2">
+<!-- Using crop of the provided image to represent 'Lelah' -->
+<div class="w-full h-full bg-cover bg-[100%_0]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9cXaGqYg7HX1G2ZD0fmOWkERLbIRmNm6e3fS-AJCrT34hnI6sxO8Wt7lIXqWAJSKgFFY8apD7keuhV7vy4vzD6b95-b3W4vvlzug0yb8Qy2AW59jrjIA5NYAL_YuKkKXVteoKpg3f2vBAhCL6s0dxyIK122PBYSDiF9yPVkJdyLcsXaue1itIBGBZYizYpYUb4-7ELMVXJY90HpqBNYBwr_JEtU-OVLija0yquOzeTT42NkAbewSP5x6Z5aQ-szTFS70A7FyKXqQ');"></div>
+</div>
+<span class="font-title-md text-primary text-center">Lelah - butuh pemulihan</span>
+<div class="mt-auto pt-4 w-full flex justify-center">
+<div class="w-6 h-6 rounded-full border border-deep-soul-plum bg-deep-soul-plum flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[14px] text-white opacity-100">check</span>
+</div>
+</div>
+</button>
+<!-- Option C -->
+<button aria-pressed="false" class="choice-card w-full text-left bg-white border border-champagne-taupe rounded-xl p-6 flex flex-col items-center gap-4 group cursor-pointer h-full" type="button">
+<div class="w-24 h-24 rounded-full bg-surface-container-low flex items-center justify-center overflow-hidden mb-2">
+<!-- Using crop of the provided image to represent 'Naik turun' -->
+<div class="w-full h-full bg-cover bg-[0_100%]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9cXaGqYg7HX1G2ZD0fmOWkERLbIRmNm6e3fS-AJCrT34hnI6sxO8Wt7lIXqWAJSKgFFY8apD7keuhV7vy4vzD6b95-b3W4vvlzug0yb8Qy2AW59jrjIA5NYAL_YuKkKXVteoKpg3f2vBAhCL6s0dxyIK122PBYSDiF9yPVkJdyLcsXaue1itIBGBZYizYpYUb4-7ELMVXJY90HpqBNYBwr_JEtU-OVLija0yquOzeTT42NkAbewSP5x6Z5aQ-szTFS70A7FyKXqQ');"></div>
+</div>
+<span class="font-title-md text-primary text-center">Datang dan pergi - naik turun</span>
+<div class="mt-auto pt-4 w-full flex justify-center">
+<div class="w-6 h-6 rounded-full border border-champagne-taupe group-[.selected]:border-deep-soul-plum group-[.selected]:bg-deep-soul-plum flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[14px] text-white opacity-0 group-[.selected]:opacity-100">check</span>
+</div>
+</div>
+</button>
+<!-- Option D -->
+<button aria-pressed="false" class="choice-card w-full text-left bg-white border border-champagne-taupe rounded-xl p-6 flex flex-col items-center gap-4 group cursor-pointer h-full" type="button">
+<div class="w-24 h-24 rounded-full bg-surface-container-low flex items-center justify-center overflow-hidden mb-2">
+<!-- Using crop of the provided image to represent 'Tenang' -->
+<div class="w-full h-full bg-cover bg-[100%_100%]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9cXaGqYg7HX1G2ZD0fmOWkERLbIRmNm6e3fS-AJCrT34hnI6sxO8Wt7lIXqWAJSKgFFY8apD7keuhV7vy4vzD6b95-b3W4vvlzug0yb8Qy2AW59jrjIA5NYAL_YuKkKXVteoKpg3f2vBAhCL6s0dxyIK122PBYSDiF9yPVkJdyLcsXaue1itIBGBZYizYpYUb4-7ELMVXJY90HpqBNYBwr_JEtU-OVLija0yquOzeTT42NkAbewSP5x6Z5aQ-szTFS70A7FyKXqQ');"></div>
+</div>
+<span class="font-title-md text-primary text-center">Tenang - sedang dalam fase baik</span>
+<div class="mt-auto pt-4 w-full flex justify-center">
+<div class="w-6 h-6 rounded-full border border-champagne-taupe group-[.selected]:border-deep-soul-plum group-[.selected]:bg-deep-soul-plum flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[14px] text-white opacity-0 group-[.selected]:opacity-100">check</span>
+</div>
+</div>
+</button>
+</div>
+<!-- Save Status -->
+<div class="flex items-center justify-center gap-2 text-success-botanical opacity-80 stagger-3">
+<span class="material-symbols-outlined text-[16px]">cloud_done</span>
+<span class="font-label-sm">Tersimpan otomatis</span>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+<footer class="fixed bottom-0 w-full bg-warm-ivory/95 backdrop-blur-xl border-t border-champagne-taupe/20 py-4 z-50">
+<div class="max-w-[720px] mx-auto px-margin-mobile flex flex-col gap-4">
+<div class="flex justify-between items-center w-full">
+<!-- Ghost Button (Kembali) -->
+<button class="px-6 py-3 font-label-lg text-deep-soul-plum hover:bg-surface-container-low rounded-lg transition-colors flex items-center gap-2 min-w-[120px] justify-center" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+                    Kembali
+                </button>
+<!-- Primary Button (Lanjut) -->
+<button class="px-8 py-3 bg-deep-soul-plum text-warm-ivory font-label-lg rounded-lg hover:bg-primary-fixed-variant transition-colors min-w-[120px] justify-center flex items-center gap-2 shadow-sm" type="button">
+                    Lanjut
+                    <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+<!-- Reassurance Text -->
+<div class="text-center">
+<p class="font-label-sm text-on-surface-variant/70 flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[12px]">lock</span>
+                    Jawabanmu bersifat pribadi dan tidak dibagikan.
+                </p>
+</div>
+</div>
+</footer>
+<!-- Simple interaction script for demo purposes -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.choice-card');
+            
+            cards.forEach(card => {
+                card.addEventListener('click', function() {
+                    // Remove selected state from all
+                    cards.forEach(c => {
+                        c.classList.remove('selected');
+                        c.setAttribute('aria-pressed', 'false');
+                        c.style.backgroundColor = 'white';
+                        c.style.borderColor = '#BDA494'; // champagne-taupe
+                    });
+                    
+                    // Add to clicked
+                    this.classList.add('selected');
+                    this.setAttribute('aria-pressed', 'true');
+                    this.style.backgroundColor = '#F2E9E5';
+                    this.style.borderColor = '#5B4750'; // deep-soul-plum
+                });
+            });
+        });
+    </script>
+</body></html>

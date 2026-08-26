@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About | ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "warm-ivory": "#FAF3EE",
+                        "success-botanical": "#3D6852",
+                        "secondary-container": "#ffd1da",
+                        "on-surface": "#291714",
+                        "on-secondary": "#ffffff",
+                        "error-earthy": "#9E3B3B",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#4d4448",
+                        "primary-fixed": "#f8dbe6",
+                        "on-secondary-fixed": "#2d131b",
+                        "tertiary-fixed": "#f9ddcc",
+                        "on-background": "#291714",
+                        "background": "#fff8f7",
+                        "on-primary-fixed-variant": "#55414a",
+                        "on-secondary-container": "#7b575f",
+                        "surface-dim": "#f5d2cd",
+                        "surface": "#fff8f7",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffd9e0",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#d0c3c7",
+                        "primary": "#433139",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#fff0ee",
+                        "surface-container-high": "#ffe2de",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "warning-honey": "#B8860B",
+                        "inverse-primary": "#dbbfca",
+                        "surface-container": "#F7F1EE",
+                        "on-primary-container": "#d1b6c1",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "surface-tint": "#F2E9E5",
+                        "outline": "#7f7478",
+                        "secondary": "#78555d",
+                        "surface-bright": "#fff8f7",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#5c493c",
+                        "info-slate": "#4A6984",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#27180e",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "tertiary": "#443327",
+                        "on-tertiary-container": "#d3b9a8",
+                        "inverse-surface": "#402b28",
+                        "primary-container": "#5b4750",
+                        "surface-container-highest": "#fedbd6",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "inverse-on-surface": "#ffedea",
+                        "on-primary-fixed": "#27171f",
+                        "surface-variant": "#fedbd6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "2xl": "48px",
+                        "section-desktop": "100px",
+                        "margin-mobile": "16px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "section-mobile": "56px",
+                        "unit": "4px",
+                        "3xl": "64px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "margin-desktop": "40px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #FAF3EE; color: #291714; }
+        .hairline-border { border-color: #BDA494; }
+        .diffused-shadow { box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04); }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col selection:bg-primary/20 selection:text-primary">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-warm-ivory/85 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-[1200px] mx-auto">
+<a class="font-headline-md text-headline-md text-primary tracking-tight hover:opacity-80 transition-all duration-300" href="/">ITS FAISHA™</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="/rituals">Rituals</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="/journal">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="/community">Community</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="/about">About</a>
+</nav>
+<div class="flex items-center space-x-6">
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-300 hidden md:block">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+<a class="hidden md:inline-flex items-center justify-center bg-primary text-warm-ivory px-6 h-[48px] rounded hover:opacity-90 transition-opacity font-label-lg" href="/shop">Shop Now</a>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full pt-section-desktop pb-section-desktop overflow-hidden min-h-[600px] flex items-center">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover object-center opacity-40" data-alt="A soft, ethereal still-life setup featuring delicate Indonesian botanicals, a gently glowing candle, and a handcrafted ceramic bowl resting on natural linen. The lighting is bright, airy, and restorative, evoking a sense of calm and intentional self-care. The color palette is composed of warm ivory, soft taupes, and subtle hints of deep plum." src="https://lh3.googleusercontent.com/aida/AEtjO1VuPh2rUW16mJTX5C9cHAyxNp_HinV6fgi-KYplHKRYtTXUQcBNPvfFOM85GT-shEyZ0E7ogvyEBQWsXSI4VYbhEPWMio88sezIuQv6qSaxZb0W8P6qayNxZCIEBaybscrNrLI5K5SaZfhs6Fa6th_i2hyjNHGtLquS3dK4-Ah0sJCEA1Cz424oHMAJs0-NPgJceytsd4AXTYL1ajvFni_F8yliNJYxh93yjFJkqZcRREI8rjMdVU0yzg"/>
+<div class="absolute inset-0 bg-warm-ivory/60 mix-blend-overlay"></div>
+</div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-margin-desktop w-full text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-6 max-w-3xl mx-auto">About ITS FAISHA™</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    A sanctuary for those seeking to reconnect with their inner beauty through the sacred arts of fragrance and intentional ritual.
+                </p>
+</div>
+</section>
+<!-- Brand Philosophy Section -->
+<section class="py-section-desktop max-w-[1200px] mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-6 md:pr-12">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Soul First, Ritual Before Product</h2>
+<p class="font-body-base text-body-base text-on-surface-variant mb-6 leading-relaxed">
+                        We believe that true wellness begins with self-connection. Our approach is rooted in fragrance-led self-discovery, inviting you to slow down and listen to what your spirit needs. 
+                    </p>
+<p class="font-body-base text-body-base text-on-surface-variant leading-relaxed">
+                        Drawing from the rich heritage of premium Indonesian wellness traditions, every element of ITS FAISHA™ is designed to transform routine into reverence. It is not merely about smelling beautiful, but feeling deeply aligned.
+                    </p>
+</div>
+<div class="md:col-span-6 mt-12 md:mt-0">
+<div class="relative aspect-[3/4] w-full max-w-md mx-auto overflow-hidden rounded-sm">
+<img class="w-full h-full object-cover object-center" data-alt="A macro shot of essential oil drops falling into a shallow ceramic dish filled with clear water, surrounded by scattered dried rose petals and lavender buds. The composition is tactile and organic, shot with a shallow depth of field. The lighting is warm and natural, emphasizing the amber hue of the oil against the soft ivory background." src="https://lh3.googleusercontent.com/aida/AEtjO1XYLZTrRPC4iu1I8CgJ6uMy2Jm1Vixvo4kx5TvZEHJ0lcgY3-ADwGxkT-a1hRbtLvMPETFauW1jWqptEP8vtLmJZIi1W9vP1IYsXqg2MlEkf7SnwDmK_WIaDojcohVoPZuhs7cXRrmhNRckitpXu3xhjYE43HSQKTWrqLvA3pTHB-S4igZSshrq2WQIAxyLjbleOi4iXkL011dbtFJXhaxWcGdQS1Iml6sleJQAkj-uPGfjdxJCF-Lcgz8"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Values Grid -->
+<section class="py-section-desktop bg-surface-container/50">
+<div class="max-w-[1200px] mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-surface-container p-8 border border-[#BDA494] rounded-sm diffused-shadow flex flex-col items-start hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary mb-4 text-[32px] font-light">self_improvement</span>
+<h3 class="font-title-md text-title-md text-primary mb-3">Authentic Self-Discovery</h3>
+<p class="font-body-base text-body-base text-on-surface-variant text-sm">Guided paths to your true essence.</p>
+</div>
+<div class="bg-surface-container p-8 border border-[#BDA494] rounded-sm diffused-shadow flex flex-col items-start hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary mb-4 text-[32px] font-light">spa</span>
+<h3 class="font-title-md text-title-md text-primary mb-3">Mindful Rituals</h3>
+<p class="font-body-base text-body-base text-on-surface-variant text-sm">Transforming daily habits into sacred moments.</p>
+</div>
+<div class="bg-surface-container p-8 border border-[#BDA494] rounded-sm diffused-shadow flex flex-col items-start hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary mb-4 text-[32px] font-light">potted_plant</span>
+<h3 class="font-title-md text-title-md text-primary mb-3">Natural Ingredients</h3>
+<p class="font-body-base text-body-base text-on-surface-variant text-sm">Pure, botanically-sourced Indonesian essences.</p>
+</div>
+<div class="bg-surface-container p-8 border border-[#BDA494] rounded-sm diffused-shadow flex flex-col items-start hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary mb-4 text-[32px] font-light">temple_buddhist</span>
+<h3 class="font-title-md text-title-md text-primary mb-3">Indonesian Heritage</h3>
+<p class="font-body-base text-body-base text-on-surface-variant text-sm">Honoring ancient wisdom through modern craft.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- The Faisha Difference -->
+<section class="py-section-desktop bg-surface-tint">
+<div class="max-w-[1200px] mx-auto px-margin-desktop text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-12">The ITS FAISHA™ Difference</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+<div class="text-left border-l-2 border-primary/20 pl-6">
+<h3 class="font-title-lg text-title-lg text-primary mb-4">The Beautiful Soul Assessment™</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                            A proprietary, reflective tool designed to uncover your current emotional and energetic needs, guiding you toward the bespoke rituals that will serve you best in this season of life.
+                        </p>
+</div>
+<div class="text-left border-l-2 border-primary/20 pl-6">
+<h3 class="font-title-lg text-title-lg text-primary mb-4">Self-Alignment Pyramid</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                            Our unique framework for holistic well-being, layering sensory experience, intentional action, and deep emotional resonance to foster lasting inner harmony.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Founder Section -->
+<section class="py-section-desktop max-w-[1200px] mx-auto px-margin-desktop">
+<div class="flex flex-col items-center text-center max-w-3xl mx-auto">
+<div class="w-32 h-32 rounded-full overflow-hidden mb-8 border-2 border-warm-ivory shadow-lg">
+<img class="w-full h-full object-cover" data-alt="A soft, natural light portrait of a sophisticated woman, representing a creative director. She is looking thoughtfully off-camera. The setting is a minimalist studio with warm ivory tones and subtle botanical shadows. The mood is calm, confident, and deeply grounded, reflecting a restorative lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu9m755J8As76eALH2jZHFn0UJUmHZjvxJaTr3018bR2irbdPup-zsaL5ZB7IxNfyLMih0qzEZLb8c5YuoGv5gtrLdbp1f_sOaZMGj0MPcSSj8qluyZLVBVQqi5kN1jtxgHAFBQ89-sipd3kuhxx58TJFLWsTTyuS248TkkFMW7EHU7rltV0dsmm6tnVxjYz7DmYIkH_g5ey-ttavWCp6ZRIA3IwpskIMMvLQKi007TuKRosGjocEQ3wGmhZ5jJ5PLkQf5tfxkrWY"/>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Founder &amp; Creative Director</h3>
+<blockquote class="font-headline-md text-headline-md text-primary italic mt-8 font-light max-w-2xl leading-relaxed">
+                    "Ritual is the bridge between who we are and who we are becoming."
+                </blockquote>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-desktop bg-warm-ivory border-t border-outline-variant/20">
+<div class="max-w-xl mx-auto px-margin-desktop text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Begin Your Beautiful Soul Journey</h2>
+<p class="font-body-base text-body-base text-on-surface-variant mb-8">
+                    Discover the rituals and essences uniquely aligned with your spirit today.
+                </p>
+<a class="inline-flex items-center justify-center bg-primary text-warm-ivory px-8 h-[48px] rounded hover:opacity-90 transition-opacity font-label-lg" href="/assessment">
+                    Take the Assessment
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-section-desktop pb-xl bg-warm-ivory border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-[1200px] mx-auto px-margin-desktop">
+<div class="md:col-span-1">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">ITS FAISHA™</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase mb-8">Crafted for Restorative Rituals</p>
+</div>
+<div class="md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-8">
+<div class="flex flex-col space-y-4">
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" href="/privacy">Privacy Policy</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" href="/terms">Terms of Service</a>
+</div>
+<div class="flex flex-col space-y-4">
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" href="/shipping">Shipping &amp; Returns</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" href="/contact">Contact Us</a>
+</div>
+<div class="flex flex-col space-y-4">
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" href="/wholesale">Wholesale</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-margin-desktop mt-16 pt-8 border-t border-outline-variant/30 text-center md:text-left">
+<p class="font-body-base text-body-base text-on-surface-variant/70 text-sm">© 2024 ITS FAISHA™. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

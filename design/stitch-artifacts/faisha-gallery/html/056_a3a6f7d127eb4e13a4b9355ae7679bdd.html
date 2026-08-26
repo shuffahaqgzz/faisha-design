@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ITS FAISHA™ - Simpan Hasil / Daftar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#ffd9e0",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#27171f",
+                        "primary": "#433139",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "primary-fixed-dim": "#dbbfca",
+                        "outline": "#7f7478",
+                        "error-earthy": "#9E3B3B",
+                        "on-surface": "#291714",
+                        "surface-bright": "#fff8f7",
+                        "surface-container": "#F7F1EE",
+                        "on-secondary-fixed": "#2d131b",
+                        "on-error": "#ffffff",
+                        "on-background": "#291714",
+                        "surface-variant": "#fedbd6",
+                        "secondary": "#78555d",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "info-slate": "#4A6984",
+                        "tertiary-fixed": "#f9ddcc",
+                        "surface-container-low": "#fff0ee",
+                        "tertiary-container": "#5c493c",
+                        "primary-container": "#5b4750",
+                        "on-secondary-container": "#7b575f",
+                        "on-tertiary-fixed": "#27180e",
+                        "on-primary-fixed-variant": "#55414a",
+                        "tertiary": "#443327",
+                        "outline-variant": "#d0c3c7",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#dbbfca",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "inverse-on-surface": "#ffedea",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "surface-tint": "#F2E9E5",
+                        "surface-dim": "#f5d2cd",
+                        "warning-honey": "#B8860B",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#d3b9a8",
+                        "surface": "#fff8f7",
+                        "inverse-surface": "#402b28",
+                        "warm-ivory": "#FAF3EE",
+                        "background": "#fff8f7",
+                        "success-botanical": "#3D6852",
+                        "secondary-container": "#ffd1da",
+                        "on-primary-container": "#d1b6c1",
+                        "surface-container-high": "#ffe2de",
+                        "primary-fixed": "#f8dbe6",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#4d4448",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#fedbd6",
+                        "champagne-taupe": "#BDA494"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "3xl": "64px",
+                        "lg": "24px",
+                        "margin-desktop": "40px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "margin-mobile": "16px",
+                        "sm": "8px",
+                        "section-mobile": "56px",
+                        "section-desktop": "100px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        input:focus {
+            outline: none;
+            border-color: #433139; /* primary */
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface min-h-screen flex flex-col font-body-base antialiased">
+<!-- TopNavBar (Transactional/Login Intent - Suppressed Nav Items) -->
+<nav class="bg-warm-ivory/85 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-desktop py-md max-w-[1200px] mx-auto">
+<a class="font-display-lg text-display-lg text-primary tracking-tight" href="/">ITS FAISHA™</a>
+<div class="hidden md:flex gap-lg">
+<!-- Nav suppressed for transactional screen -->
+</div>
+<div class="flex gap-md text-primary">
+<a aria-label="shopping_bag" href="#"><span class="material-symbols-outlined hover:opacity-80 transition-opacity duration-300 ease-in-out" data-icon="shopping_bag">shopping_bag</span></a>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow flex items-center justify-center pt-[100px] pb-section-desktop px-margin-desktop md:px-margin-desktop w-full max-w-[1200px] mx-auto">
+<div class="w-full flex flex-col lg:flex-row gap-lg md:gap-3xl items-stretch bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(91,71,80,0.04)] border border-champagne-taupe/30 overflow-hidden">
+<!-- Left Panel: Result Recap -->
+<div class="w-full lg:w-5/12 bg-surface-tint p-lg md:p-3xl flex flex-col justify-between relative overflow-hidden">
+<!-- Decorative Botanical Motif Background -->
+<div class="absolute inset-0 opacity-10 pointer-events-none mix-blend-multiply" data-alt="Subtle, minimalist continuous line art illustration of a botanical leaf pattern in soft earthy brown tones, drawn on a pristine white background. The style is highly elegant and editorial, resembling high-end cosmetics packaging. Clean lines, generous negative space." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBvD5qsB6A1V5ATj05PN1zcwIDZVly-2f31BA6TrjUsZF5yxKBd2HOyFdREqdM8Fu5wx2L-DXjpR42ywyfZPo2B-UjMoNQmDjVwql4rdE8_nDCa0yig9Cb1MGDtm7wQHBzhLafqcLxKtHmUIJCJOrlNqTBv_rE4tvlNROMGtC2MZ9cFp9rV3k7k06njcN5KxkZRnqbkjxrhcNG_vvyfrnO0Y_Hep6tI3PHilPFVYb-sogymMdWusIid5NRuqXqvswXpQC4w4CPzCYs')"></div>
+<div class="relative z-10">
+<span class="inline-block bg-warm-ivory text-primary border border-champagne-taupe px-md py-sm rounded-full font-label-caps text-label-caps tracking-widest uppercase mb-xl">
+                        Archetype: The Nurturer
+                    </span>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-md">
+                        Hasilmu sudah siap.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl">
+                        Hasilmu tersimpan sementara. Simpan permanen untuk membuka analisis lengkap dan ritual yang disarankan untuk jiwamu.
+                    </p>
+<ul class="space-y-md">
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="check_circle">check_circle</span>
+<span class="font-body-base text-body-base text-on-surface">Hasil singkat tetap gratis selamanya</span>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="delete_outline">delete_outline</span>
+<span class="font-body-base text-body-base text-on-surface">Hapus akun beserta data kapan saja</span>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="shield">shield</span>
+<span class="font-body-base text-body-base text-on-surface">Tanpa spam. Ruang ini hanya untukmu.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Right Panel: Auth Tabs & Form -->
+<div class="w-full lg:w-7/12 p-lg md:p-3xl bg-surface-container-lowest">
+<!-- Tabs -->
+<div class="flex border-b border-champagne-taupe/50 mb-xl">
+<button class="flex-1 py-md font-label-lg text-label-lg text-primary border-b-2 border-primary text-center">
+                        Daftar Baru
+                    </button>
+<button class="flex-1 py-md font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors text-center border-b-2 border-transparent">
+                        Masuk
+                    </button>
+</div>
+<!-- Registration Form -->
+<form class="space-y-lg">
+<!-- Nama -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs" for="name">Nama Panggilan</label>
+<input class="w-full h-[48px] px-md bg-surface-container-lowest border border-champagne-taupe rounded text-body-base text-on-surface focus:ring-0 focus:border-primary transition-colors" id="name" required="" type="text" value="Nadia"/>
+</div>
+<!-- Email -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs" for="email">Email</label>
+<input class="w-full h-[48px] px-md bg-surface-container-lowest border border-champagne-taupe rounded text-body-base text-on-surface focus:ring-0 focus:border-primary transition-colors" id="email" required="" type="email" value="nadia@email.com"/>
+</div>
+<!-- Password -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs" for="password">Kata Sandi</label>
+<div class="relative">
+<input class="w-full h-[48px] px-md pr-xl bg-surface-container-lowest border border-champagne-taupe rounded text-body-base text-on-surface focus:ring-0 focus:border-primary transition-colors" id="password" placeholder="Buat kata sandi pelindung" required="" type="password"/>
+<span class="material-symbols-outlined absolute right-md top-1/2 -translate-y-1/2 text-on-surface-variant cursor-pointer" data-icon="visibility_off">visibility_off</span>
+</div>
+<!-- Strength Indicator -->
+<div class="mt-sm flex gap-xs items-center">
+<div class="flex-1 h-1 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/3"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-2">Menengah</span>
+</div>
+</div>
+<!-- T&C Checkbox -->
+<div class="flex items-start gap-sm pt-sm">
+<input checked="" class="mt-1 h-4 w-4 rounded border-champagne-taupe text-primary focus:ring-primary focus:ring-opacity-50" id="terms" type="checkbox"/>
+<label class="font-body-base text-body-base text-on-surface-variant" for="terms">
+                            Saya setuju dengan <a class="text-primary underline decoration-champagne-taupe underline-offset-4" href="#">Syarat &amp; Ketentuan</a> dan <a class="text-primary underline decoration-champagne-taupe underline-offset-4" href="#">Kebijakan Privasi</a>.
+                        </label>
+</div>
+<!-- Actions -->
+<div class="pt-md flex flex-col gap-md items-center">
+<button class="w-full h-[48px] bg-primary text-warm-ivory rounded font-label-lg text-label-lg hover:opacity-90 transition-opacity flex items-center justify-center" type="submit">
+                            Simpan &amp; Buka Hasil Lengkap
+                        </button>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors border-b border-transparent hover:border-champagne-taupe pb-1" href="#">
+                            Atau kirim tautan masuk ke email
+                        </a>
+</div>
+</form>
+</div>
+</div>
+</main>
+<!-- Bottom Failure Hint (Absolute positioning for demo, ideally fixed or toast) -->
+<div class="fixed bottom-xl left-1/2 -translate-x-1/2 w-full max-w-[600px] px-margin-mobile z-50">
+<div class="bg-error-earthy/10 border border-error-earthy/30 rounded p-md flex items-start gap-md shadow-[0_4px_20px_rgba(91,71,80,0.04)] backdrop-blur-sm">
+<span class="material-symbols-outlined text-error-earthy shrink-0" data-icon="error_outline">error_outline</span>
+<p class="font-body-base text-body-base text-error-earthy">
+                Gagal menyimpan? Hasilmu <strong>TIDAK</strong> hilang - coba lagi atau lanjut nanti, kami menyimpannya 7 hari di perangkat ini.
+            </p>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-surface-container w-full mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg px-margin-desktop py-section-desktop max-w-[1200px] mx-auto">
+<div class="md:col-span-12 flex flex-col items-center justify-center gap-md">
+<span class="font-display-lg text-display-lg text-primary text-center">ITS FAISHA™</span>
+<p class="font-body-base text-body-base text-on-surface-variant text-center">© 2024 ITS FAISHA. Crafted for the soul.</p>
+<div class="flex gap-lg justify-center mt-md">
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">FAQ</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Shipping</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

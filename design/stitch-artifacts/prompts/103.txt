@@ -1,0 +1,8 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-103 SYSTEM/OFFLINE; Page "Offline / Maintenance"; route /offline.
+Chrome: library grid + design-system documentation header; no storefront navbar/footer.
+Sections: labeled system variants, freshness/status copy, recovery actions.
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render grid library Design System yang menampilkan semua variasi state berdampingan dalam card berlabel: offline, maintenance, stale-cache, reconnecting.
+Registry Rule: Clear data freshness and recovery.
+Governance: no dead ends; explain status and provide an accessible recovery path.

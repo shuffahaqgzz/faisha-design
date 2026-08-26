@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pembayaran Belum Berhasil - ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#d3b9a8",
+                        "background": "#fff8f7",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#F7F1EE",
+                        "tertiary-container": "#5c493c",
+                        "success-botanical": "#3D6852",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#ffedea",
+                        "secondary-container": "#ffd1da",
+                        "tertiary-fixed": "#f9ddcc",
+                        "secondary-fixed": "#ffd9e0",
+                        "on-surface": "#291714",
+                        "inverse-primary": "#dbbfca",
+                        "warm-ivory": "#FAF3EE",
+                        "outline": "#7f7478",
+                        "on-error": "#ffffff",
+                        "tertiary": "#443327",
+                        "surface-container-low": "#fff0ee",
+                        "on-secondary-container": "#7b575f",
+                        "primary-fixed-dim": "#dbbfca",
+                        "outline-variant": "#d0c3c7",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#fff8f7",
+                        "inverse-surface": "#402b28",
+                        "surface-container-high": "#ffe2de",
+                        "on-tertiary-fixed": "#27180e",
+                        "error-earthy": "#9E3B3B",
+                        "surface": "#fff8f7",
+                        "primary-container": "#5b4750",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#291714",
+                        "warning-honey": "#B8860B",
+                        "on-surface-variant": "#4d4448",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "on-primary-container": "#d1b6c1",
+                        "info-slate": "#4A6984",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "surface-tint": "#F2E9E5",
+                        "surface-container-highest": "#fedbd6",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "on-primary-fixed": "#27171f",
+                        "on-primary-fixed-variant": "#55414a",
+                        "primary-fixed": "#f8dbe6",
+                        "on-secondary-fixed": "#2d131b",
+                        "surface-dim": "#f5d2cd",
+                        "secondary": "#78555d",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#fedbd6",
+                        "primary": "#433139"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "margin-mobile": "16px",
+                        "unit": "4px",
+                        "section-mobile": "56px",
+                        "gutter": "24px",
+                        "xl": "32px",
+                        "section-desktop": "100px",
+                        "margin-desktop": "40px",
+                        "xs": "4px",
+                        "2xl": "48px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "3xl": "64px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #FAF3EE; /* warm-ivory */
+            color: #47312E; /* Close to tertiary/primary */
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-base bg-warm-ivory text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-warm-ivory/85 dark:bg-surface/85 backdrop-blur-md border-b border-outline-variant/30 transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-[1200px] mx-auto h-20">
+<div class="flex-1 hidden md:flex items-center gap-lg">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Journey</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Ritual</a>
+<a class="font-label-caps text-label-caps text-primary font-bold border-b-2 border-primary pb-1" href="#">Shop</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Tentang</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">FAQ</a>
+</div>
+<div class="flex-1 md:flex-none flex justify-center md:justify-center items-center">
+<a class="font-display-lg text-display-lg text-primary dark:text-primary-fixed tracking-tight hover:opacity-80 transition-opacity" href="#">ITS FAISHA™</a>
+</div>
+<div class="flex-1 flex justify-end items-center gap-md">
+<button aria-label="shopping_cart" class="text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[140px] pb-section-desktop px-margin-mobile md:px-margin-desktop w-full max-w-[1200px] mx-auto flex flex-col items-center">
+<div class="w-full max-w-2xl mx-auto flex flex-col items-center text-center">
+<!-- Illustration -->
+<div class="mb-lg w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden bg-surface-container flex items-center justify-center shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<img alt="Unlit candle with wisp of smoke, illustrating a paused moment" class="w-full h-full object-cover opacity-90 mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO0iTur2OoBq7HuE9wjh5KKQ-YnAZGU1m8fLh_WjvuYwY6moHh3H8ZECNS5EWtBdNR2J_p-L8A87F3Jnc86ODk8xkwrENsdx2SmI4R6c4DG3t8-Fd7DJAVYn_CUGMGHJi7Ws47abTmjQXkbhdRRrKqxnHJlHpRInedeU2NWhj4c9vFImsitCCZ-xfTe1kcxAjXJaPD-xXTW9XxZxNQM0DQ724juOc05kbFioG7Ufw3QnsKCVLINSCXibKKf00K8TR7cpHs-_QHFpA"/>
+</div>
+<!-- Header Text -->
+<h1 class="font-headline-lg md:font-display-lg text-headline-lg md:text-display-lg text-primary mb-md">Pembayaran Belum Berhasil</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl max-w-lg">
+                Jangan khawatir - pesananmu dan keranjangmu tersimpan aman. Tidak ada dana yang terpotong.
+            </p>
+<!-- Failure Reason Card -->
+<div class="w-full bg-surface-container border border-[#BDA494] rounded-lg p-lg mb-xl text-left flex flex-col gap-sm">
+<p class="font-body-bold text-body-bold text-error-earthy flex items-center gap-xs">
+<span class="material-symbols-outlined text-[20px]">error</span>
+                    Penyebab: Waktu pembayaran Virtual Account habis
+                </p>
+<div class="h-px w-full bg-[#BDA494]/30 my-sm"></div>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-base text-body-base text-on-surface-variant">ID Pesanan: FAI-2026-030841</span>
+<span class="font-body-bold text-body-bold text-primary">Total: Rp 685.600</span>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row gap-md w-full justify-center mb-xl">
+<button class="bg-primary text-warm-ivory px-xl py-[12px] min-h-[48px] rounded font-label-lg text-label-lg hover:opacity-90 transition-opacity">
+                    Coba Bayar Lagi
+                </button>
+<button class="bg-transparent border-[1.5px] border-[#BDA494] text-tertiary px-xl py-[12px] min-h-[48px] rounded font-label-lg text-label-lg hover:bg-surface-tint transition-colors">
+                    Pilih Metode Lain
+                </button>
+</div>
+<!-- Quick Payment Chips -->
+<div class="w-full flex flex-wrap justify-center gap-sm mb-2xl">
+<button class="px-md py-sm rounded-full bg-surface-tint font-label-sm text-label-sm text-primary hover:bg-outline-variant/30 transition-colors border border-transparent hover:border-primary/20">GoPay</button>
+<button class="px-md py-sm rounded-full bg-surface-tint font-label-sm text-label-sm text-primary hover:bg-outline-variant/30 transition-colors border border-transparent hover:border-primary/20">QRIS</button>
+<button class="px-md py-sm rounded-full bg-surface-tint font-label-sm text-label-sm text-primary hover:bg-outline-variant/30 transition-colors border border-transparent hover:border-primary/20">Mandiri VA</button>
+<button class="px-md py-sm rounded-full bg-surface-tint font-label-sm text-label-sm text-primary hover:bg-outline-variant/30 transition-colors border border-transparent hover:border-primary/20">OVO</button>
+</div>
+<!-- Reassurance Row -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md w-full mb-2xl">
+<div class="flex flex-col items-center text-center p-md">
+<span class="material-symbols-outlined text-outline mb-sm text-[28px]" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+<span class="font-body-base text-body-base text-on-surface-variant">Keranjangmu utuh</span>
+</div>
+<div class="flex flex-col items-center text-center p-md">
+<span class="material-symbols-outlined text-outline mb-sm text-[28px]" style="font-variation-settings: 'FILL' 0;">inventory_2</span>
+<span class="font-body-base text-body-base text-on-surface-variant">Stok diamankan 2 jam</span>
+</div>
+<div class="flex flex-col items-center text-center p-md">
+<span class="material-symbols-outlined text-outline mb-sm text-[28px]" style="font-variation-settings: 'FILL' 0;">support_agent</span>
+<a class="font-body-base text-body-base text-primary underline hover:text-primary-container transition-colors" href="#">Butuh bantuan? Hubungi dukungan</a>
+</div>
+</div>
+<!-- Hint Chip -->
+<div class="inline-flex items-center gap-xs px-md py-sm rounded-full bg-surface-container-high border border-outline-variant/30 text-on-surface-variant font-label-sm text-label-sm shadow-[0_2px_10px_rgba(91,71,80,0.02)]">
+<span class="material-symbols-outlined text-[16px]">info</span>
+                Menunggu pembayaran? Cek status pesananmu di <a class="font-bold underline text-primary ml-1" href="#">Akun &gt; Pesanan</a>.
+            </div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container dark:bg-surface-container-highest border-t border-outline-variant/20 transition-all duration-200">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-margin-desktop py-section-desktop max-w-[1200px] mx-auto">
+<div class="col-span-1 md:col-span-2 flex flex-col gap-md">
+<span class="font-display-lg text-display-lg text-primary">ITS FAISHA™</span>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-sm mt-sm">A digital sanctuary for self-discovery and ritual. Join our unhurried journey.</p>
+</div>
+<div class="col-span-1 flex flex-col gap-sm">
+<span class="font-title-md text-title-md text-primary mb-sm">Links</span>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors" href="#">Shipping Info</a>
+<a class="font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Us</a>
+</div>
+<div class="col-span-1 flex flex-col justify-end text-left md:text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-xl md:mt-0">
+                    © 2024 ITS FAISHA™. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>

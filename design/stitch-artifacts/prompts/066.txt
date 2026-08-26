@@ -1,0 +1,8 @@
+Brief: Desktop 1440px; Bahasa Indonesia. ITS FAISHA(TM), premium Indonesian wellness brand; Soulful Sanctuary: warm, calm, editorial.
+Screen: FAI-SCR-066 AUTH/REGISTER; Page "Daftar"; route /register.
+Chrome: auth minimal, logo ITS FAISHA(TM) centered; no navbar/footer. Layout: centered max-w-md card.
+Sections: centered auth card, fields/status, primary and recovery actions.
+Sample Data: Nadia Prameswari; nadia@email.com; FAI-2026-030841; Rp 685.600; THE NURTURER; Calm Morning Candle Rp 189.000; Rani - Support Lead; FAI-RES-8841.
+Visual State: Render halaman dalam keadaan aktif dan terisi untuk customer Nadia Prameswari. Tampilkan affordance interaktif yang mengindikasikan kesiapan transisi ke state lain: default, result-linked, validation-error, submitting.
+Registry Rule: Minimal data; separate marketing consent.
+Governance: privacy-safe auth, accessible recovery, no account enumeration.

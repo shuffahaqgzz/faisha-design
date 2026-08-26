@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beautiful Soul Rewards - ITS FAISHA(TM)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface": "#fff8f7",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#ffd1da",
+                        "surface-container": "#ffe9e6",
+                        "surface-variant": "#fedbd6",
+                        "on-surface-variant": "#4d4448",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#fedbd6",
+                        "outline-variant": "#d0c3c7",
+                        "on-secondary-fixed": "#2d131b",
+                        "background": "#fff8f7",
+                        "surface-container-high": "#ffe2de",
+                        "info-slate": "#4A6984",
+                        "tertiary-fixed": "#f9ddcc",
+                        "surface-dim": "#f5d2cd",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "tertiary-container": "#5c493c",
+                        "on-tertiary": "#ffffff",
+                        "success-botanical": "#3D6852",
+                        "inverse-on-surface": "#ffedea",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "on-background": "#291714",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-secondary-container": "#7b575f",
+                        "on-error": "#ffffff",
+                        "on-surface": "#291714",
+                        "primary-fixed": "#f8dbe6",
+                        "on-primary-fixed": "#27171f",
+                        "secondary-fixed": "#ffd9e0",
+                        "tertiary": "#443327",
+                        "inverse-surface": "#402b28",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#dbbfca",
+                        "surface-tint": "#F2E9E5",
+                        "primary": "#433139",
+                        "on-primary-fixed-variant": "#55414a",
+                        "on-primary": "#ffffff",
+                        "error-earthy": "#9E3B3B",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "surface-container-low": "#fff0ee",
+                        "secondary": "#78555d",
+                        "on-error-container": "#93000a",
+                        "warm-ivory": "#FAF3EE",
+                        "primary-container": "#5b4750",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "on-tertiary-fixed": "#27180e",
+                        "on-primary-container": "#d1b6c1",
+                        "warning-honey": "#B8860B",
+                        "outline": "#7f7478",
+                        "on-tertiary-container": "#d3b9a8",
+                        "surface-bright": "#fff8f7"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xs": "4px",
+                        "gutter": "24px",
+                        "3xl": "64px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "section-mobile": "56px",
+                        "xl": "32px",
+                        "margin-desktop": "40px",
+                        "2xl": "48px",
+                        "section-desktop": "100px",
+                        "margin-mobile": "16px",
+                        "unit": "4px",
+                        "lg": "24px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"]
+                    },
+                    fontSize: {
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-balance {
+            text-wrap: balance;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-base antialiased selection:bg-primary-fixed selection:text-on-primary-fixed flex flex-col min-h-screen">
+<!-- Sticky Header Wrapper for Banner & Nav -->
+<header class="sticky top-0 w-full z-50 flex flex-col">
+<!-- FUTURE-VISION Banner -->
+<div class="bg-surface-tint w-full py-xs px-gutter border-b border-outline-variant/30 flex justify-center items-center">
+<span class="font-label-caps text-label-caps text-primary tracking-widest text-center uppercase">
+                Halaman ini gambaran program yang akan datang - belum tersedia
+            </span>
+</div>
+<!-- TopNavBar (Shared Component) -->
+<nav class="bg-surface/85 backdrop-blur-md dark:bg-surface-dim/85 border-b border-outline-variant/30 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-gutter max-w-[1200px] mx-auto h-20">
+<!-- Brand Logo -->
+<div class="font-display-lg text-headline-md tracking-tighter text-primary dark:text-on-surface hover:opacity-70 transition-opacity cursor-pointer">
+                    ITS FAISHA(TM)
+                </div>
+<!-- Navigation Links (Desktop) -->
+<ul class="hidden md:flex space-x-xl items-center font-label-caps text-label-caps uppercase tracking-widest">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">The Journey</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Rituals</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Shop</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">About</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Journal</a></li>
+</ul>
+<!-- Trailing Icon Actions -->
+<div class="flex space-x-md items-center text-primary dark:text-inverse-primary">
+<button aria-label="Account" class="hover:opacity-70 transition-opacity cursor-pointer p-xs">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+<button aria-label="Cart" class="hover:opacity-70 transition-opacity cursor-pointer p-xs">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</nav>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full">
+<!-- Hero Section (Asymmetric Layout) -->
+<section class="max-w-[1200px] mx-auto px-gutter pt-section-desktop pb-section-mobile md:pb-section-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-xl items-center">
+<!-- Text Column -->
+<div class="md:col-span-5 flex flex-col gap-lg z-10 md:pr-xl">
+<h1 class="font-display-lg text-display-lg md:text-[56px] md:leading-[64px] text-primary text-balance">
+                        Beautiful Soul Rewards
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Program penghargaan untuk setiap langkah kecil perjalanan ritualmu - dengan Soul Petals.
+                    </p>
+</div>
+<!-- Image Column -->
+<div class="md:col-span-7 w-full h-[50vh] md:h-[70vh] rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(91,71,80,0.04)] border border-outline-variant/50">
+<img alt="" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-wrjgKMeAbzSwee7F6EwQuhp4ZkvsCD0u5KB-AtMtG4mecXY7IYqaDGH3jKdR8e-ZLv4oIwv9xM9QtF4titNsfXbmvdwqdsLzK-CjrJjV1UvJEgKuLcawueTSlj0QpWpDghRIocKOYBoLgWCdGqq3V3kn3O49SF_jBoHYo-IqwGx7cbA1gm-glLwrL4OA2U-3hPdsip_n46YkxNvNY7nhfqI3ugTsue_MNKPo6gvYIMOL8eV3xXv1OQ8Ujq49n0quGfM_gOObe94"/>
+</div>
+</div>
+</section>
+<!-- 'Cara Kerjanya' Section (Bento/Card Grid) -->
+<section class="bg-surface-tint/30 border-y border-outline-variant/30 py-section-desktop">
+<div class="max-w-[1200px] mx-auto px-gutter">
+<div class="flex flex-col items-center text-center mb-2xl">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mb-sm">Filosofi Program</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Cara Kerjanya (nanti)</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-2xl rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(91,71,80,0.02)] flex flex-col items-start gap-md hover:border-primary/50 transition-colors duration-300">
+<div class="w-12 h-12 rounded-full bg-surface-tint flex items-center justify-center text-primary mb-sm">
+<span class="material-symbols-outlined" data-icon="spa">spa</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Kumpulkan Petals</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                            Dapatkan petals dari setiap dedikasi: rutinitas ritual, entri jurnal harian, dan pembelian produk.
+                        </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-2xl rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(91,71,80,0.02)] flex flex-col items-start gap-md hover:border-primary/50 transition-colors duration-300 mt-0 md:mt-xl">
+<div class="w-12 h-12 rounded-full bg-surface-tint flex items-center justify-center text-primary mb-sm">
+<span class="material-symbols-outlined" data-icon="diversity_1">diversity_1</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Tumbuh Bersama</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                            Tumbuh bersama komunitas kami yang saling mendukung dalam perjalanan penemuan jati diri.
+                        </p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-2xl rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(91,71,80,0.02)] flex flex-col items-start gap-md hover:border-primary/50 transition-colors duration-300 mt-0 md:mt-2xl">
+<div class="w-12 h-12 rounded-full bg-surface-tint flex items-center justify-center text-primary mb-sm">
+<span class="material-symbols-outlined" data-icon="key">key</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Buka Apresiasi</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                            Tukarkan petals dengan akses awal, produk eksklusif, dan pengalaman sanctuary yang dipersonalisasi.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- FUTURE-TIER Preview (Locked State) -->
+<section class="max-w-[1200px] mx-auto px-gutter py-section-desktop">
+<div class="flex flex-col items-center text-center mb-2xl">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-widest mb-sm">Pratinjau Eksklusif</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Tingkatan Sanctuary</h2>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-2xl mt-md">
+                    Perjalanan diukur bukan dari kecepatan, melainkan kedalaman. Berikut adalah tingkatan perjalanan yang sedang kami persiapkan.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Tier 1 -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-xl p-xl flex flex-col items-center text-center gap-md opacity-60 grayscale-[30%]">
+<div class="w-16 h-16 rounded-full border border-outline flex items-center justify-center text-outline bg-surface-container-highest">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+</div>
+<h4 class="font-title-lg text-title-lg text-on-surface-variant mt-sm">Seed</h4>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest bg-surface-container-highest px-3 py-1 rounded-full">Detail menyusul</span>
+</div>
+<!-- Tier 2 -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-xl p-xl flex flex-col items-center text-center gap-md opacity-60 grayscale-[30%]">
+<div class="w-16 h-16 rounded-full border border-outline flex items-center justify-center text-outline bg-surface-container-highest">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+</div>
+<h4 class="font-title-lg text-title-lg text-on-surface-variant mt-sm">Bloom</h4>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest bg-surface-container-highest px-3 py-1 rounded-full">Detail menyusul</span>
+</div>
+<!-- Tier 3 -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-xl p-xl flex flex-col items-center text-center gap-md opacity-60 grayscale-[30%]">
+<div class="w-16 h-16 rounded-full border border-outline flex items-center justify-center text-outline bg-surface-container-highest">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+</div>
+<h4 class="font-title-lg text-title-lg text-on-surface-variant mt-sm">Radiance</h4>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest bg-surface-container-highest px-3 py-1 rounded-full">Detail menyusul</span>
+</div>
+</div>
+</section>
+<!-- Action Section -->
+<section class="max-w-[1200px] mx-auto px-gutter pb-section-desktop flex flex-col items-center text-center">
+<button class="bg-outline-variant text-on-surface-variant/70 font-label-caps text-label-caps uppercase tracking-widest px-3xl py-4 rounded cursor-not-allowed border border-outline-variant/50 min-w-[240px]" disabled="">
+                Aktifkan Rewards
+            </button>
+<a class="mt-lg font-body-base text-body-base text-secondary underline decoration-1 underline-offset-4 hover:text-primary transition-colors" href="#">
+                Saat ini tersedia: pencatatan petals di akunmu
+            </a>
+<!-- Fine Print -->
+<p class="mt-2xl font-label-sm text-label-sm text-outline uppercase tracking-wider max-w-lg text-balance">
+                Nomenklatur final: Soul Petals - mekanisme menunggu persetujuan
+            </p>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-low dark:bg-surface-dim border-t border-outline-variant w-full pt-3xl pb-xl transition-all duration-200">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-gutter max-w-[1200px] mx-auto">
+<!-- Brand & Copyright -->
+<div class="md:col-span-2 flex flex-col gap-md">
+<span class="font-display-lg text-headline-lg text-primary">ITS FAISHA(TM)</span>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                    © 2024 ITS FAISHA. All rights reserved. Crafted for restorative living.
+                </p>
+</div>
+<!-- Links Column 1 -->
+<div class="flex flex-col gap-md">
+<h5 class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-xs">Legal</h5>
+<ul class="flex flex-col gap-sm font-body-base text-body-base">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<!-- Links Column 2 -->
+<div class="flex flex-col gap-md">
+<h5 class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-xs">Customer Care</h5>
+<ul class="flex flex-col gap-sm font-body-base text-body-base">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Sustainability</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

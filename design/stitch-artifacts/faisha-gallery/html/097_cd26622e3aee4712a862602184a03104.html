@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Library Error &amp; Recovery - ITS FAISHA Design System</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#7b575f",
+                        "on-secondary": "#ffffff",
+                        "success-botanical": "#3D6852",
+                        "inverse-on-surface": "#ffedea",
+                        "outline-variant": "#d0c3c7",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "warning-honey": "#B8860B",
+                        "info-slate": "#4A6984",
+                        "background": "#fff8f7",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "secondary": "#78555d",
+                        "primary-fixed-dim": "#dbbfca",
+                        "surface-container-high": "#ffe2de",
+                        "warm-ivory": "#FAF3EE",
+                        "on-tertiary-fixed": "#27180e",
+                        "surface-container": "#F7F1EE",
+                        "on-primary-fixed-variant": "#55414a",
+                        "secondary-fixed": "#ffd9e0",
+                        "tertiary-container": "#5c493c",
+                        "outline": "#7f7478",
+                        "on-secondary-fixed": "#2d131b",
+                        "surface-container-low": "#fff0ee",
+                        "on-background": "#291714",
+                        "surface-container-highest": "#fedbd6",
+                        "secondary-container": "#ffd1da",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-surface": "#291714",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#d3b9a8",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#5b4750",
+                        "error-earthy": "#9E3B3B",
+                        "primary": "#433139",
+                        "tertiary": "#443327",
+                        "on-surface-variant": "#4d4448",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#6e5962",
+                        "surface-bright": "#fff8f7",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#d1b6c1",
+                        "on-primary-fixed": "#27171f",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#f9ddcc",
+                        "primary-fixed": "#f8dbe6",
+                        "surface": "#fff8f7",
+                        "inverse-primary": "#dbbfca",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#f5d2cd",
+                        "surface-variant": "#fedbd6",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#402b28"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "2xl": "48px",
+                        "section-desktop": "100px",
+                        "margin-desktop": "40px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "3xl": "64px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "unit": "4px",
+                        "md": "16px",
+                        "section-mobile": "56px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-warm-ivory text-on-surface font-body-base antialiased min-h-screen flex flex-col md:flex-row">
+<!-- Sidebar Navigation (Design System Common) -->
+<aside class="w-full md:w-64 bg-surface-container-lowest border-r border-outline-variant/20 flex-shrink-0 flex flex-col hidden md:flex sticky top-0 h-screen">
+<div class="p-lg border-b border-outline-variant/20">
+<h1 class="font-headline-md text-headline-md tracking-widest text-primary">ITS FAISHA™</h1>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-2">Design System</p>
+</div>
+<nav class="p-lg flex flex-col gap-md flex-grow overflow-y-auto">
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-2">Components</div>
+<a class="font-body-bold text-body-bold text-on-surface-variant hover:text-primary transition-colors py-2" href="#">Buttons</a>
+<a class="font-body-bold text-body-bold text-on-surface-variant hover:text-primary transition-colors py-2" href="#">Inputs</a>
+<a class="font-body-bold text-body-bold text-on-surface-variant hover:text-primary transition-colors py-2" href="#">Cards</a>
+<a class="font-body-bold text-body-bold text-primary border-l-2 border-primary pl-4 py-2 bg-surface-container-low/50" href="#">Error &amp; Recovery</a>
+<a class="font-body-bold text-body-bold text-on-surface-variant hover:text-primary transition-colors py-2" href="#">Navigation</a>
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-2 mt-lg">Foundations</div>
+<a class="font-body-bold text-body-bold text-on-surface-variant hover:text-primary transition-colors py-2" href="#">Color</a>
+<a class="font-body-bold text-body-bold text-on-surface-variant hover:text-primary transition-colors py-2" href="#">Typography</a>
+<a class="font-body-bold text-body-bold text-on-surface-variant hover:text-primary transition-colors py-2" href="#">Spacing</a>
+</nav>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-grow flex flex-col w-full max-w-[1200px] mx-auto">
+<!-- Mobile Header (TopNavBar equivalent logic for internal DS) -->
+<header class="md:hidden bg-surface-container-lowest border-b border-outline-variant/20 p-4 sticky top-0 z-50 flex justify-between items-center">
+<h1 class="font-headline-md text-headline-md tracking-widest text-primary">ITS FAISHA™</h1>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="menu">menu</span>
+</header>
+<div class="p-margin-desktop lg:p-section-desktop">
+<header class="mb-3xl">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-md">Error &amp; Recovery States</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Panduan visual untuk mengelola situasi di mana sistem gagal memenuhi harapan pengguna. Desain harus tetap tenang, memandu pemulihan, dan menjaga estetika Restorative Minimalism.
+                </p>
+</header>
+<!-- Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl lg:gap-2xl mb-section-desktop">
+<!-- Card 1: INLINE error -->
+<article class="flex flex-col gap-md">
+<div class="bg-surface-container-lowest rounded-xl p-xl border border-outline-variant/20 flex flex-col justify-center min-h-[300px] shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<div class="w-full max-w-xs mx-auto">
+<label class="block font-label-lg text-label-lg text-on-surface mb-xs">Kode Pos</label>
+<input class="w-full h-12 bg-white border border-error-earthy text-on-surface rounded focus:outline-none px-md font-body-base text-body-base" readonly="" type="text" value="1256"/>
+<p class="font-label-sm text-label-sm text-error-earthy mt-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="error">error</span>
+                                Kode pos tidak valid - masukkan 5 digit
+                            </p>
+</div>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant text-center uppercase tracking-widest">Inline Error</p>
+</article>
+<!-- Card 2: PAGE error -->
+<article class="flex flex-col gap-md">
+<div class="bg-surface-container-lowest rounded-xl p-xl border border-outline-variant/20 flex flex-col justify-center items-center text-center min-h-[300px] shadow-[0_4px_20px_rgba(91,71,80,0.04)] relative overflow-hidden">
+<span class="material-symbols-outlined text-4xl text-outline mb-md" data-icon="warning" data-weight="fill">warning</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-sm">Terjadi kesalahan</h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-lg">Halaman tidak dapat dimuat karena kendala sistem.</p>
+<button class="bg-primary-container text-warm-ivory h-12 px-lg rounded font-label-lg text-label-lg hover:opacity-90 transition-opacity">Coba Lagi</button>
+<p class="font-label-sm text-label-sm text-outline-variant absolute bottom-md right-md">ERR_500</p>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant text-center uppercase tracking-widest">Page Error</p>
+</article>
+<!-- Card 3: NETWORK error -->
+<article class="flex flex-col gap-md">
+<div class="bg-surface-container-lowest rounded-xl p-xl border border-outline-variant/20 flex flex-col justify-center items-center text-center min-h-[300px] shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<span class="material-symbols-outlined text-4xl text-outline mb-md" data-icon="cloud_off">cloud_off</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-sm">Koneksi terputus</h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-lg">Jangan khawatir, data yang sudah kamu isi tetap aman secara lokal.</p>
+<button class="bg-transparent border-[1.5px] border-[#BDA494] text-primary h-12 px-lg rounded font-label-lg text-label-lg hover:bg-surface-container-low transition-colors">Muat Ulang</button>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant text-center uppercase tracking-widest">Network Error</p>
+</article>
+<!-- Card 4: PERMISSION error -->
+<article class="flex flex-col gap-md">
+<div class="bg-surface-container-lowest rounded-xl p-xl border border-outline-variant/20 flex flex-col justify-center items-center text-center min-h-[300px] shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<span class="material-symbols-outlined text-4xl text-outline mb-md" data-icon="lock">lock</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-sm">Akses Terbatas</h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-lg">Kamu tidak memiliki izin untuk melihat halaman ini.</p>
+<a class="font-label-lg text-label-lg text-primary underline hover:text-primary-container transition-colors" href="#">Kembali ke Beranda</a>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant text-center uppercase tracking-widest">Permission Error</p>
+</article>
+<!-- Card 5: INTEGRATION error -->
+<article class="flex flex-col gap-md lg:col-span-2">
+<div class="bg-surface-container-lowest rounded-xl p-xl border border-outline-variant/20 flex flex-col justify-center min-h-[300px] shadow-[0_4px_20px_rgba(91,71,80,0.04)] bg-[#F2E9E5]">
+<div class="bg-white border-l-4 border-warning-honey p-lg rounded shadow-sm">
+<h3 class="font-title-md text-title-md text-on-surface mb-xs flex items-center gap-2">
+<span class="material-symbols-outlined text-warning-honey text-xl" data-icon="info">info</span>
+                                Layanan pembayaran sedang gangguan
+                            </h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-md ml-7">Pesananmu tetap aman. Silakan coba kembali beberapa menit lagi.</p>
+<a class="font-label-lg text-label-lg text-primary underline ml-7 hover:text-primary-container transition-colors" href="#">Lihat Status Layanan</a>
+</div>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant text-center uppercase tracking-widest">Integration Error</p>
+</article>
+</div>
+<!-- Documentation Panel -->
+<section class="bg-surface-container rounded-xl p-xl lg:p-2xl border border-outline-variant/30 mt-section-desktop">
+<h3 class="font-headline-md text-headline-md text-primary mb-lg border-b border-outline-variant/20 pb-md">Panduan Pemulihan</h3>
+<div class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+<p class="mb-4"><strong class="font-body-bold text-on-surface">Aturan Utama:</strong> Input valid pengguna <span class="text-error-earthy">TIDAK PERNAH</span> hilang saat error terjadi.</p>
+<p>Pesan harus menjelaskan apa yang terjadi dan memberikan langkah konkret yang bisa dilakukan tanpa menggunakan bahasa teknis yang menakutkan. Pendekatan kita adalah empati dan kejelasan, memastikan bahwa setiap hambatan teknis terasa seperti panduan lembut, bukan penghalang jalan yang keras.</p>
+</div>
+</section>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daftar - ITS FAISHA™</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-container": "#5b4750",
+                      "on-secondary-fixed-variant": "#5e3e45",
+                      "surface-container": "#ffe9e6",
+                      "surface-tint": "#6e5962",
+                      "on-tertiary": "#ffffff",
+                      "surface-dim": "#f5d2cd",
+                      "secondary": "#78555d",
+                      "secondary-container": "#ffd1da",
+                      "on-tertiary-fixed-variant": "#564336",
+                      "success-botanical": "#3D6852",
+                      "error-earthy": "#9E3B3B",
+                      "info-slate": "#4A6984",
+                      "on-secondary-fixed": "#2d131b",
+                      "on-surface": "#291714",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#d0c3c7",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#27171f",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed": "#ffd9e0",
+                      "tertiary-container": "#5c493c",
+                      "inverse-surface": "#402b28",
+                      "surface-bright": "#fff8f7",
+                      "inverse-on-surface": "#ffedea",
+                      "on-background": "#291714",
+                      "secondary-fixed-dim": "#e8bbc4",
+                      "primary-fixed": "#f8dbe6",
+                      "surface": "#fff8f7",
+                      "on-primary-fixed-variant": "#55414a",
+                      "on-primary-container": "#d1b6c1",
+                      "error": "#ba1a1a",
+                      "on-error": "#ffffff",
+                      "background": "#fff8f7",
+                      "on-secondary-container": "#7b575f",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#f9ddcc",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-primary": "#dbbfca",
+                      "on-surface-variant": "#4d4448",
+                      "surface-container-highest": "#fedbd6",
+                      "outline": "#7f7478",
+                      "tertiary": "#443327",
+                      "on-tertiary-fixed": "#27180e",
+                      "warning-honey": "#B8860B",
+                      "surface-variant": "#fedbd6",
+                      "primary-fixed-dim": "#dbbfca",
+                      "tertiary-fixed-dim": "#dcc1b1",
+                      "primary": "#433139",
+                      "warm-ivory": "#FAF3EE",
+                      "surface-container-low": "#fff0ee",
+                      "surface-container-high": "#ffe2de",
+                      "on-tertiary-container": "#d3b9a8"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "section-desktop": "100px",
+                      "section-mobile": "56px",
+                      "lg": "24px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "40px",
+                      "md": "16px",
+                      "2xl": "48px",
+                      "xs": "4px",
+                      "xl": "32px",
+                      "sm": "8px",
+                      "unit": "4px",
+                      "3xl": "64px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "title-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-base": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "title-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "body-bold": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ]
+              },
+              "fontSize": {
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.06em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "38px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-lg": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-base": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "title-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-bold": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+          .shadow-tactile {
+              box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04);
+          }
+      </style>
+</head>
+<body class="bg-warm-ivory min-h-screen flex flex-col items-center justify-center font-body-base text-on-surface antialiased p-margin-mobile md:p-margin-desktop">
+<!-- Brand Logo -->
+<div class="mb-xl text-center">
+<h1 class="font-display-lg text-headline-md tracking-tighter text-primary">ITS FAISHA™</h1>
+</div>
+<!-- Main Card -->
+<main class="w-full max-w-[480px] bg-surface-container-lowest rounded-xl shadow-tactile border border-outline-variant/30 p-lg md:p-2xl flex flex-col gap-lg">
+<!-- Card Header -->
+<header class="text-center space-y-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">Buat Akunmu</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">Data minimal, manfaat maksimal - simpan hasil assessment, ritual, dan pesananmu</p>
+</header>
+<!-- Notification Banner -->
+<div class="bg-primary-container/10 border border-primary-container/20 rounded-lg p-md flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-[20px] mt-xs" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="font-body-base text-label-lg text-primary">Hasil assessment <strong>THE NURTURER</strong> akan otomatis tersimpan ke akunmu.</p>
+</div>
+<!-- Registration Form -->
+<form class="flex flex-col gap-md" novalidate="">
+<!-- Full Name Input -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="fullName">Nama Lengkap</label>
+<input class="h-[48px] px-md bg-surface-container-lowest border border-[#BDA494] rounded focus:border-primary focus:ring-1 focus:ring-primary transition-colors font-body-base text-body-base text-on-surface placeholder:text-on-surface-variant/50 outline-none" id="fullName" placeholder="Nadia Prameswari" type="text"/>
+</div>
+<!-- Email Input (Error State) -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="email">Email</label>
+<input class="h-[48px] px-md bg-surface-container-lowest border border-error-earthy rounded focus:border-error-earthy focus:ring-1 focus:ring-error-earthy transition-colors font-body-base text-body-base text-on-surface outline-none" id="email" type="email" value="nadia@email.com"/>
+<p class="font-label-sm text-label-sm text-error-earthy flex items-center gap-xs mt-1">
+<span class="material-symbols-outlined text-[14px]">error</span>
+                    Format email tidak valid
+                </p>
+</div>
+<!-- Password Input -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="password">Kata Sandi</label>
+<input class="h-[48px] px-md bg-surface-container-lowest border border-[#BDA494] rounded focus:border-primary focus:ring-1 focus:ring-primary transition-colors font-body-base text-body-base text-on-surface outline-none" id="password" type="password"/>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Min. 8 karakter, kombinasi huruf &amp; angka</p>
+</div>
+<!-- Checkboxes -->
+<div class="flex flex-col gap-sm mt-sm">
+<label class="flex items-start gap-sm cursor-pointer group">
+<div class="relative flex items-center justify-center w-5 h-5 mt-0.5">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-5 h-5 border border-primary rounded bg-primary transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-primary/50 flex items-center justify-center">
+<span class="material-symbols-outlined text-warm-ivory text-[16px] font-bold" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+</div>
+<span class="font-body-base text-label-lg text-on-surface-variant leading-tight">Saya setuju dengan <a class="text-primary underline hover:text-primary/80 transition-colors" href="#">Syarat &amp; Ketentuan</a> dan <a class="text-primary underline hover:text-primary/80 transition-colors" href="#">Kebijakan Privasi</a></span>
+</label>
+<label class="flex items-start gap-sm cursor-pointer group">
+<div class="relative flex items-center justify-center w-5 h-5 mt-0.5">
+<input class="peer sr-only" type="checkbox"/>
+<div class="w-5 h-5 border border-[#BDA494] rounded bg-surface-container-lowest transition-colors peer-checked:bg-primary peer-checked:border-primary peer-focus-visible:ring-2 peer-focus-visible:ring-primary/50 flex items-center justify-center group-hover:border-primary">
+<span class="material-symbols-outlined text-warm-ivory text-[16px] font-bold opacity-0 peer-checked:opacity-100" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+</div>
+<span class="font-body-base text-label-lg text-on-surface-variant leading-tight">Saya ingin menerima kabar ritual &amp; penawaran via email</span>
+</label>
+</div>
+<!-- Submit Button -->
+<button class="mt-md h-[48px] w-full bg-[#5B4750] text-warm-ivory font-label-lg text-label-lg rounded hover:bg-[#5B4750]/90 transition-colors focus:ring-2 focus:ring-primary focus:outline-none flex items-center justify-center" type="button">
+                Buat Akun
+            </button>
+</form>
+<!-- Card Footer -->
+<div class="text-center mt-sm border-t border-outline-variant/20 pt-md">
+<p class="font-body-base text-body-base text-on-surface-variant">
+                Sudah punya akun? <a class="text-primary font-bold hover:underline transition-all" href="/login">Masuk</a>
+</p>
+</div>
+</main>
+<!-- Page Footer -->
+<footer class="mt-xl text-center flex gap-lg justify-center items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">PRIVASI</a>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">SYARAT</a>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">BANTUAN</a>
+</footer>
+</body></html>

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ritual Saya - ITS FAISHA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#f5d2cd",
+                        "on-background": "#291714",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-primary-fixed-variant": "#55414a",
+                        "success-botanical": "#3D6852",
+                        "on-surface-variant": "#4d4448",
+                        "on-secondary-container": "#7b575f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#F2E9E5",
+                        "on-primary-fixed": "#27171f",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "tertiary-fixed": "#f9ddcc",
+                        "surface-container": "#ffe9e6",
+                        "primary-fixed": "#f8dbe6",
+                        "surface": "#fff8f7",
+                        "outline": "#7f7478",
+                        "inverse-on-surface": "#ffedea",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#ffe2de",
+                        "outline-variant": "#d0c3c7",
+                        "background": "#fff8f7",
+                        "tertiary-container": "#5c493c",
+                        "secondary-fixed": "#ffd9e0",
+                        "surface-variant": "#fedbd6",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "warning-honey": "#B8860B",
+                        "inverse-primary": "#dbbfca",
+                        "warm-ivory": "#FAF3EE",
+                        "on-tertiary-fixed": "#27180e",
+                        "secondary-container": "#ffd1da",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#d1b6c1",
+                        "primary-container": "#5b4750",
+                        "on-secondary-fixed": "#2d131b",
+                        "on-surface": "#291714",
+                        "info-slate": "#4A6984",
+                        "surface-container-low": "#fff0ee",
+                        "inverse-surface": "#402b28",
+                        "surface-bright": "#fff8f7",
+                        "error-earthy": "#9E3B3B",
+                        "primary": "#433139",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "secondary": "#78555d",
+                        "primary-fixed-dim": "#dbbfca",
+                        "tertiary": "#443327",
+                        "on-tertiary-container": "#d3b9a8",
+                        "surface-container-highest": "#fedbd6",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "3xl": "64px",
+                        "md": "16px",
+                        "unit": "4px",
+                        "section-mobile": "56px",
+                        "2xl": "48px",
+                        "margin-mobile": "16px",
+                        "sm": "8px",
+                        "section-desktop": "100px",
+                        "gutter": "24px",
+                        "xl": "32px",
+                        "margin-desktop": "40px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .tactile-shadow {
+                box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04);
+            }
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-background font-body-base min-h-screen flex selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col h-screen w-64 fixed left-0 top-0 bg-surface dark:bg-on-background border-r border-outline-variant dark:border-outline py-xl px-lg z-50">
+<div class="mb-2xl flex flex-col items-center justify-center text-center">
+<h1 class="text-title-lg font-title-lg font-bold text-primary dark:text-primary-fixed mb-1 tracking-tight">ITS FAISHA</h1>
+<p class="text-label-caps font-label-caps text-on-surface-variant uppercase tracking-widest">Restorative Wellness</p>
+</div>
+<ul class="flex-1 flex flex-col gap-sm">
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-lg text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-label-caps font-label-caps uppercase">Beranda</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-lg text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="text-label-caps font-label-caps uppercase">Hasil Saya</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-lg text-primary dark:text-primary-fixed font-bold border-r-2 border-primary dark:border-primary-fixed bg-surface-tint/50" href="#">
+<span class="material-symbols-outlined" data-icon="self_care" style="font-variation-settings: 'FILL' 1;">self_care</span>
+<span class="text-label-caps font-label-caps uppercase">Ritual Saya</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-lg text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+<span class="text-label-caps font-label-caps uppercase">Jurnal</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-lg text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="text-label-caps font-label-caps uppercase">Pesanan</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-lg text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="text-label-caps font-label-caps uppercase">Wishlist</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-lg text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="military_tech">military_tech</span>
+<span class="text-label-caps font-label-caps uppercase">Rewards</span>
+</a>
+</li>
+</ul>
+<div class="mt-auto">
+<a class="flex items-center gap-md px-4 py-3 rounded-lg text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-label-caps font-label-caps uppercase">Pengaturan</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 md:ml-64 flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-40 bg-warm-ivory/85 dark:bg-on-background/85 backdrop-blur-md border-b border-outline-variant/30 px-margin-desktop h-20 flex justify-end items-center gap-md transition-opacity">
+<div class="flex items-center gap-sm text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity cursor-pointer">
+<span class="text-label-caps font-label-caps uppercase mr-2">Nadia</span>
+<button class="p-2 rounded-full hover:bg-surface-tint transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-surface-tint transition-colors">
+<span class="material-symbols-outlined" data-icon="account_circle" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Canvas -->
+<main class="flex-1 px-margin-desktop py-xl max-w-[1200px] w-full mx-auto">
+<!-- User Header -->
+<div class="mb-section-desktop">
+<h2 class="text-headline-lg font-headline-lg text-primary mb-2">Selamat Datang, Nadia</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl">Lanjutkan perjalanan ketenangan Anda hari ini. Ritual yang konsisten membangun kedamaian batin.</p>
+</div>
+<!-- Bento Grid Layout for Main Content -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg mb-section-desktop">
+<!-- Section 1: TODAY'S RITUAL (Main Focus) -->
+<section class="lg:col-span-8 bg-surface-container-lowest rounded-xl border border-outline-variant/30 tactile-shadow overflow-hidden flex flex-col lg:flex-row">
+<!-- Image Area -->
+<div class="lg:w-2/5 relative min-h-[250px] lg:min-h-full">
+<img alt="Ritual Malam" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZlrkm8n2qE9T25YjBcOnvkGW9LeUWzQYnY0yF9_oo2Qgm9jr94jfg8DMC7XfoTt4geraBReBo9IGtfnYlqUbhZOaGAWFrbMQmz_GwUVvvJW4kZUqPjcacB6xnjDZqbkZXvRDeZFR7UGRQYlcyHUkay-j2HvqI7ZNr-4rUj_kcBjvQd4Lc75AeOc8qtvO9bcw2-oRIcmUw5_j6vYYliNFb4FF3TahZlZ6qASfn7Q3bALff2Lc427YvHukG7kPau99FCnq9AVH_nNc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<span class="inline-block px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full text-label-sm font-label-sm uppercase tracking-wider mb-2">Fokus Hari Ini</span>
+<h3 class="text-title-lg font-title-lg text-white drop-shadow-sm">Ritual Malam<br/>15 Menit</h3>
+</div>
+</div>
+<!-- Content Area -->
+<div class="p-lg lg:p-xl lg:w-3/5 flex flex-col">
+<!-- Progress -->
+<div class="mb-8">
+<div class="flex justify-between items-end mb-2">
+<span class="text-label-caps font-label-caps uppercase text-on-surface-variant">Kemajuan Mingguan</span>
+<span class="text-body-bold font-body-bold text-primary">Hari 4 dari 7</span>
+</div>
+<div class="w-full h-[2px] bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[57%]"></div>
+</div>
+</div>
+<!-- Step Checklist -->
+<div class="flex-1 mb-8">
+<h4 class="text-label-caps font-label-caps uppercase text-on-surface-variant mb-4">Langkah Ritual</h4>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-variant text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px]" data-icon="check">check</span>
+</div>
+<span class="text-body-base font-body-base line-through">Redupkan lampu</span>
+</li>
+<li class="flex items-center gap-3 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-variant text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px]" data-icon="check">check</span>
+</div>
+<span class="text-body-base font-body-base line-through">Nyalakan lilin</span>
+</li>
+<li class="flex items-center gap-3 p-3 -mx-3 bg-surface-tint rounded-lg border border-primary/20">
+<div class="w-6 h-6 rounded-full border-2 border-primary flex items-center justify-center shrink-0">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<span class="text-body-bold font-body-bold text-primary">Jurnal 3 baris - 8 mnt</span>
+</li>
+<li class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full border border-outline-variant flex items-center justify-center shrink-0"></div>
+<span class="text-body-base font-body-base text-on-surface">Tarik napas dalam</span>
+</li>
+</ul>
+</div>
+<!-- Actions -->
+<div class="mt-auto flex flex-col gap-3">
+<button class="w-full min-h-[48px] bg-primary text-warm-ivory rounded-lg text-title-md font-title-md hover:bg-primary/90 transition-colors flex justify-center items-center gap-2">
+                                Lanjutkan Ritual
+                                <span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="text-center text-label-lg font-label-lg text-on-surface-variant hover:text-primary transition-colors underline decoration-1 underline-offset-4">
+                                Batalkan tanda selesai
+                            </button>
+</div>
+</div>
+</section>
+<!-- Right Column (Overview & History) -->
+<div class="lg:col-span-4 flex flex-col gap-lg">
+<!-- Section 2: WEEKLY OVERVIEW -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant/30 p-lg tactile-shadow">
+<h3 class="text-title-md font-title-md text-primary mb-6 border-b border-outline-variant/20 pb-4">Tinjauan Mingguan</h3>
+<div class="flex justify-between items-center">
+<!-- Mon (S) -->
+<div class="flex flex-col items-center gap-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant">S</span>
+<div class="w-8 h-8 rounded-full bg-primary text-warm-ivory flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]" data-icon="check">check</span>
+</div>
+</div>
+<!-- Tue (S) -->
+<div class="flex flex-col items-center gap-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant">S</span>
+<div class="w-8 h-8 rounded-full bg-primary text-warm-ivory flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]" data-icon="check">check</span>
+</div>
+</div>
+<!-- Wed (R) -->
+<div class="flex flex-col items-center gap-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant">R</span>
+<div class="w-8 h-8 rounded-full bg-primary text-warm-ivory flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]" data-icon="check">check</span>
+</div>
+</div>
+<!-- Thu (K) - Today Highlight -->
+<div class="flex flex-col items-center gap-2 relative">
+<span class="text-label-sm font-label-sm text-primary font-bold">K</span>
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-surface-tint flex items-center justify-center shadow-sm">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<span class="absolute -bottom-5 text-[10px] font-bold text-primary uppercase tracking-widest">Hari Ini</span>
+</div>
+<!-- Fri (J) -->
+<div class="flex flex-col items-center gap-2">
+<span class="text-label-sm font-label-sm text-outline">J</span>
+<div class="w-8 h-8 rounded-full border border-outline-variant/50 bg-surface-container-low flex items-center justify-center"></div>
+</div>
+<!-- Sat (S) -->
+<div class="flex flex-col items-center gap-2">
+<span class="text-label-sm font-label-sm text-outline">S</span>
+<div class="w-8 h-8 rounded-full border border-outline-variant/50 bg-surface-container-low flex items-center justify-center"></div>
+</div>
+<!-- Sun (M) -->
+<div class="flex flex-col items-center gap-2">
+<span class="text-label-sm font-label-sm text-outline">M</span>
+<div class="w-8 h-8 rounded-full border border-outline-variant/50 bg-surface-container-low flex items-center justify-center"></div>
+</div>
+</div>
+</section>
+<!-- Section 4: COMPLETED HISTORY -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant/30 p-lg tactile-shadow flex-1">
+<div class="flex justify-between items-end mb-6 border-b border-outline-variant/20 pb-4">
+<h3 class="text-title-md font-title-md text-primary">Riwayat Selesai</h3>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Lihat Semua</a>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center justify-between group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-tint text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]" data-icon="task_alt" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+<div>
+<p class="text-label-lg font-label-lg text-on-surface">Hari 3 selesai</p>
+<p class="text-label-sm font-label-sm text-on-surface-variant">11 Mar • Ritual Malam</p>
+</div>
+</div>
+<button class="opacity-0 group-hover:opacity-100 transition-opacity p-2 text-on-surface-variant hover:text-primary" title="Batalkan">
+<span class="material-symbols-outlined text-[18px]" data-icon="undo">undo</span>
+</button>
+</li>
+<li class="flex items-center justify-between group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-tint text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]" data-icon="task_alt" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+<div>
+<p class="text-label-lg font-label-lg text-on-surface">Hari 2 selesai</p>
+<p class="text-label-sm font-label-sm text-on-surface-variant">10 Mar • Ritual Malam</p>
+</div>
+</div>
+<button class="opacity-0 group-hover:opacity-100 transition-opacity p-2 text-on-surface-variant hover:text-primary" title="Batalkan">
+<span class="material-symbols-outlined text-[18px]" data-icon="undo">undo</span>
+</button>
+</li>
+</ul>
+</section>
+</div>
+</div>
+<!-- Section 3: SAVED RITUALS (Horizontal Grid) -->
+<section class="mb-section-desktop">
+<div class="flex justify-between items-end mb-8 border-b border-outline-variant/30 pb-4">
+<h3 class="text-headline-md font-headline-md text-primary">Ritual Tersimpan</h3>
+<div class="flex gap-2">
+<button class="w-8 h-8 rounded-full border border-outline-variant/50 flex items-center justify-center text-on-surface-variant hover:bg-surface-tint transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-full border border-outline-variant/50 flex items-center justify-center text-on-surface-variant hover:bg-surface-tint transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Card 1 -->
+<div class="group cursor-pointer flex flex-col gap-4">
+<div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A bright, airy modern bedroom in the morning light. Soft white linen sheets are bathed in golden hour sunshine pouring through a large window. A small ceramic mug sits on a minimalist wooden bedside table. The mood is calm, refreshing, and restorative. Light mode aesthetic with warm ivory tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuPeFwjoQgFgXWrkvXVRrfT9viF4rcBzvyUh4o9WHzB0Lt8H1ZbmQ7dyCiqTN_6r5AoYwKWX9j2XnVFnr_0GXc12tYZCgZJ-9t_fAUBziiLP62QIQ5NwQ_hIsOVZMiN0oSjGpw5z_T8WXZzCjYS56z-zn2XiWdE2ohyxXxtpZyIxgRpS1MO56w5p8JQPV_cF7xgGOxCV-P6xhSEemD7qJU2VGNE0pGMVoxvrXVaC6BandszFpYw5PFFJ_Zm2f9lnsLfZJ1Sb3WFnc"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-title-md font-title-md text-primary mb-1">Ritual Pagi 10 Menit</h4>
+<p class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Energi &amp; Niat</p>
+</div>
+<button class="px-4 py-2 border-[1.5px] border-[#BDA494] text-primary rounded-lg text-label-lg font-label-lg hover:bg-surface-tint transition-colors">
+                                Mulai
+                            </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group cursor-pointer flex flex-col gap-4">
+<div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A clean, minimalist home office desk setup bathed in soft natural light. A sleek laptop sits open next to a steaming cup of tea in a ceramic mug. A small potted succulent adds a touch of green. The environment feels focused, serene, and organized. Editorial lighting with deep plum and ivory accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsBWJRRmsb1NseA8bz0DQbG5JzrYuvhkWkLQM0fE70YHLTqOK34ZoXR6XVrH4ikcr9fCHEH3hzmW6mfdS84oJIRtSkQVYbQih7kYMPB0CiCzikck1y4Vra4DhIrxEPnlO7B2AZnuqv95URLyaNSgvXTv0J08XKWgKsB_QN6GVimzMDg9zIQFreeSeVP3KKlgMXNQZUZKm-w6F7lJonNVg2GwoxuACzuwQhSso8bBx-ma4Gdg7gO9aZGzmAEss51NgR9iCmkRaaYAY"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-title-md font-title-md text-primary mb-1">Ritual Fokus Kerja</h4>
+<p class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Kejelasan Pikiran</p>
+</div>
+<button class="px-4 py-2 border-[1.5px] border-[#BDA494] text-primary rounded-lg text-label-lg font-label-lg hover:bg-surface-tint transition-colors">
+                                Mulai
+                            </button>
+</div>
+</div>
+<!-- Card 3 (Disabled) -->
+<div class="flex flex-col gap-4 opacity-50 grayscale-[50%]">
+<div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-surface-container border border-outline-variant border-dashed flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-[40px] text-outline-variant mb-2" data-icon="spa">spa</span>
+<span class="text-label-caps font-label-caps text-on-surface-variant">Mengunci</span>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-title-md font-title-md text-primary mb-1">Ritual Soul Blend</h4>
+<p class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider italic">Segera Hadir</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-surface-container-low dark:bg-on-background border-t border-outline-variant/20 py-xl px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6">
+<span class="text-label-caps font-label-caps text-primary dark:text-primary-fixed">ITS FAISHA</span>
+<p class="text-body-base font-body-base text-secondary dark:text-secondary-fixed text-center md:text-left">© 2024 ITS FAISHA. A Soulful Sanctuary Experience.</p>
+<div class="flex gap-6">
+<a class="text-label-sm font-label-sm text-on-secondary-container dark:text-on-secondary hover:text-primary dark:hover:text-primary-fixed hover:translate-y-[-1px] transition-transform underline decoration-1 underline-offset-4" href="#">Privacy Policy</a>
+<a class="text-label-sm font-label-sm text-on-secondary-container dark:text-on-secondary hover:text-primary dark:hover:text-primary-fixed hover:translate-y-[-1px] transition-transform underline decoration-1 underline-offset-4" href="#">Terms of Service</a>
+<a class="text-label-sm font-label-sm text-on-secondary-container dark:text-on-secondary hover:text-primary dark:hover:text-primary-fixed hover:translate-y-[-1px] transition-transform underline decoration-1 underline-offset-4" href="#">Support</a>
+</div>
+</footer>
+</div>
+</body></html>

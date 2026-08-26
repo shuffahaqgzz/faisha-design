@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ITS FAISHA™ - Home Ritual</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "on-primary": "#ffffff",
+                            "inverse-primary": "#dbbfca",
+                            "primary-fixed-dim": "#dbbfca",
+                            "on-tertiary-container": "#d3b9a8",
+                            "tertiary-fixed": "#f9ddcc",
+                            "error-container": "#ffdad6",
+                            "on-error-container": "#93000a",
+                            "on-tertiary": "#ffffff",
+                            "surface-container": "#F7F1EE",
+                            "on-surface": "#291714",
+                            "on-primary-fixed": "#27171f",
+                            "on-tertiary-fixed": "#27180e",
+                            "secondary-fixed": "#ffd9e0",
+                            "surface-container-highest": "#fedbd6",
+                            "info-slate": "#4A6984",
+                            "inverse-surface": "#402b28",
+                            "on-tertiary-fixed-variant": "#564336",
+                            "on-secondary-fixed-variant": "#5e3e45",
+                            "secondary": "#78555d",
+                            "surface-tint": "#6e5962",
+                            "secondary-fixed-dim": "#e8bbc4",
+                            "on-secondary-container": "#7b575f",
+                            "on-background": "#291714",
+                            "surface-container-low": "#fff0ee",
+                            "outline": "#7f7478",
+                            "inverse-on-surface": "#ffedea",
+                            "success-botanical": "#3D6852",
+                            "on-primary-container": "#d1b6c1",
+                            "surface-dim": "#f5d2cd",
+                            "surface-bright": "#fff8f7",
+                            "outline-variant": "#d0c3c7",
+                            "secondary-container": "#ffd1da",
+                            "primary-container": "#5b4750",
+                            "primary": "#433139",
+                            "surface-container-lowest": "#ffffff",
+                            "tertiary-fixed-dim": "#dcc1b1",
+                            "background": "#fff8f7",
+                            "error-earthy": "#9E3B3B",
+                            "surface-variant": "#fedbd6",
+                            "tertiary": "#443327",
+                            "on-secondary": "#ffffff",
+                            "tertiary-container": "#5c493c",
+                            "warm-ivory": "#FAF3EE",
+                            "surface": "#fff8f7",
+                            "on-primary-fixed-variant": "#55414a",
+                            "on-surface-variant": "#4d4448",
+                            "on-secondary-fixed": "#2d131b",
+                            "on-error": "#ffffff",
+                            "warning-honey": "#B8860B",
+                            "primary-fixed": "#f8dbe6",
+                            "error": "#ba1a1a",
+                            "surface-container-high": "#ffe2de"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "3xl": "64px",
+                            "section-desktop": "100px",
+                            "2xl": "48px",
+                            "lg": "24px",
+                            "xs": "4px",
+                            "xl": "32px",
+                            "sm": "8px",
+                            "margin-mobile": "16px",
+                            "margin-desktop": "40px",
+                            "section-mobile": "56px",
+                            "unit": "4px",
+                            "md": "16px",
+                            "gutter": "24px"
+                    },
+                    "fontFamily": {
+                            "headline-lg": [
+                                    "Playfair Display"
+                            ],
+                            "body-bold": [
+                                    "Plus Jakarta Sans"
+                            ],
+                            "headline-md": [
+                                    "Playfair Display"
+                            ],
+                            "display-lg": [
+                                    "Playfair Display"
+                            ],
+                            "title-lg": [
+                                    "Plus Jakarta Sans"
+                            ],
+                            "label-lg": [
+                                    "Plus Jakarta Sans"
+                            ],
+                            "body-lg": [
+                                    "Plus Jakarta Sans"
+                            ],
+                            "label-sm": [
+                                    "Plus Jakarta Sans"
+                            ],
+                            "display-lg-mobile": [
+                                    "Playfair Display"
+                            ],
+                            "title-md": [
+                                    "Plus Jakarta Sans"
+                            ],
+                            "label-caps": [
+                                    "Plus Jakarta Sans"
+                            ],
+                            "body-base": [
+                                    "Plus Jakarta Sans"
+                            ]
+                    },
+                    "fontSize": {
+                            "headline-lg": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "40px",
+                                            "letterSpacing": "-0.01em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-bold": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "24px",
+                                            "letterSpacing": "0",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "headline-md": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "32px",
+                                            "letterSpacing": "-0.01em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "display-lg": [
+                                    "48px",
+                                    {
+                                            "lineHeight": "56px",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "title-lg": [
+                                    "22px",
+                                    {
+                                            "lineHeight": "28px",
+                                            "letterSpacing": "0",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "label-lg": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "20px",
+                                            "letterSpacing": "0.01em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-lg": [
+                                    "18px",
+                                    {
+                                            "lineHeight": "28px",
+                                            "letterSpacing": "0",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "label-sm": [
+                                    "11px",
+                                    {
+                                            "lineHeight": "16px",
+                                            "letterSpacing": "0.04em",
+                                            "fontWeight": "500"
+                                    }
+                            ],
+                            "display-lg-mobile": [
+                                    "38px",
+                                    {
+                                            "lineHeight": "44px",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "title-md": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "24px",
+                                            "letterSpacing": "0.01em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "label-caps": [
+                                    "12px",
+                                    {
+                                            "lineHeight": "16px",
+                                            "letterSpacing": "0.06em",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "body-base": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "24px",
+                                            "letterSpacing": "0",
+                                            "fontWeight": "400"
+                                    }
+                            ]
+                    }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+          font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-surface font-body-base min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-warm-ivory/85 backdrop-blur-md border-b border-outline-variant/30 transition-all duration-300">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-md max-w-[1200px] mx-auto">
+<!-- Brand Logo -->
+<a class="font-headline-md text-headline-md text-primary tracking-tight transition-opacity hover:opacity-80" href="#">
+                ITS FAISHA™
+            </a>
+<!-- Desktop Navigation Links -->
+<div class="hidden md:flex items-center gap-lg font-label-caps text-label-caps uppercase tracking-widest">
+<a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200" href="#">Beranda</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200" href="#">Journey</a>
+<a class="text-primary border-b-2 border-primary pb-1 cursor-pointer transition-all duration-200" href="#">Ritual</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200" href="#">Shop</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200" href="#">Journal</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200" href="#">Tentang</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer transition-all duration-200" href="#">FAQ</a>
+</div>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-md text-primary">
+<button aria-label="Cart" class="hover:opacity-80 transition-opacity duration-300 flex items-center justify-center p-sm rounded-full">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button aria-label="Menu" class="md:hidden hover:opacity-80 transition-opacity duration-300 flex items-center justify-center p-sm rounded-full">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="flex-grow pt-[80px]">
+<!-- Hero Section -->
+<section class="w-full relative min-h-[60vh] md:min-h-[70vh] flex items-end pb-3xl">
+<!-- Background Image -->
+<div class="absolute inset-0 w-full h-full">
+<img alt="A cozy living room setting with soft natural light, featuring a coffee table with a lit candle, a small vase with dried botanical arrangements, a closed journal with a ribbon, a pen, a small ceramic cup of tea, and an amber glass essential oil bottle. The aesthetic is restorative minimalism, utilizing a warm ivory and subtle plum palette, evoking a sense of calm and soulful sanctuary." class="w-full h-full object-cover object-center" data-alt="A cozy living room setting with soft natural light, featuring a coffee table with a lit candle, a small vase with dried botanical arrangements, a closed journal with a ribbon, a pen, a small ceramic cup of tea, and an amber glass essential oil bottle. The aesthetic is restorative minimalism, utilizing a warm ivory and subtle plum palette, evoking a sense of calm and soulful sanctuary." src="https://lh3.googleusercontent.com/aida/AEtjO1W2uvmiMBcoJd3OBajBPMtPTrfOf95cFJbOeSGNjqQnfyEduZ9XxYAE3PCyyolibZUnMnuGzuU_z2RbiOOwaGgWpzbMUIHjUraYdH9jpTcIfNANJckpmaptVXpw1d58ZkKSNJTFuZSqKTF0YwGnWwoColgMvOK4k127llrE44Vxf20AEmvKqYf9Z0V3vDsg-UD6eaXzRBOSC33d94ZcPkHVTeK_tbwWePwnHVnR0LnQAJonXOiNobagzQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-warm-ivory via-warm-ivory/50 to-transparent"></div>
+</div>
+<div class="relative w-full max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop z-10 text-center md:text-left flex flex-col md:w-2/3 lg:w-1/2">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-md">Home Ritual</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                    Jadikan rumahmu sanctuary — ruang yang memulihkan dan menenangkan.
+                </p>
+</div>
+</section>
+<!-- Room Selector Section -->
+<section class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop py-section-mobile md:py-section-desktop">
+<h2 class="font-headline-md text-headline-md text-primary mb-xl text-center md:text-left">Pilih Ruanganmu</h2>
+<div class="flex overflow-x-auto pb-4 gap-md md:gap-lg no-scrollbar snap-x">
+<!-- Selected Chip -->
+<button class="snap-start flex-none px-xl py-md rounded-full bg-[#F2E9E5] border border-primary text-primary font-label-lg text-label-lg transition-colors shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+                    Ruang Tamu
+                </button>
+<!-- Unselected Chips -->
+<button class="snap-start flex-none px-xl py-md rounded-full bg-surface border border-[#BDA494] text-on-surface-variant hover:border-primary hover:text-primary font-label-lg text-label-lg transition-colors">
+                    Kamar Tidur
+                </button>
+<button class="snap-start flex-none px-xl py-md rounded-full bg-surface border border-[#BDA494] text-on-surface-variant hover:border-primary hover:text-primary font-label-lg text-label-lg transition-colors">
+                    Ruang Kerja
+                </button>
+<button class="snap-start flex-none px-xl py-md rounded-full bg-surface border border-[#BDA494] text-on-surface-variant hover:border-primary hover:text-primary font-label-lg text-label-lg transition-colors">
+                    Kamar Mandi
+                </button>
+</div>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mt-2xl">
+<!-- Product Card 1 -->
+<div class="group flex flex-col bg-surface-container rounded-xl overflow-hidden hover:shadow-[0_4px_20px_rgba(91,71,80,0.08)] transition-all duration-300 border border-transparent hover:border-outline-variant/30">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A luxurious Sandalwood Haven candle in a dark frosted glass jar with a gold minimalist label, resting on a clean warm ivory surface. Soft, diffused lighting creates a serene and inviting atmosphere, highlighting the elegant simplicity of the restorative minimalism design language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1RAgVrTK8gZsa-wXapgiEPXMj7IpGRPVfQ_YPkO9-3GABh8zrflPc7KN_Al_3NXR_8cDroZdF8Ej8EihLK-wdHRX1paQ4L06wFGbjtJAInP-R3SEnJdlZAeuGPOzj5OWJ4Iko4i2U5F-d0DWW94wkc09H-JHVJB-Gb840SxaZDhdt3gbINm7gfWEPfW0VVd27n4yPx-cR7glIy-4hCAQsYRpDYNCiZ3eEoYz9gIDiFekvpxQDn1fWwf0EL9T8ZaOqFYE493-8okY"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md text-primary mb-xs">Sandalwood Haven Candle</h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-lg">Rp 219.000</p>
+<button class="mt-auto w-full py-3 bg-surface border-[1.5px] border-[#BDA494] text-primary font-label-lg text-label-lg rounded hover:bg-primary hover:text-on-primary hover:border-primary transition-colors duration-300">
+                            Tambah
+                        </button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group flex flex-col bg-surface-container rounded-xl overflow-hidden hover:shadow-[0_4px_20px_rgba(91,71,80,0.08)] transition-all duration-300 border border-transparent hover:border-outline-variant/30">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="An elegant Linen &amp; Cotton Room Spray in a clear glass bottle with a fine mist nozzle and a minimalist label, styled on a textured beige surface. The lighting is bright and clean, embodying a tactile modernism aesthetic perfect for a restorative home environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnh4phpMfRVS-7YU5HrRk_JvOSNZx0m4H7B-qOu0pAOb5qbEowSlgR-HRiKka5jMp2Ip1GuHYE16RGe0fWFQG9iBQpkXp9a3R01hftNbKSwNEd998nX7gyFH2JvA1_TWzuYq7dpb9KMDelzVqFTBG35K5NlzAa8fxgPku2Z9LEgtie21HPSwpCau6uMS5FGvnbtLz71xC9tXN5WfuQXM-C4xr-YFE7mceHaR0GKERJ_36tfq8f6nYCvJCRwYefbj2SGpr6hYKGAhI"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md text-primary mb-xs">Linen &amp; Cotton Room Spray</h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-lg">Rp 139.000</p>
+<button class="mt-auto w-full py-3 bg-surface border-[1.5px] border-[#BDA494] text-primary font-label-lg text-label-lg rounded hover:bg-primary hover:text-on-primary hover:border-primary transition-colors duration-300">
+                            Tambah
+                        </button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group flex flex-col bg-surface-container rounded-xl overflow-hidden hover:shadow-[0_4px_20px_rgba(91,71,80,0.08)] transition-all duration-300 border border-transparent hover:border-outline-variant/30">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A sophisticated Ceramic Reed Diffuser set featuring a matte off-white ceramic vessel and natural rattan reeds, placed delicately next to a small dried botanical sprig. The composition uses generous whitespace and a warm ivory palette to convey a sense of calm and unhurried luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHYhHaHJ9was4llpdw2sbbrhbvYgc-sLrB6KliA1icHecb0zRWoXdl5fGFqO7QmUHOB2y_STz8pXAf6sFQd7mLu66EcP4IA8N7HKHQY-drFI7KpG94giRCTEozkx1HxSrAcmDubSR3VqxwdXNG_stBxzWktemh_4KAbZ85ZT1_nfC3NEl5eRDdFC43hixsjEy7kBtACUOluWXt6PHgbkGZbwfWyxixfnxICWg0U34LLlOmo-Vr1zYQ-FolZgJJVaU7x8Lm2nAM2Yo"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md text-primary mb-xs">Ceramic Reed Diffuser</h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-lg">Rp 269.000</p>
+<button class="mt-auto w-full py-3 bg-surface border-[1.5px] border-[#BDA494] text-primary font-label-lg text-label-lg rounded hover:bg-primary hover:text-on-primary hover:border-primary transition-colors duration-300">
+                            Tambah
+                        </button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group flex flex-col bg-surface-container rounded-xl overflow-hidden hover:shadow-[0_4px_20px_rgba(91,71,80,0.08)] transition-all duration-300 border border-transparent hover:border-outline-variant/30">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A neatly folded Soft Throw Blanket made of high-quality organic cotton in a muted earthy tone, presented on a soft neutral background. The texture of the fabric is highlighted by gentle, natural lighting, emphasizing the tactile, human-first design philosophy of the brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxXAPsDDjhGzQgoqCFB-Ea-DBQztbiB8U-uSoeXIcOAhHfhEtWQuyKieFXuKxOOkzZZE3ByfdNgXaBg66TQO-oY7jMOp2udZ2-yJ1fuU4ca4l2PPU9Vd69UiVqgQtOAVPuL6jEp6OrC27ldk66lTROtnLSp0eMD9zOkmEiY-GdKulfVTOr-9b9gFv9O3YkkuYpZQSbDCwj6Vr7VQg-2AtKnLfCPEnYqPlTnutBNljujDA-0M_502r0XSvMxXc3Qi9h4ipxW2xy_aA"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md text-primary mb-xs">Soft Throw Blanket</h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-lg">Rp 349.000</p>
+<button class="mt-auto w-full py-3 bg-surface border-[1.5px] border-[#BDA494] text-primary font-label-lg text-label-lg rounded hover:bg-primary hover:text-on-primary hover:border-primary transition-colors duration-300">
+                            Tambah
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Safety Section -->
+<section class="max-w-[800px] mx-auto px-margin-mobile md:px-margin-desktop py-section-mobile md:py-section-desktop">
+<div class="bg-surface-container rounded-xl p-xl md:p-3xl border border-outline-variant/20 shadow-[0_4px_20px_rgba(91,71,80,0.04)]">
+<h2 class="font-headline-md text-headline-md text-primary mb-xl text-center">Keamanan Ritual di Rumah</h2>
+<ul class="space-y-lg mb-xl">
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary mt-1">child_care</span>
+<span class="font-body-lg text-body-lg text-on-surface">Jauhkan lilin dari jangkauan anak &amp; hewan</span>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary mt-1">visibility</span>
+<span class="font-body-lg text-body-lg text-on-surface">Jangan tinggalkan lilin menyala tanpa pengawasan</span>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary mt-1">table_restaurant</span>
+<span class="font-body-lg text-body-lg text-on-surface">Letakkan diffuser di permukaan stabil</span>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary mt-1">laundry</span>
+<span class="font-body-lg text-body-lg text-on-surface">Ikuti petunjuk perawatan tekstil</span>
+</li>
+</ul>
+<div class="text-center pt-md border-t border-[#BDA494]/30">
+<a class="inline-flex items-center gap-sm font-label-lg text-label-lg text-primary hover:text-secondary transition-colors" href="#">
+                        Panduan Keamanan Lengkap
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container w-full rounded-t-xl mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop py-3xl max-w-[1200px] mx-auto">
+<!-- Brand & Copyright -->
+<div class="md:col-span-4 flex flex-col justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-md">ITS FAISHA™</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                        Crafted for the soulful journey.
+                    </p>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant mt-xl md:mt-0">
+                    © 2024 ITS FAISHA™.
+                </p>
+</div>
+<!-- Links -->
+<div class="md:col-span-3">
+<ul class="space-y-md font-body-base text-body-base">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Shipping &amp; Returns</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Sustainability</a></li>
+</ul>
+</div>
+<!-- Newsletter -->
+<div class="md:col-span-5">
+<h3 class="font-title-md text-title-md text-primary mb-md">Stay Connected</h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-lg">
+                    Bergabunglah untuk menerima inspirasi ritual dan pembaruan eksklusif.
+                </p>
+<form class="flex gap-sm focus-within:ring-1 focus-within:ring-primary rounded">
+<input class="flex-grow h-[48px] px-md bg-white border border-[#BDA494] text-on-surface focus:border-primary focus:ring-0 rounded font-body-base outline-none" placeholder="Email Address" type="email"/>
+<button class="h-[48px] px-xl bg-primary text-on-primary font-label-lg rounded hover:bg-primary/90 transition-colors" type="submit">
+                        Subscribe
+                    </button>
+</form>
+</div>
+</div>
+</footer>
+</body></html>

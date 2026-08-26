@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Library Success State - ITS FAISHA Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#55414a",
+                        "success-botanical": "#3D6852",
+                        "on-primary-fixed": "#27171f",
+                        "on-surface-variant": "#4d4448",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "outline-variant": "#d0c3c7",
+                        "primary-container": "#5b4750",
+                        "tertiary-container": "#5c493c",
+                        "inverse-on-surface": "#ffedea",
+                        "warm-ivory": "#FAF3EE",
+                        "surface-container": "#ffe9e6",
+                        "secondary-fixed": "#ffd9e0",
+                        "background": "#fff8f7",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#78555d",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "surface": "#fff8f7",
+                        "warning-honey": "#B8860B",
+                        "on-secondary-fixed": "#2d131b",
+                        "surface-tint": "#6e5962",
+                        "surface-container-low": "#fff0ee",
+                        "on-tertiary-container": "#d3b9a8",
+                        "surface-container-high": "#ffe2de",
+                        "on-tertiary-fixed": "#27180e",
+                        "on-secondary-container": "#7b575f",
+                        "surface-bright": "#fff8f7",
+                        "on-primary-container": "#d1b6c1",
+                        "inverse-surface": "#402b28",
+                        "primary-fixed-dim": "#dbbfca",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#443327",
+                        "surface-variant": "#fedbd6",
+                        "on-background": "#291714",
+                        "primary-fixed": "#f8dbe6",
+                        "error-earthy": "#9E3B3B",
+                        "secondary-container": "#ffd1da",
+                        "primary": "#433139",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#f9ddcc",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#dbbfca",
+                        "surface-container-highest": "#fedbd6",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#f5d2cd",
+                        "outline": "#7f7478",
+                        "on-secondary": "#ffffff",
+                        "info-slate": "#4A6984",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "on-surface": "#291714",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "2xl": "48px",
+                        "margin-mobile": "16px",
+                        "xs": "4px",
+                        "md": "16px",
+                        "unit": "4px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "section-desktop": "100px",
+                        "3xl": "64px",
+                        "section-mobile": "56px",
+                        "lg": "24px",
+                        "margin-desktop": "40px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "body-base": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #FAF3EE; color: #291714; }
+        .glass-card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(189, 164, 148, 0.3); }
+        .subtle-shadow { box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04); }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-base">
+<!-- TopNavBar -->
+<nav class="bg-primary dark:bg-primary-container font-body-base text-body-base shadow-sm flex justify-between items-center px-lg h-16 w-full z-50 sticky top-0">
+<div class="font-headline-md text-headline-md text-surface-bright tracking-tight">ITS FAISHA Admin</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-primary dark:text-on-primary-container cursor-pointer hover:bg-primary-container/20 transition-colors p-2 rounded-full" data-icon="search">search</span>
+<span class="material-symbols-outlined text-on-primary dark:text-on-primary-container cursor-pointer hover:bg-primary-container/20 transition-colors p-2 rounded-full" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined text-on-primary dark:text-on-primary-container cursor-pointer hover:bg-primary-container/20 transition-colors p-2 rounded-full" data-icon="help">help</span>
+<div class="w-8 h-8 rounded-full bg-surface-container overflow-hidden border border-surface-bright">
+<img alt="Administrator Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMb9N53fuMctpZOEYaKqu76dm7sEhGH0IL2zudPrpPy6haGVNXH-us3Je0sRFjBcJVAvxmBeE1eYlssyD3RbApfvvlAOC0wbjjV99dhzsBy06t5PDrTJahUUZaypRKonMqKykRGDQejtVQ1ZU82xM6PYYDRXQdFTqf622Q81TbJX05FdVbEyZWqBof29T1UrGnIEX63XaL2bOjCH8WLRoVvkrEX6eIochHbL8FwkFPWukDd6Vs9LUk_8wXRHGee_YDAaopP1u923Y"/>
+</div>
+</div>
+</nav>
+<div class="flex flex-1 relative max-w-[1200px] mx-auto w-full">
+<!-- SideNavBar (Suppressed for Design Library Page Intent) -->
+<!-- Main Content -->
+<main class="flex-1 px-margin-mobile md:px-margin-desktop py-section-mobile md:py-section-desktop w-full">
+<header class="mb-3xl">
+<h1 class="font-display-lg-mobile md:font-display-lg text-primary mb-sm">Success States</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl">Panduan visual dan komponen untuk mengkomunikasikan keberhasilan aksi dalam antarmuka ITS FAISHA.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Component Showcase Grid -->
+<div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- 1. FORM Success Card -->
+<div class="glass-card rounded-xl p-lg flex flex-col h-full subtle-shadow">
+<div class="font-label-caps text-on-surface-variant mb-xl uppercase tracking-widest border-b border-outline-variant pb-xs inline-block self-start">Form Submission</div>
+<div class="flex-1 flex flex-col items-center justify-center text-center py-xl">
+<span class="material-symbols-outlined text-success-botanical text-5xl mb-md" data-icon="check_circle">check_circle</span>
+<p class="font-body-bold text-primary mb-lg">Pesanmu terkirim - kami balas dalam 1x24 jam</p>
+<button class="bg-primary text-warm-ivory font-label-lg px-xl py-3 rounded hover:bg-primary/90 transition-colors min-h-[48px]">Kembali ke Beranda</button>
+</div>
+</div>
+<!-- 2. AUTH Success Card -->
+<div class="glass-card rounded-xl p-lg flex flex-col h-full subtle-shadow">
+<div class="font-label-caps text-on-surface-variant mb-xl uppercase tracking-widest border-b border-outline-variant pb-xs inline-block self-start">Authentication</div>
+<div class="flex-1 flex flex-col items-center justify-center text-center py-xl">
+<div class="w-16 h-16 bg-surface-container-high rounded-full flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="how_to_reg">how_to_reg</span>
+</div>
+<p class="font-title-md text-primary mb-lg">Email terverifikasi - selamat datang, Beautiful Soul</p>
+<button class="border-[1.5px] border-[#BDA494] text-[#402b28] font-label-lg px-xl py-3 rounded hover:bg-surface-container-high transition-colors min-h-[48px]">Buka Dashboard</button>
+</div>
+</div>
+<!-- 3. ORDER Success Card -->
+<div class="glass-card rounded-xl p-lg flex flex-col h-full subtle-shadow md:col-span-2">
+<div class="font-label-caps text-on-surface-variant mb-xl uppercase tracking-widest border-b border-outline-variant pb-xs inline-block self-start">Order Confirmation</div>
+<div class="flex-1 flex flex-col md:flex-row items-center justify-center gap-xl py-lg">
+<div class="w-48 h-48 rounded-lg overflow-hidden border border-outline-variant/30 flex-shrink-0 bg-surface">
+<img class="w-full h-full object-cover" data-alt="A delicate, minimalist botanical illustration featuring a subtle plum colored branch with leaves on a warm ivory textured paper background. Soft, natural lighting. Restorative and organic aesthetic." src="https://lh3.googleusercontent.com/aida/AEtjO1VmRipTEr1xSAt6c3HE2gGctLxBkVzpVoPhyhqx6ROZemG6OldauebmrtoZu-fxv9-HwRu_6mFq3Uc2JEmktW1pr7M3OZ2rV0nxv5OhLwobn7e6fxuDJxtOmkjoHRQ5F__fZWhGk-h0ddxPQg7TIojxfdsC6V8LkSD79eDJY5sxd5YAhJOFeiVxgHq7x7RwYX4QSt1S5r59idvY8YgI6IGRr4pO_Ki2KK2GK0B642d6uj31iilfXmn_"/>
+</div>
+<div class="text-center md:text-left flex flex-col items-center md:items-start">
+<h3 class="font-headline-md text-primary mb-xs">Terima kasih - pesanan diterima</h3>
+<p class="font-body-base text-on-surface-variant mb-lg">ID Pesanan: <span class="font-body-bold">#FAI-1024</span></p>
+<button class="border-[1.5px] border-[#BDA494] text-[#402b28] font-label-lg px-xl py-3 rounded hover:bg-surface-container-high transition-colors min-h-[48px]">Lihat Pesanan</button>
+</div>
+</div>
+</div>
+<!-- 4. PREFERENCE Success Card (Toast) -->
+<div class="glass-card rounded-xl p-lg flex flex-col h-full subtle-shadow relative overflow-hidden bg-surface-container-lowest">
+<div class="font-label-caps text-on-surface-variant mb-xl uppercase tracking-widest border-b border-outline-variant pb-xs inline-block self-start">Toast Notification</div>
+<div class="flex-1 flex items-start justify-end py-lg relative">
+<!-- Toast Simulation -->
+<div class="absolute top-4 right-4 bg-primary text-surface-bright px-md py-sm rounded shadow-sm flex items-center gap-sm">
+<img class="w-5 h-5 object-contain filter brightness-0 invert" data-alt="A minimalist flat icon of a checkmark inside a subtle shield shape, colored in warm taupe and earthy tones. Clean, modern, restorative aesthetic." src="https://lh3.googleusercontent.com/aida/AEtjO1WClFjv7oca38JFHLY8P2E80XgL8wn1UdFC6jYBkLdtaowpbxXSUpgMSqxCxjcfmV3YTSAGhItscicQH21DWKSk8cvfSwL8mE_14Cyc_YFQ7whpUv4Zyzy6z4zV_2UTcdkysORVagRNwgvwOXGG9TVqenNGqYC24aPIkpqUXbixYEVaD3evtSoUZGzhUaKZbjKsvmby7GcJgxSQHI_4xm-WAWvP1n9kpqPjEroo4gMTzZ5rV3wSdVxUMQ"/>
+<span class="font-body-base">Preferensi tersimpan</span>
+</div>
+<div class="w-full h-32 border border-dashed border-outline-variant/50 rounded flex items-center justify-center text-on-surface-variant/50 font-label-sm">Area Layar</div>
+</div>
+</div>
+<!-- 5. SUPPORT Success Card -->
+<div class="glass-card rounded-xl p-lg flex flex-col h-full subtle-shadow">
+<div class="font-label-caps text-on-surface-variant mb-xl uppercase tracking-widest border-b border-outline-variant pb-xs inline-block self-start">Support Ticket</div>
+<div class="flex-1 flex flex-col items-center justify-center text-center py-xl bg-surface-container-low rounded-lg border border-outline-variant/20 p-md">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-sm" data-icon="confirmation_number">confirmation_number</span>
+<p class="font-title-md text-primary mb-xs">Laporan diterima - tiket FAI-SUP-221</p>
+<p class="font-body-base text-on-surface-variant">Lacak status di email</p>
+</div>
+</div>
+</div>
+<!-- Documentation Panel -->
+<div class="lg:col-span-4 mt-xl lg:mt-0">
+<div class="sticky top-24 bg-surface-container-lowest rounded-xl p-lg border border-[#BDA494]/30 subtle-shadow">
+<h2 class="font-headline-md text-primary mb-md border-b border-outline-variant pb-sm">Pedoman Penggunaan</h2>
+<div class="prose prose-sm font-body-base text-on-surface">
+<p class="mb-4">Setiap success state WAJIB:</p>
+<ul class="list-disc pl-5 space-y-2 mb-6">
+<li><strong>Konfirmasi</strong> apa yang terjadi dengan jelas.</li>
+<li><strong>Sertakan langkah berikutnya</strong> (Call to Action).</li>
+<li>Gunakan <strong>toast</strong> untuk aksi ringan (contoh: simpan preferensi).</li>
+<li>Gunakan <strong>halaman penuh / modal</strong> untuk momen penting (contoh: checkout berhasil).</li>
+</ul>
+<div class="bg-[#F2E9E5] p-sm rounded-full inline-flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary inline-block"></span>
+<span class="font-label-sm text-primary uppercase tracking-wider">Soulful Sanctuary</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

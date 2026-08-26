@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ITS FAISHA™ - Dashboard Lite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-earthy": "#9E3B3B",
+                        "surface-variant": "#fedbd6",
+                        "surface-container": "#ffe9e6",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#402b28",
+                        "surface-container-high": "#ffe2de",
+                        "surface-dim": "#f5d2cd",
+                        "on-surface": "#291714",
+                        "inverse-on-surface": "#ffedea",
+                        "info-slate": "#4A6984",
+                        "warning-honey": "#B8860B",
+                        "surface-bright": "#fff8f7",
+                        "on-secondary-container": "#7b575f",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#f9ddcc",
+                        "tertiary-container": "#5c493c",
+                        "tertiary-fixed-dim": "#dcc1b1",
+                        "surface": "#fff8f7",
+                        "secondary-fixed": "#ffd9e0",
+                        "secondary-fixed-dim": "#e8bbc4",
+                        "primary-fixed": "#f8dbe6",
+                        "secondary-container": "#ffd1da",
+                        "primary-container": "#5b4750",
+                        "primary": "#433139",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#dbbfca",
+                        "outline-variant": "#d0c3c7",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#27171f",
+                        "on-error": "#ffffff",
+                        "on-background": "#291714",
+                        "surface-container-low": "#fff0ee",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#fedbd6",
+                        "tertiary": "#443327",
+                        "on-secondary-fixed-variant": "#5e3e45",
+                        "outline": "#7f7478",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#27180e",
+                        "background": "#fff8f7",
+                        "warm-ivory": "#FAF3EE",
+                        "on-secondary-fixed": "#2d131b",
+                        "surface-tint": "#F2E9E5",
+                        "on-surface-variant": "#4d4448",
+                        "on-tertiary-fixed-variant": "#564336",
+                        "on-tertiary-container": "#d3b9a8",
+                        "on-primary-container": "#d1b6c1",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#55414a",
+                        "success-botanical": "#3D6852",
+                        "secondary": "#78555d",
+                        "primary-fixed-dim": "#dbbfca",
+                        "champagne-taupe": "#BDA494"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "xl": "32px",
+                        "2xl": "48px",
+                        "section-desktop": "100px",
+                        "unit": "4px",
+                        "sm": "8px",
+                        "section-mobile": "56px",
+                        "margin-desktop": "40px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "3xl": "64px"
+                    },
+                    "fontFamily": {
+                        "body-base": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-bold": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-base": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+                        "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "display-lg-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-bold": ["16px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #FAF3EE; /* warm-ivory base */
+            color: #291714;
+        }
+        .bento-card {
+            background-color: #ffffff;
+            border: 1px solid #BDA494; /* Champagne Taupe */
+            border-radius: 0.75rem;
+            transition: all 0.3s ease;
+        }
+        .bento-card:hover {
+            box-shadow: 0 4px 20px rgba(91, 71, 80, 0.04);
+            border-color: #433139; /* Deep Soul Plum on hover */
+        }
+    </style>
+</head>
+<body class="font-body-base bg-warm-ivory text-on-surface flex min-h-screen">
+<!-- SideNavBar -->
+<nav class="fixed left-0 top-0 h-full w-64 bg-surface dark:bg-inverse-surface border-r border-outline-variant dark:border-outline flex flex-col h-screen py-lg px-md z-40">
+<div class="mb-2xl flex items-center gap-md px-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center border border-champagne-taupe">
+<span class="font-headline-md text-headline-md text-primary dark:text-inverse-primary">W</span>
+</div>
+<div>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary leading-tight">Wellness Dashboard</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Restorative Rituals</p>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto space-y-sm">
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-primary dark:text-inverse-primary font-bold border-r-2 border-primary bg-surface-container-low transition-colors duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-caps text-label-caps uppercase">Beranda</span>
+</a>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-label-caps text-label-caps uppercase">Hasil Saya</span>
+</a>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">self_care</span>
+<span class="font-label-caps text-label-caps uppercase">Ritual Saya</span>
+</a>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-label-caps text-label-caps uppercase">Jurnal</span>
+</a>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-label-caps text-label-caps uppercase">Pesanan</span>
+</a>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-caps text-label-caps uppercase">Wishlist</span>
+</a>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">military_tech</span>
+<span class="font-label-caps text-label-caps uppercase">Rewards</span>
+</a>
+<a class="flex items-center gap-md px-md py-3 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-caps text-label-caps uppercase">Pengaturan</span>
+</a>
+</div>
+<div class="mt-auto pt-lg border-t border-outline-variant">
+<button class="w-full h-12 bg-primary text-on-primary font-label-caps text-label-caps uppercase rounded-lg hover:bg-tertiary-container transition-colors duration-300 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg">add</span>
+                Mulai Ritual Baru
+            </button>
+</div>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="flex-1 ml-64 flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="sticky top-0 right-0 z-50 backdrop-blur-md bg-warm-ivory/85 dark:bg-inverse-surface/85 flex justify-end items-center h-16 px-margin-desktop transition-all duration-300 ease-in-out">
+<div class="flex items-center gap-md">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-highest/20 rounded-full transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="flex items-center gap-3 pl-md border-l border-outline-variant cursor-pointer group">
+<div class="w-8 h-8 rounded-full bg-surface-tint border border-champagne-taupe flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A small, elegant profile picture placeholder of a woman in a soft, natural setting. The lighting is warm and the aesthetic is minimalist and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaVCjHBqS7VF7rvub35ObnVxQ1HvNJFf5J9XqmSGpmMQebi3gl3e6PseqsrO5a3r8sidwz5wvk8Iech_SdjsC7Jt_BvuRAxvu7rUpUl8tuYnFjHy7eW7ZHd80TcMLOO49i3Drhm3KlryVrY8vhEUjynv-o68LKR8_O9m_1BcH6fJ89AcXykyMgPIZDiwltOuNiGiKfuVr3VVsW97ab6mb7wPX6MMHmqvgrVOQgX0Y7XDgeAb2Zk0jZpcMEwpn8UKPZj0T4It-TgfM"/>
+</div>
+<span class="font-label-lg text-label-lg text-primary group-hover:text-tertiary-container transition-colors">Nadia</span>
+</div>
+</div>
+</header>
+<!-- Canvas -->
+<main class="flex-1 px-margin-desktop py-xl max-w-[1200px] w-full mx-auto">
+<!-- Welcome Band -->
+<section class="mb-2xl pt-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-md">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Selamat pagi, Nadia</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic font-serif">Mari meluangkan waktu sejenak untuk dirimu hari ini.</p>
+</div>
+<div class="text-right">
+<p class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Senin, 12 Agustus</p>
+</div>
+</div>
+</section>
+<!-- Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[minmax(180px,auto)]">
+<!-- 1. Hasil Assessment -->
+<div class="bento-card col-span-1 md:col-span-8 p-lg flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute -right-12 -top-12 w-64 h-64 bg-surface-tint rounded-full opacity-20 group-hover:scale-110 transition-transform duration-700 pointer-events-none"></div>
+<div>
+<span class="inline-block px-3 py-1 bg-surface-tint text-primary font-label-sm text-label-sm uppercase rounded-full mb-4 border border-champagne-taupe/50">Archetype</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">THE NURTURER</h3>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-md">Karaktermu mencerminkan kedamaian dan empati yang mendalam. Temukan ritual yang mendukung esensimu.</p>
+</div>
+<div class="mt-xl">
+<button class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:text-tertiary-container hover:border-tertiary-container transition-colors uppercase inline-flex items-center gap-1">
+                            Lihat hasil lengkap <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 5. Ritual Hari Ini -->
+<div class="bento-card col-span-1 md:col-span-4 p-lg flex flex-col justify-between bg-surface-tint/30">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="inline-block px-3 py-1 bg-white text-primary font-label-sm text-label-sm uppercase rounded-full border border-champagne-taupe">Ritual Hari Ini</span>
+<span class="material-symbols-outlined text-primary">spa</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary mb-1">Ritual Malam 15 Menit</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Hari 4/7</p>
+</div>
+<div class="mt-lg">
+<div class="w-full bg-surface-container rounded-full h-1.5 mb-4 border border-champagne-taupe/30">
+<div class="bg-primary h-1.5 rounded-full" style="width: 57%"></div>
+</div>
+<button class="w-full h-12 bg-primary text-on-primary font-label-caps text-label-caps uppercase rounded-lg hover:bg-tertiary-container transition-colors duration-300">
+                            Mulai
+                        </button>
+</div>
+</div>
+<!-- 2. Rekomendasi Untukmu -->
+<div class="bento-card col-span-1 md:col-span-4 p-0 flex flex-col overflow-hidden group">
+<div class="h-48 relative overflow-hidden border-b border-champagne-taupe/30">
+<img alt="Cashmere Embrace Candle" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AEtjO1UWNouW6VhpN-ptWhevyp9BBVFt9xICdaoCd0xslbvyuiENdytRbFAfBajb0oJnTHTK-MmnuLpNDPe8o5baiMngK9HJrgHOl9_U_bpSGyLTs8y_239wws7Cnnp_ItRjtSuxgjXvsR6wNWV4bJVniDYaT5WPWyA9_DrWWvmamREzKzuKUtfPdtd7nOjXg2yB0B6ESFC8KktUbaCQPpXIyPR3CpTv1XZrXKL821Tfpr5Wh2kowMUd3kHMsO8"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-md border border-champagne-taupe font-label-sm text-label-sm text-primary uppercase">92% Match</div>
+</div>
+<div class="p-lg flex flex-col justify-between flex-1 bg-white">
+<div>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Rekomendasi Untukmu</p>
+<h4 class="font-title-lg text-title-lg text-primary">Cashmere Embrace Candle</h4>
+</div>
+<button class="mt-4 font-label-caps text-label-caps text-primary border border-champagne-taupe py-2 px-4 rounded-lg hover:border-primary hover:bg-surface-tint transition-all uppercase w-full text-center">
+                            Lihat
+                        </button>
+</div>
+</div>
+<!-- 3. Crystal Trinity -->
+<div class="bento-card col-span-1 md:col-span-5 p-lg flex flex-col justify-center bg-[#FAF3EE]/50">
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-4">Harmoni Energi</p>
+<h4 class="font-title-lg text-title-lg text-primary mb-6">Crystal Trinity</h4>
+<div class="flex items-center gap-6 mb-6">
+<div class="flex flex-col items-center gap-2">
+<div class="w-12 h-12 rounded-full bg-[#fce4ec] border border-[#f8bbd0] flex items-center justify-center text-[#d81b60]">
+<span class="material-symbols-outlined">diamond</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Rose</span>
+</div>
+<div class="h-[1px] w-8 bg-champagne-taupe"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-12 h-12 rounded-full bg-[#fff8e1] border border-[#ffecb3] flex items-center justify-center text-[#f57f17]">
+<span class="material-symbols-outlined">diamond</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Citrine</span>
+</div>
+<div class="h-[1px] w-8 bg-champagne-taupe"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-12 h-12 rounded-full bg-[#f3e5f5] border border-[#e1bee7] flex items-center justify-center text-[#8e24aa]">
+<span class="material-symbols-outlined">diamond</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Amethyst</span>
+</div>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant line-clamp-2">Trio kristal ini bekerja sinergis untuk membersihkan, menenangkan, dan memperkuat intensi harianmu.</p>
+</div>
+<!-- Column for 4, 6, 7 -->
+<div class="col-span-1 md:col-span-3 flex flex-col gap-gutter">
+<!-- 4. Status Pesanan -->
+<div class="bento-card p-md relative overflow-hidden flex-1 flex flex-col justify-center group">
+<div class="absolute -right-2 top-0 h-full w-4 bg-gradient-to-l from-surface-tint/50 to-transparent"></div>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-2">Status Pesanan</p>
+<p class="font-body-bold text-body-bold text-primary mb-3">FAI-2026-030841</p>
+<div class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface-container rounded-md border border-champagne-taupe w-fit">
+<span class="w-2 h-2 rounded-full bg-success-botanical animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Dalam Pengiriman</span>
+</div>
+</div>
+<!-- 6. Pengaturan Shortcut -->
+<div class="bento-card p-md flex items-center gap-4 cursor-pointer hover:bg-surface-tint transition-colors h-24">
+<div class="w-10 h-10 rounded-full bg-surface-container border border-champagne-taupe flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary uppercase">Pengaturan</span>
+</div>
+<!-- 7. Locked Module -->
+<div class="bento-card p-md flex-1 bg-surface-container-lowest/50 border-dashed flex flex-col items-center justify-center text-center relative overflow-hidden h-32">
+<div class="absolute inset-0 bg-white/40 backdrop-blur-[2px]"></div>
+<div class="relative z-10 flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-outline">lock</span>
+<p class="font-label-lg text-label-lg text-on-surface-variant">Beautiful Soul Rewards</p>
+<p class="font-label-sm text-label-sm text-outline uppercase">Segera hadir</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer (from JSON) -->
+<footer class="w-full py-xl border-t border-outline-variant dark:border-outline bg-surface dark:bg-inverse-surface flex flex-col md:flex-row justify-between items-center px-margin-desktop mt-auto">
+<div class="font-label-caps text-label-caps text-primary mb-4 md:mb-0">
+                © 2024 Wellness Indonesia. All rights reserved.
+            </div>
+<div class="flex gap-lg">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-opacity duration-200" href="#">Syarat &amp; Ketentuan</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-opacity duration-200" href="#">Kebijakan Privasi</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-opacity duration-200" href="#">Hubungi Kami</a>
+</div>
+</footer>
+</div>
+</body></html>

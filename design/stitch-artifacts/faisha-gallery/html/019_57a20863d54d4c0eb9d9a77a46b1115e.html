@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Semua Produk - FAISHA™</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#ffe9e6",
+                    "primary-fixed": "#f8dbe6",
+                    "error-container": "#ffdad6",
+                    "info-slate": "#4A6984",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#291714",
+                    "tertiary-container": "#5c493c",
+                    "secondary-container": "#ffd1da",
+                    "tertiary-fixed": "#f9ddcc",
+                    "primary-container": "#5b4750",
+                    "surface-container-highest": "#fedbd6",
+                    "secondary-fixed-dim": "#e8bbc4",
+                    "primary-fixed-dim": "#dbbfca",
+                    "inverse-primary": "#dbbfca",
+                    "on-secondary-container": "#7b575f",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#d1b6c1",
+                    "on-secondary-fixed": "#2d131b",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#402b28",
+                    "on-secondary-fixed-variant": "#5e3e45",
+                    "surface-container-high": "#ffe2de",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "warm-ivory": "#FAF3EE",
+                    "on-primary-fixed": "#27171f",
+                    "on-surface-variant": "#4d4448",
+                    "tertiary": "#443327",
+                    "error-earthy": "#9E3B3B",
+                    "surface-tint": "#F2E9E5",
+                    "secondary-fixed": "#ffd9e0",
+                    "surface-dim": "#f5d2cd",
+                    "on-primary-fixed-variant": "#55414a",
+                    "background": "#fff8f7",
+                    "on-tertiary-fixed": "#27180e",
+                    "on-tertiary-fixed-variant": "#564336",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#ffedea",
+                    "success-botanical": "#3D6852",
+                    "warning-honey": "#B8860B",
+                    "outline": "#7f7478",
+                    "surface-container-low": "#fff0ee",
+                    "on-background": "#291714",
+                    "primary": "#433139",
+                    "on-primary": "#ffffff",
+                    "surface": "#fff8f7",
+                    "tertiary-fixed-dim": "#dcc1b1",
+                    "secondary": "#78555d",
+                    "on-tertiary-container": "#d3b9a8",
+                    "surface-variant": "#fedbd6",
+                    "outline-variant": "#d0c3c7",
+                    "surface-bright": "#fff8f7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "sm": "8px",
+                    "2xl": "48px",
+                    "section-mobile": "56px",
+                    "xs": "4px",
+                    "gutter": "24px",
+                    "lg": "24px",
+                    "xl": "32px",
+                    "unit": "4px",
+                    "3xl": "64px",
+                    "margin-desktop": "40px",
+                    "md": "16px",
+                    "section-desktop": "100px"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Playfair Display"
+                    ],
+                    "label-sm": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "headline-lg": [
+                            "Playfair Display"
+                    ],
+                    "body-bold": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "title-md": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "label-caps": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "title-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "display-lg": [
+                            "Playfair Display"
+                    ],
+                    "body-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "label-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "body-base": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "display-lg-mobile": [
+                            "Playfair Display"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-sm": [
+                            "11px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.04em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-bold": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "title-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.06em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "title-lg": [
+                            "22px",
+                            {
+                                    "lineHeight": "28px",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "56px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-lg": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-base": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "letterSpacing": "0",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg-mobile": [
+                            "38px",
+                            {
+                                    "lineHeight": "44px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #FAF3EE; /* warm-ivory */
+            color: #433139; /* primary */
+        }
+        /* Custom scrollbar for an editorial feel */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: #d0c3c7; /* outline-variant */
+            border-radius: 20px;
+        }
+        /* Subtle hair-line border color */
+        .border-taupe {
+            border-color: #BDA494;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-base">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-warm-ivory/85 backdrop-blur-md dark:bg-surface/85 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-[1200px] mx-auto h-16">
+<div class="hidden md:flex gap-lg items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Journey</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Ritual</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-inverse-primary border-b-2 border-primary pb-1 opacity-70 transition-all duration-200" href="#">Shop</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Tentang</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">FAQ</a>
+</div>
+<a class="text-headline-md font-headline-md font-bold tracking-tighter text-primary dark:text-inverse-primary mx-auto md:mx-0 absolute left-1/2 -translate-x-1/2 md:static md:translate-x-0" href="#">FAISHA™</a>
+<div class="flex items-center gap-md ml-auto">
+<button class="text-primary dark:text-inverse-primary hover:text-primary dark:hover:text-inverse-primary transition-opacity duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-[120px] pb-section-desktop px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto w-full">
+<!-- Header -->
+<header class="mb-3xl text-center md:text-left flex flex-col items-center md:items-start max-w-2xl">
+<h1 class="font-display-lg-mobile md:font-display-lg text-primary mb-sm">Semua Produk</h1>
+<p class="font-body-lg text-on-surface-variant">Kurasi produk ritual untuk setiap momen harianmu</p>
+</header>
+<div class="flex flex-col md:flex-row gap-xl md:gap-3xl">
+<!-- Sidebar Filters -->
+<aside class="w-full md:w-[240px] flex-shrink-0">
+<div class="sticky top-[100px] flex flex-col gap-xl">
+<!-- Kategori -->
+<div class="border-b border-taupe pb-md">
+<h3 class="font-title-md text-primary mb-md">Kategori</h3>
+<ul class="flex flex-col gap-sm">
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Lilin Aromaterapi</span></label></li>
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Reed Diffuser</span></label></li>
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Room Spray</span></label></li>
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Pillow Mist</span></label></li>
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Jurnal</span></label></li>
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Set Ritual</span></label></li>
+</ul>
+</div>
+<!-- Ritual -->
+<div class="border-b border-taupe pb-md">
+<h3 class="font-title-md text-primary mb-md">Ritual</h3>
+<ul class="flex flex-col gap-sm">
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Morning Ritual</span></label></li>
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Mid-day Reset</span></label></li>
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Evening Wind Down</span></label></li>
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-checkbox text-primary-container border-taupe rounded-sm focus:ring-primary-container" type="checkbox"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Deep Sleep</span></label></li>
+</ul>
+</div>
+<!-- Harga -->
+<div class="border-b border-taupe pb-md">
+<h3 class="font-title-md text-primary mb-md">Harga</h3>
+<ul class="flex flex-col gap-sm">
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-radio text-primary-container border-taupe focus:ring-primary-container" name="price" type="radio"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Rp 0 - Rp 500.000</span></label></li>
+<li><label class="flex items-center gap-sm cursor-pointer group"><input class="form-radio text-primary-container border-taupe focus:ring-primary-container" name="price" type="radio"/><span class="font-body-base text-on-surface-variant group-hover:text-primary transition-colors">Di atas Rp 500.000</span></label></li>
+</ul>
+</div>
+</div>
+</aside>
+<!-- Product Grid Area -->
+<div class="flex-grow">
+<!-- Grid Top Bar -->
+<div class="flex justify-between items-center mb-xl">
+<span class="font-body-base text-on-surface-variant">24 produk</span>
+<div class="flex items-center gap-sm">
+<span class="font-body-base text-on-surface-variant hidden md:inline">Urutkan:</span>
+<select class="form-select bg-transparent border-taupe text-primary font-body-base py-2 pl-3 pr-8 focus:ring-primary-container focus:border-primary-container cursor-pointer">
+<option>Paling Sesuai</option>
+<option>Terbaru</option>
+<option>Harga: Rendah ke Tinggi</option>
+<option>Harga: Tinggi ke Rendah</option>
+</select>
+</div>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter gap-y-xl">
+<!-- Product Card 1 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-tint mb-md overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A warm, editorial style photograph of a lit aromatherapy candle on a light oak wooden table. The scene is bathed in soft, diffused morning sunlight creating gentle shadows. In the background, out of focus, are dried botanicals and an open linen-bound journal. The overall mood is calm, high-end, and minimalist." src="https://lh3.googleusercontent.com/aida/AEtjO1UFCx537kaI-TiP0hdRprIGEpw7ycOIZq19O9LkEWYTEdPU3r7SAKhpEocl5KAYm2jntq8nWzdrKarNo6wd2Ex3V4f2LjfrBtMantuHlQhL5pgMmkRQedwwVQpizXrw5ENIxB15-KXtjK44gcsWT005Wix3XSRc04FTspZrl9Szlr6xonWYyZ98MAqCRJTeQNbt9AxWi2D1ZAQ5zemlAny3p1IqXble_4CT1VLkOAjabTJhr1W5l2gwQrA"/>
+<div class="absolute top-sm right-sm">
+<button class="p-2 bg-warm-ivory/80 backdrop-blur-sm rounded-full text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<!-- Tag -->
+<div class="absolute bottom-sm left-sm">
+<span class="bg-[#F2E9E5] text-primary px-3 py-1 rounded-full font-label-sm uppercase tracking-wider">Morning Ritual</span>
+</div>
+</div>
+<h2 class="font-headline-md text-[20px] text-primary mb-xs">Calm Morning Candle</h2>
+<div class="flex items-center gap-1 mb-xs">
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="font-label-sm text-outline ml-1">(12)</span>
+</div>
+<p class="font-body-bold text-primary mb-md">Rp 189.000</p>
+<button class="w-full bg-primary-container text-warm-ivory font-label-caps py-3 h-[48px] hover:bg-tertiary-container transition-colors mt-auto flex items-center justify-center gap-2">
+                            Tambah ke Keranjang
+                        </button>
+</article>
+<!-- Product Card 2 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-tint mb-md overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sophisticated still life of palo santo sticks and sage bundles resting on an artisanal ceramic dish. The scene is shot with a macro lens, focusing on the texture of the sage leaves. The lighting is moody and warm, highlighting the earthy tones of the herbs against a soft, creamy background. The aesthetic is tactile and restorative." src="https://lh3.googleusercontent.com/aida/AEtjO1W2uvmiMBcoJd3OBajBPMtPTrfOf95cFJbOeSGNjqQnfyEduZ9XxYAE3PCyyolibZUnMnuGzuU_z2RbiOOwaGgWpzbMUIHjUraYdH9jpTcIfNANJckpmaptVXpw1d58ZkKSNJTFuZSqKTF0YwGnWwoColgMvOK4k127llrE44Vxf20AEmvKqYf9Z0V3vDsg-UD6eaXzRBOSC33d94ZcPkHVTeK_tbwWePwnHVnR0LnQAJonXOiNobagzQ"/>
+<div class="absolute top-sm right-sm">
+<button class="p-2 bg-warm-ivory/80 backdrop-blur-sm rounded-full text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-sm left-sm">
+<span class="bg-[#F2E9E5] text-primary px-3 py-1 rounded-full font-label-sm uppercase tracking-wider">Evening Wind Down</span>
+</div>
+</div>
+<h2 class="font-headline-md text-[20px] text-primary mb-xs">Sacred Space Incense</h2>
+<div class="flex items-center gap-1 mb-xs">
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline" style="font-variation-settings: 'FILL' 0;">star</span>
+<span class="font-label-sm text-outline ml-1">(8)</span>
+</div>
+<p class="font-body-bold text-primary mb-md">Rp 125.000</p>
+<button class="w-full bg-primary-container text-warm-ivory font-label-caps py-3 h-[48px] hover:bg-tertiary-container transition-colors mt-auto flex items-center justify-center gap-2">
+                            Tambah ke Keranjang
+                        </button>
+</article>
+<!-- Product Card 3 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-tint mb-md overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist glass bottle of essential oil blend resting on a piece of textured limestone. Next to it are a few scattered dried lavender buds. The composition is asymmetrical, embracing negative space. The lighting is crisp yet soft, creating a serene, high-end apothecary vibe with a palette of soft ivories and muted purples." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2xLBBLUWN4lhBivqcMmp4mBGAuWTlnk0Esa-5FyoPPVqnwY-2JCQwh3n0gETj9idjj-CkmNxhoj6mL5bw0rE4HCJmTuiKdvWLQU9_SfTQchclOLZfKySMh7NLmWHcS9eB9KXmwgJyZBGHNa9RI4ygnJ3VmgKx6Dp603jOry77Vhl_-aKNGBAW5GgHR6aGa17ReBMSnhTA5N7rUYepDyQP-JQwKTTEvdPmmOEgyQFRo9ei8SeSI69qMCfmiHzTaaqysr7bDgfwCaY"/>
+<div class="absolute top-sm right-sm">
+<button class="p-2 bg-warm-ivory/80 backdrop-blur-sm rounded-full text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-sm left-sm">
+<span class="bg-[#F2E9E5] text-primary px-3 py-1 rounded-full font-label-sm uppercase tracking-wider">Deep Sleep</span>
+</div>
+</div>
+<h2 class="font-headline-md text-[20px] text-primary mb-xs">Lavender Rest Mist</h2>
+<div class="flex items-center gap-1 mb-xs">
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-outline ml-1">(34)</span>
+</div>
+<p class="font-body-bold text-primary mb-md">Rp 210.000</p>
+<button class="w-full bg-primary-container text-warm-ivory font-label-caps py-3 h-[48px] hover:bg-tertiary-container transition-colors mt-auto flex items-center justify-center gap-2">
+                            Tambah ke Keranjang
+                        </button>
+</article>
+<!-- Product Card 4 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-tint mb-md overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A beautiful, thick linen-bound journal lying open on a soft, wrinkled cotton throw. A sleek, minimal brass pen sits atop the blank, textured pages. The lighting suggests late afternoon, casting long, gentle shadows. The mood is introspective, quiet, and tactile, emphasizing the premium quality of the paper and binding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5EqlmUm8PQZhiGBiJINKvkvSyekCYy1gHE_Vi1ffpJdZHarmHCORLnrJqMLsI_TsTy-kGruEjRvLg1xsHgEu8RbtOML2d-Zoponrncaa1WbExT3UhMbe8qUOq0UvAN_Qog266AI0zFkyXC5iZ49jfl-8b4-EsZQlbDkoCe1MEsuMYuiR-DG7W1tyxEpfXuD7nuTyhe0-o61j9OemzlSZk2jRNOYTZT46PrRUVKk6uqe29roM8kOFd-snj-ZVNux8WJDEJCJIDq2I"/>
+<div class="absolute top-sm right-sm">
+<button class="p-2 bg-warm-ivory/80 backdrop-blur-sm rounded-full text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-sm left-sm">
+<span class="bg-[#F2E9E5] text-primary px-3 py-1 rounded-full font-label-sm uppercase tracking-wider">Mid-day Reset</span>
+</div>
+</div>
+<h2 class="font-headline-md text-[20px] text-primary mb-xs">Intention Journal</h2>
+<div class="flex items-center gap-1 mb-xs">
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="font-label-sm text-outline ml-1">(22)</span>
+</div>
+<p class="font-body-bold text-primary mb-md">Rp 195.000</p>
+<button class="w-full bg-primary-container text-warm-ivory font-label-caps py-3 h-[48px] hover:bg-tertiary-container transition-colors mt-auto flex items-center justify-center gap-2">
+                            Tambah ke Keranjang
+                        </button>
+</article>
+<!-- Product Card 5 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-tint mb-md overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A curated ritual set featuring a small ceramic bowl, a bundle of dried sage, and a frosted glass bottle of room spray, artfully arranged on a dark, polished wood surface. The lighting is cinematic and low-key, highlighting the textures of the items and creating a feeling of profound stillness and sanctuary." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGB9YJ4sbmnATMWEC9rDYI6gAHSLCEBGWVkrrjR_EZtrfKVWGrDyWbm1lAd5VAH1FaLfW9mMyrC1-FWAzuq1cq43-Exb88eZOTe7ZvdtUidJ07CZvhQ0xcKFqPab-6IOssJjMVDs-559GsVRPtee1XiqGfsUjJEeBkuTi94nSUPXSXAFON4pfgSbuArDvHPMjvT1gS8mc-8xfscMZOfBvxtecP4uq0EgB50sXuC7dQedxWaZyhsXJITMg0wsSjUNTQyekcVJlURdU"/>
+<div class="absolute top-sm right-sm">
+<button class="p-2 bg-warm-ivory/80 backdrop-blur-sm rounded-full text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-sm left-sm">
+<span class="bg-[#F2E9E5] text-primary px-3 py-1 rounded-full font-label-sm uppercase tracking-wider">Set Ritual</span>
+</div>
+</div>
+<h2 class="font-headline-md text-[20px] text-primary mb-xs">Cleansing Space Kit</h2>
+<div class="flex items-center gap-1 mb-xs">
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-outline ml-1">(5)</span>
+</div>
+<p class="font-body-bold text-primary mb-md">Rp 450.000</p>
+<button class="w-full bg-primary-container text-warm-ivory font-label-caps py-3 h-[48px] hover:bg-tertiary-container transition-colors mt-auto flex items-center justify-center gap-2">
+                            Tambah ke Keranjang
+                        </button>
+</article>
+<!-- Product Card 6 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-tint mb-md overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of a deep plum colored glass candle jar emitting a soft, warm glow from the burning wick inside. The background is a blurry wash of creamy ivory and muted gold tones. The image focuses on the rich color of the glass and the intimate, restorative feeling of candlelight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWH1mfUF7jgWrC6vQDXAHG2JAP6tbQ_rCrdvq9DAri4sACt0_7duJPFrewhiXxCakfMDb6WtewZL171s2UdTkcI26w_MROCywBJTsgCogmeCy0LqdgzrZLQAFYje27GyaAtGMeDddZqTmH8lFzHT8IIsAMgSxOfhasN-u3T9q69Is04v40N4bXTGqnrbWV28FvXMInth0SUgijsaEWcsKPzM3V06NJn7zAkqx3gVGTvfwAhWAaWPrBCWt2r4bhrjD7XpT_t73dOOM"/>
+<div class="absolute top-sm right-sm">
+<button class="p-2 bg-warm-ivory/80 backdrop-blur-sm rounded-full text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-sm left-sm">
+<span class="bg-[#F2E9E5] text-primary px-3 py-1 rounded-full font-label-sm uppercase tracking-wider">Deep Sleep</span>
+</div>
+</div>
+<h2 class="font-headline-md text-[20px] text-primary mb-xs">Twilight Ember Candle</h2>
+<div class="flex items-center gap-1 mb-xs">
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline" style="font-variation-settings: 'FILL' 0;">star</span>
+<span class="font-label-sm text-outline ml-1">(18)</span>
+</div>
+<p class="font-body-bold text-primary mb-md">Rp 195.000</p>
+<button class="w-full bg-primary-container text-warm-ivory font-label-caps py-3 h-[48px] hover:bg-tertiary-container transition-colors mt-auto flex items-center justify-center gap-2">
+                            Tambah ke Keranjang
+                        </button>
+</article>
+<!-- Product Card 7 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-tint mb-md overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sleek, minimalist reed diffuser with black rattan sticks sitting on a pale, travertine stone tray. The bottle is clear glass with a very subtle pinkish hue in the liquid. Soft, diffuse natural light creates a feeling of airy freshness and subtle luxury. The background is completely clean and out of focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzo_qB0CK_jq22cHBmKqufs1JWQtmB1z2h9WB81HgLO4lgNncugWTV_loQp4Yp1dHrmqFpBqQ3HDPGBerTRmfx-f9EAoh4m0XueWq624QktLBr1FeRjLV3UofQDRA7dre1jU_vQPhrjU7FAfy4ECZqkmAx0qplL68LLQynCQPthN-tpWpB1aiznYDDhoft7X6C7a_c07oXADM3UkOizvHm65GCjaO4dWgikQwxSDqhQ55Dc9r_SWEeR7kJ5UFOE2NSF-6CEoiJUPQ"/>
+<div class="absolute top-sm right-sm">
+<button class="p-2 bg-warm-ivory/80 backdrop-blur-sm rounded-full text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-sm left-sm">
+<span class="bg-[#F2E9E5] text-primary px-3 py-1 rounded-full font-label-sm uppercase tracking-wider">Morning Ritual</span>
+</div>
+</div>
+<h2 class="font-headline-md text-[20px] text-primary mb-xs">Awaken Diffuser</h2>
+<div class="flex items-center gap-1 mb-xs">
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="font-label-sm text-outline ml-1">(42)</span>
+</div>
+<p class="font-body-bold text-primary mb-md">Rp 280.000</p>
+<button class="w-full bg-primary-container text-warm-ivory font-label-caps py-3 h-[48px] hover:bg-tertiary-container transition-colors mt-auto flex items-center justify-center gap-2">
+                            Tambah ke Keranjang
+                        </button>
+</article>
+<!-- Product Card 8 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-tint mb-md overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A small, tactile ceramic vessel holding a solid perfume or balm, placed near a cluster of raw amethyst crystals. The setting is intimate and textural, utilizing organic shapes and soft, warm ivory lighting with deep plum shadows. It feels deeply personal and grounding, embodying restorative minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNTHfb-zfOpQ8N9yjjbeOpA5ASjpN0_Za5kl1-2LGVdnp8E3eYi71RKzFVoJ_8vLAjOJ4ZHlIWjYfxDUZFGDSijS7biNlQT1Nhc4jjlYP3g4sU9Wx6_hlvgkv5vzUiZ8O4ifIc8uDrNuyid4NqQR00P95qFHZXUgmctWwPomQzFqVHi9GQx6RSq4ueubJf0GiK1jlc4ofv7Mu8vy1wY6gGOo7xfcUggOAqWQDmURs_CrQUx5IjH1wMdv2N2m4o3nMxcbEnLHUywS4"/>
+<div class="absolute top-sm right-sm">
+<button class="p-2 bg-warm-ivory/80 backdrop-blur-sm rounded-full text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-sm left-sm">
+<span class="bg-[#F2E9E5] text-primary px-3 py-1 rounded-full font-label-sm uppercase tracking-wider">Mid-day Reset</span>
+</div>
+</div>
+<h2 class="font-headline-md text-[20px] text-primary mb-xs">Grounding Balm</h2>
+<div class="flex items-center gap-1 mb-xs">
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-warning-honey" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-outline ml-1">(11)</span>
+</div>
+<p class="font-body-bold text-primary mb-md">Rp 145.000</p>
+<button class="w-full bg-primary-container text-warm-ivory font-label-caps py-3 h-[48px] hover:bg-tertiary-container transition-colors mt-auto flex items-center justify-center gap-2">
+                            Tambah ke Keranjang
+                        </button>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-3xl flex justify-center items-center gap-md">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-primary text-warm-ivory font-body-bold">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-tint transition-colors font-body-bold">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-tint transition-colors font-body-bold">3</button>
+<span class="text-on-surface-variant">...</span>
+<button class="px-4 h-10 flex items-center justify-center rounded-full text-primary font-body-bold hover:bg-surface-tint transition-colors gap-2">
+                        Berikutnya
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-desktop border-t border-surface-variant dark:border-outline-variant bg-surface-container-low dark:bg-surface-container-lowest">
+<div class="flex flex-col items-center gap-xl w-full py-2xl px-margin-desktop max-w-[1200px] mx-auto text-center">
+<span class="font-headline-md text-headline-md text-primary">FAISHA™</span>
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:underline decoration-primary transition-all focus:ring-1 focus:ring-primary focus:outline-none" href="#">Kebijakan Privasi</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:underline decoration-primary transition-all focus:ring-1 focus:ring-primary focus:outline-none" href="#">Syarat &amp; Ketentuan</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:underline decoration-primary transition-all focus:ring-1 focus:ring-primary focus:outline-none" href="#">Pengiriman</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:underline decoration-primary transition-all focus:ring-1 focus:ring-primary focus:outline-none" href="#">Kontak</a>
+</div>
+<p class="font-body-base text-body-base text-primary dark:text-inverse-primary mt-md">© 2024 FAISHA™. Crafted for your restorative journey.</p>
+</div>
+</footer>
+</body></html>

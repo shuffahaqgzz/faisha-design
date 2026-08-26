@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lupa Kata Sandi - ITS FAISHA™</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed": "#f8dbe6",
+                      "primary": "#433139",
+                      "on-primary-fixed-variant": "#55414a",
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "primary-fixed-dim": "#dbbfca",
+                      "on-tertiary-fixed-variant": "#564336",
+                      "on-secondary-fixed": "#2d131b",
+                      "tertiary-fixed": "#f9ddcc",
+                      "on-secondary": "#ffffff",
+                      "tertiary": "#443327",
+                      "outline-variant": "#d0c3c7",
+                      "warning-honey": "#B8860B",
+                      "secondary": "#78555d",
+                      "on-primary": "#ffffff",
+                      "success-botanical": "#3D6852",
+                      "tertiary-fixed-dim": "#dcc1b1",
+                      "on-secondary-container": "#7b575f",
+                      "surface-container-high": "#ffe2de",
+                      "surface-variant": "#fedbd6",
+                      "on-tertiary-container": "#d3b9a8",
+                      "surface-tint": "#F2E9E5",
+                      "inverse-primary": "#dbbfca",
+                      "error-earthy": "#9E3B3B",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#ffedea",
+                      "surface-dim": "#f5d2cd",
+                      "on-primary-container": "#d1b6c1",
+                      "outline": "#7f7478",
+                      "on-surface": "#291714",
+                      "primary-container": "#5b4750",
+                      "on-primary-fixed": "#27171f",
+                      "on-surface-variant": "#4d4448",
+                      "on-background": "#291714",
+                      "inverse-surface": "#402b28",
+                      "surface": "#fff8f7",
+                      "secondary-fixed-dim": "#e8bbc4",
+                      "warm-ivory": "#FAF3EE",
+                      "secondary-fixed": "#ffd9e0",
+                      "tertiary-container": "#5c493c",
+                      "on-secondary-fixed-variant": "#5e3e45",
+                      "error": "#ba1a1a",
+                      "secondary-container": "#ffd1da",
+                      "surface-container-low": "#fff0ee",
+                      "surface-container-lowest": "#ffffff",
+                      "info-slate": "#4A6984",
+                      "surface-container": "#F7F1EE",
+                      "surface-container-highest": "#fedbd6",
+                      "on-tertiary": "#ffffff",
+                      "background": "#fff8f7",
+                      "on-tertiary-fixed": "#27180e",
+                      "surface-bright": "#fff8f7"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "32px",
+                      "md": "16px",
+                      "unit": "4px",
+                      "sm": "8px",
+                      "section-mobile": "56px",
+                      "3xl": "64px",
+                      "xs": "4px",
+                      "margin-desktop": "40px",
+                      "margin-mobile": "16px",
+                      "lg": "24px",
+                      "2xl": "48px",
+                      "section-desktop": "100px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "body-base": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "body-bold": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "title-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "title-lg": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-base": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "38px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-bold": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.06em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-lg": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+</head>
+<body class="bg-warm-ivory text-on-surface font-body-base min-h-screen flex flex-col items-center justify-center p-margin-mobile md:p-margin-desktop antialiased">
+<!-- Top Wordmark -->
+<div class="mb-lg text-center">
+<span class="text-title-lg font-headline-lg tracking-widest text-primary">ITS FAISHA™</span>
+</div>
+<!-- Main Card -->
+<main class="w-full max-w-[480px] bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(91,71,80,0.04)] border border-outline-variant/30 p-xl md:p-2xl flex flex-col items-center text-center relative overflow-hidden">
+<!-- Illustration -->
+<div class="mb-lg w-full max-w-[200px] aspect-square flex items-center justify-center">
+<img alt="Illustration of a key with floral elements" class="w-full h-full object-contain opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxWekurDZgzTSdVaAInu36rMhC3xNFI-LiMAj6PcUfUboTrxg2JQgc3uey1KJZ_HyTcoORESifBlZw9f1OiTKLnGx4NBzv8A1qEREW6fbPQ5hJ_hP_75-D2kWW5GlDsLiav8UvbC5S6VLtN1EKQfWx4WgzG9XecH9qkVEHuKsB6eeMCOilz6uGRYZiDSWUtG5X0H0i2tYAeB_yP7eMbv_Kk9eNM5ST0ZFipI9EhopgdR1OtFJNm2GOXmneh4KqJCwQyuGxWCut8pk"/>
+</div>
+<!-- Copy -->
+<h1 class="font-headline-lg text-headline-lg text-primary mb-sm">Atur Ulang Kata Sandimu</h1>
+<p class="font-body-base text-body-base text-on-surface-variant mb-xl">Masukkan email akunmu - kami kirim tautan untuk mengatur ulang.</p>
+<!-- Form -->
+<form class="w-full flex flex-col gap-md">
+<div class="flex flex-col text-left">
+<label class="sr-only" for="email">Email</label>
+<input class="w-full h-[48px] bg-surface-container-lowest border border-[#BDA494] rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none px-md text-on-surface transition-colors duration-200" id="email" name="email" placeholder="Email Address" type="email" value="nadia@email.com"/>
+</div>
+<button class="w-full h-[48px] bg-primary text-warm-ivory font-label-lg text-label-lg rounded hover:opacity-90 transition-opacity duration-200 flex items-center justify-center mt-sm" type="button">
+                Kirim Tautan Atur Ulang
+            </button>
+</form>
+<!-- Back Link -->
+<a class="mt-lg font-body-base text-body-base text-on-surface-variant hover:text-primary transition-colors underline-offset-4 hover:underline" href="#">
+            Kembali ke Masuk
+        </a>
+</main>
+<!-- Footer Links -->
+<footer class="mt-2xl flex gap-lg text-on-surface-variant/70 font-label-caps text-label-caps">
+<a class="hover:text-primary transition-colors hover:underline underline-offset-4" href="#">Privasi</a>
+<a class="hover:text-primary transition-colors hover:underline underline-offset-4" href="#">Syarat</a>
+<a class="hover:text-primary transition-colors hover:underline underline-offset-4" href="#">Bantuan</a>
+</footer>
+</body></html>
