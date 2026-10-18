@@ -1,5 +1,10 @@
 # ITS FAISHA™ Gate C DESIGN Package v0.9.1
 
+> **ARCHIVED — 2026-10-18.** This package is no longer a baseline. The FAISHA website UI
+> baseline is the mockup in [`shuffahaqgzz/faisha-new-mockup`](https://github.com/shuffahaqgzz/faisha-new-mockup)
+> (88/88 R1 screens, brand FAISHA™). This repository is kept read-only as a historical
+> reference; the content below describes its state when it was last active (2026-08-27).
+
 This archive contains the combined `DESIGN.md` engineering/governance contract, the complete source-derived page register, materialized frame Stable-ID registries, frontend stories, change control, validation tools and 27 exact visual reference PNG files.
 
 ## Current verdict
